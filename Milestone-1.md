@@ -10,7 +10,6 @@ The dashboard allows users to view detailed information about the energy consump
 
 **Actors**
 - Homeowner (primary)
-- Smart appliances connected to system by homeowner
 
 **Assumptions**
 - The homeowner has installed EcoPower on their mobile device and has created an account on the application.
