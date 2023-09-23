@@ -13,13 +13,14 @@ The dashboard allows users to view detailed information about the energy consump
 - Smart appliances connected to system by homeowner
 
 **Assumptions**
-- The homeowner has installed EcoPower on their mobile device and has created an account on the app.
+- The homeowner has installed EcoPower on their mobile device and has created an account on the application.
+- The homeowner is logged into their account.
 - The homeowner has connected at least one smart appliance to their mobile device which EcoPower can read data from.
 
 **Steps**
-1. Homeowner taps on "View Dashboard" icon
+1. Homeowner navigates to the "Dashboard" section of the application
 2. Homeowner can scroll up or down to view information if needed
-3. Homeowner can tap on graphs to enlarge them and view additional information
+3. Homeowner can interact with graphs to enlarge them, explore specific time periods, and view different types of visualizations.
 
 **Variations**
 None
@@ -30,3 +31,4 @@ None
 None
 
 ## Contributions
+Jenessa - UC 2-1; System description
