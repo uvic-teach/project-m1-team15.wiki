@@ -3,12 +3,15 @@ EcoPower is a system that allows homeowners with smart appliances to monitor the
 
 ## Use Case View
 ### Use Case 2-1. View_Dashboard
-Description
-Actors
-Assumptions
-Steps
-Variations
-Non-Functional (optional)
-Issues
+**Description**
+
+**Actors**
+- Homeowner (primary)
+- Smart appliances connected to system by homeowner
+**Assumptions**
+**Steps**
+**Variations**
+**Non-Functional (optional)**
+**Issues**
 
 ## Contributions
