@@ -4,11 +4,13 @@ EcoPower is a system that allows homeowners with smart appliances to monitor the
 ## Use Case View
 ### Use Case 2-1. View_Dashboard
 **Description**
-
+The dashboard allows users to view detailed information about the energy consumption of their appliances in an intuitive visual format that includes graphs. 
 **Actors**
 - Homeowner (primary)
 - Smart appliances connected to system by homeowner
 **Assumptions**
+- The homeowner has installed EcoPower on their mobile device and has created an account on the app.
+- The homeowner has connected at least one smart appliance to their mobile device which EcoPower can read data from.
 **Steps**
 **Variations**
 **Non-Functional (optional)**
