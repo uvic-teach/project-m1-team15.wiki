@@ -2,6 +2,48 @@
 EcoPower is a system that allows homeowners with smart appliances to monitor their energy consumption in real time. Users can assess their energy needs virtually and make adjustments as needed, such as switching to energy-efficient appliances. The goal of EcoPower is to help people reduce their environmental footprint and save money on energy. 
 
 ## Use Case View
+### Use Case 1-1. Scheduling_Appointment
+
+#### Description
+
+**history** created 24/9/2023 Brent Machado.
+Users can schedule an in person appointment for technician to service
+
+#### Actors
+
+User (primary)
+Technician
+
+#### Assumptions
+
+None
+
+#### Steps
+
+1. User has need to schedule appointment
+   1. User is notified that in-person audit is available
+   2. User has registered and needs an initial appointment for connecting appliances
+2. User opens calendar view for upcoming appointments based on the service
+3. Technicians' availability is presented on the calendar
+4. User selects a date and time for appointment
+5. User receives notification of upcoming appointment prior to
+6. After appointment, technician uploads field notes to appointment and user receives customer-feedback survey
+7. Technician marks appointment as completed and schedules follow up if neccessary
+
+#### Variations
+
+None
+
+#### Non-Functional 
+
+**Audit duration:** time to conduct must not exceed 1 hour.
+**Initial Appointment duration:** time to conduct must not exceed 1 hour.
+
+#### Issues
+
+What if there are no times available for an initial appointment?
+
+
 ### Use Case 2-1. View_Dashboard
 
 **Description**
@@ -65,3 +107,10 @@ None
 Jenessa - UC 2-1; System description
 
 Amanda - UC 2-2
+
+|Team Member Name|Task|Contributed by|
+|------|------|------|
+|Jenessa|system description|started system description|
+|Jenessa|UC 2-1|created textual use case|
+|Amanda|UC 2-2|created textual use case|
+|Brent|UC 1-1|created textual use case|
