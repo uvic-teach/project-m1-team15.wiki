@@ -43,6 +43,7 @@ None
 #### Non-Functional 
 
 **Audit duration:** time to conduct must not exceed 1 hour.
+
 **Initial Appointment duration:** time to conduct must not exceed 1 hour.
 
 #### Issues
@@ -52,67 +53,64 @@ What if there are no times available for an initial appointment?
 
 ### Use Case 2-1. View_Dashboard
 
-**Description**
+#### Description
 
 The dashboard allows users to view detailed information about the energy consumption of their appliances in an intuitive visual format that includes graphs.
 
-**Actors**
+#### Actors
 - Homeowner (primary)
 
-**Assumptions**
+#### Assumptions
 - The homeowner has installed EcoPower on their mobile device and has created an account on the application.
 - The homeowner is logged into their account.
 - The homeowner has connected at least one smart appliance to their mobile device which EcoPower can read data from.
 
-**Steps**
+#### Steps
 1. Homeowner navigates to the "Dashboard" section of the application
 2. Homeowner can scroll up or down to view information if needed
 3. Homeowner can interact with graphs to enlarge them, explore specific time periods, and view different types of visualizations.
 
-**Variations**
+#### Variations
 None
 
-**Non-Functional (optional)**
+#### Non-Functional (optional)
 
-**Issues**
+#### Issues
 None
 
 ### Use Case 2-2. High_Energy_Usage_Warnings
 
-**Description**
+#### Description
 
 When one or more connected appliances consumes an above average amount of energy, the graph associated with it will have a warning message which allows users to get recommendations on how to improve energy usage.
 
-**Actors**
+#### Actors
 - Homeowner (primary)
 
-**Assumptions**
+#### Assumptions
 - The homeowner has installed EcoPower on their mobile device and has created an account on the application.
 - The homeowner is logged into their account.
 - The homeowner has connected at least one smart appliance to their mobile device which EcoPower can read data from.
 
-**Steps**
+#### Steps
 1. Homeowner navigates to the "Dashboard" section of the application
 2. Homeowner sees a warning message on one of the graphs
 3. Homeowner interacts with warning message to enlarge it
 4. Homeowner navigates to a recommendations page from warning message
 5. Homeowner chooses to follow a recommendation or chooses to ignore the warnings
 
-**Variations**
+#### Variations
 
 3.1 Homeowner interacts with graph associated with warning message
 
 3.2 Homeowner continues to see warning message until they interact with it and chooses next steps
 
-**Non-Functional (optional)**
+#### Non-Functional (optional)
 
-**Issues**
+#### Issues
 None
 
 ## Contributions
-Jenessa - UC 2-1; System description
-
-Amanda - UC 2-2
 
 |Team Member Name|Task|Contributed by|
 |------|------|------|
