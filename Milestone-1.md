@@ -51,8 +51,8 @@ When one or more connected appliances consumes an above average amount of energy
 5. Homeowner chooses to follow a recommendation or chooses to ignore the warnings
 
 **Variations**
-3.1. Homeowner interacts with graph associated with warning message
-3.2. Homeowner continues to see warning message until they interact with it and choose next steps
+- 3.1 Homeowner interacts with graph associated with warning message
+- 3.2 Homeowner continues to see warning message until they interact with it and chooses next steps
 
 **Non-Functional (optional)**
 
