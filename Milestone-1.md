@@ -1,5 +1,11 @@
 ## System Description
-EcoPower is a system that allows homeowners with smart appliances to monitor their energy consumption in real time. Users can assess their energy needs virtually and make adjustments as needed, such as switching to energy-efficient appliances. The goal of EcoPower is to help people reduce their environmental footprint and save money on energy. 
+EcoPower is a system that allows homeowners to monitor their energy consumption in real time. There are two ways that users can synchronize energy demands to the application: Through external manufacturer APIs and from low power IoT watt meters. The manufacturer APIs that we want to support are devices from Samsung, Amazon, and Google. (The low power watt meter would be our own personal patent? similiar to this (https://www.amazon.ca/Suraielec-Power-Energy-Meter-UPWMA01A/dp/B08GSPLZBN/ref=sr_1_5?keywords=Watt+Meter&qid=1695578431&sr=8-5) but is more of a plug in hub that sends data for each plug rather than displaying it on a screen.)
+
+Users can assess their energy needs virtually and make adjustments as needed, such as switching to energy-efficient appliances. (maybe talk about the monitoring here, and the need for in person audits)
+
+To achieve these goals, the system has been split into three microservices: a device connection service, a energy analysis service, and an audit/support scheduling system. (maybe give a sentence to explain stuff here) (we need to think about how these things communicate)
+
+As the energy sector transitions from fossil fuel to renewable energy sources, society requires granularity when monitoring and reducing electricity consumption. This is the goal of EcoPower - to help people reduce our environmental footprint and save money on energy.
 
 ## Use Case View
 ### Use Case 1-1. Scheduling_Appointment
