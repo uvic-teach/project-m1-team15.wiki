@@ -208,6 +208,31 @@ Homeowners can add/ connect a new device.
 
 None
 
+### Use Case 3-2. Removing Connected Electronic Devices
+
+### Description
+
+Homeowners can delete a connected device from their dashboard.
+
+### Actors
+- Homeowner (primary)
+- Connected Device
+
+### Assumptions
+
+* The homeowner has installed EcoPower on their mobile device and has created an account on the application.
+* The homeowner is logged into their account.
+
+### Steps
+
+1. Homeowner navigates to the dashboard section of the application.
+2. Homeowner selects “Manage connected devices”.
+3. Homeowner selects their device from the list, and clicks "Remove from My Profile".
+
+### Issues 
+
+None
+
 
 
 
@@ -224,3 +249,4 @@ None
 |Amanda|UC 2-2|created textual use case|
 |Brent|UC 1-1|created textual use case|
 |Anmol| UC 3-1| created textual use case|
+|Anmol| UC 3-2| created textual use case|
