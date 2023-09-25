@@ -233,7 +233,38 @@ Homeowners can delete a connected device from their dashboard.
 
 None
 
+### Use Case 3-3. User Registration
 
+### Description
+
+Homeowners can register for the service.
+
+### Actors
+- Homeowner (primary)
+
+### Assumptions
+
+* The homeowner has downloaded EcoPower on their device and has internet access.
+* The homeowner has an understanding of the English language and knows the appropriate details
+
+
+### Steps
+
+1. Homeowner accesses the application.
+2. Homeowner accesses the Registration page
+3. Homeowner enters their personal details
+4. Homeowner enters their house size and details
+5. Homeowner connects their smart devices to their account
+6. Homeowner books an initial consultation appointment
+
+
+### Variations
+
+None
+
+### Issues 
+
+None
 
 
 ## Contributions
@@ -250,3 +281,4 @@ None
 |Brent|UC 1-1|created textual use case|
 |Anmol| UC 3-1| created textual use case|
 |Anmol| UC 3-2| created textual use case|
+|Fawzan| UC 3-3| created textual use case|
