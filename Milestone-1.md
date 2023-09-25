@@ -8,60 +8,7 @@ To achieve these goals, the system has been split into three microservices: a de
 As the energy sector transitions from fossil fuel to renewable energy sources, society requires granularity when monitoring and reducing electricity consumption. This is the goal of EcoPower - to help people take control of their power. 
 
 ## Use Case View
-### Use Case 1-1. Connecting Electronic Devices
-
-#### Description
-
-Homeowners can add/ connect a new device.
-
-#### Actors
-- Homeowner (primary)
-
-#### Assumptions
-
-* The homeowner has installed EcoPower on their mobile device and has created an account on the application.
-* The homeowner is logged into their account.
-
-#### Steps
-
-1. Homeowner navigates to the dashboard section of the application.
-2. Homeowner selects "Add EcoPower supported device".
-3. Homeowner selects their device from the list, and clicks "Add to My Profile".
-
-#### Variations
-
-2.1 Homeowner's desired device might not be visible, if it is not supported.
-
-### Issues 
-
-None
-
-### Use Case 1-2. Removing Connected Electronic Devices
-
-#### Description
-
-Homeowners can delete a connected device from their dashboard.
-
-#### Actors
-- Homeowner (primary)
-- Connected Device
-
-#### Assumptions
-
-* The homeowner has installed EcoPower on their mobile device and has created an account on the application.
-* The homeowner is logged into their account.
-
-#### Steps
-
-1. Homeowner navigates to the dashboard section of the application.
-2. Homeowner selects “Manage connected devices”.
-3. Homeowner selects their device from the list, and clicks "Remove from My Profile".
-
-#### Issues 
-
-None
-
-### Use Case 1-3. User Registration
+### Use Case 1-1. User Registration
 
 #### Description
 
@@ -89,6 +36,61 @@ Homeowners can register for the service.
 #### Variations
 
 None
+
+#### Issues 
+
+None
+
+
+### Use Case 1-2. Connecting Electronic Devices
+
+#### Description
+
+Homeowners can add/connect a new device.
+
+#### Actors
+- Homeowner (primary)
+
+#### Assumptions
+
+* The homeowner has installed EcoPower on their mobile device and has created an account on the application.
+* The homeowner is logged into their account.
+
+#### Steps
+
+1. Homeowner navigates to the dashboard section of the application.
+2. Homeowner selects "Add EcoPower supported device".
+3. Homeowner selects their device from the list, and clicks "Add to My Profile".
+
+#### Variations
+
+2.1 Homeowner's desired device might not be visible, if it is not supported.
+
+### Issues 
+
+None
+
+
+### Use Case 1-3. Removing Connected Electronic Devices
+
+#### Description
+
+Homeowners can delete a connected device from their dashboard.
+
+#### Actors
+- Homeowner (primary)
+- Connected Device
+
+#### Assumptions
+
+* The homeowner has installed EcoPower on their mobile device and has created an account on the application.
+* The homeowner is logged into their account.
+
+#### Steps
+
+1. Homeowner navigates to the dashboard section of the application.
+2. Homeowner selects “Manage connected devices”.
+3. Homeowner selects their device from the list, and clicks "Remove from My Profile".
 
 #### Issues 
 
@@ -154,7 +156,7 @@ Homeowners can reschedule or cancel a previously scheduled appointment with a te
 - Timeframe: Homeowner may only freely reschedule an appointment if the previously scheduled appointment is greater than 48 hours in the future. If it is sooner than that, the homeowner must pay a small fee. 
 
 #### Issues
-none
+None
 
 
 ### Use Case 2-3. Conducting an In-Person Energy Audit of a Home 
@@ -186,7 +188,7 @@ Technician interacts with the system to conduct an energy audit of a homeowner�
 - Timeframe: Time to conduct audit should be under 2 hours. 
 
 #### Issues
-none
+None
 
 
 ### Use Case 3-1. View Dashboard
@@ -265,7 +267,7 @@ Homeowners can remotely cut or restore power to any connected device.
 4. System sends a signal to the power meter attached to the connected device and tells it to stop or start the flow of electricity. 
 
 #### Issues
-none
+None
 
 
 
