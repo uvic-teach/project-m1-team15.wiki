@@ -3,7 +3,7 @@ EcoPower is a system that allows homeowners to monitor their energy consumption 
 
 If homeowners are concerned about other energy needs that cannot be addressed through the application, they can schedule an in-person appointment with a technician to do an energy audit of their home. This audit would inspect for heat losses through insulation gaps, faulty wiring, unused appliances, and more. 
 
-To achieve these goals, the system has been split into three microservices: a device connection service, an energy analysis service, and an audit/support scheduling system. (maybe give a sentence to explain stuff here) (we need to think about how these things communicate)
+To achieve these goals, the system has been split into three microservices: a device connection service, an energy analysis/management service, and an audit/support scheduling system. (maybe give a sentence to explain stuff here) (we need to think about how these things communicate)
 
 As the energy sector transitions from fossil fuel to renewable energy sources, society requires granularity when monitoring and reducing electricity consumption. This is the goal of EcoPower - to help people take control of their power. 
 
@@ -159,6 +159,7 @@ None
 
 |Team Member Name|Task|Contributed by|
 |------|------|------|
+|Leslie|system description|added to system description|
 |Leslie|UC 1-3|created textual use case|
 |Leslie|UC 1-2|created textual use case|
 |Jenessa|system description|started system description|
