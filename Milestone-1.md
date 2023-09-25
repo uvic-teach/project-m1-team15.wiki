@@ -8,7 +8,7 @@ To achieve these goals, the system has been split into three microservices: a de
 As the energy sector transitions from fossil fuel to renewable energy sources, society requires granularity when monitoring and reducing electricity consumption. This is the goal of EcoPower - to help people take control of their power. 
 
 ## Use Case View
-### Use Case 1-1. Scheduling_Appointment
+### Use Case 1-1. Scheduling Appointment
 
 #### Description
 
@@ -41,7 +41,7 @@ Homeowners can schedule an in person appointment for technician to service
 What if there are no times available for an initial appointment?
 
 
-### Use Case 1-2. Modifying a scheduled appointment.
+### Use Case 1-2. Modifying Scheduled Appointment
 
 #### Description
 
@@ -70,7 +70,7 @@ Homeowners can reschedule or cancel a previously scheduled appointment with a te
 none
 
 
-### Use Case 1-3. Conducting an in-person energy audit of a home. 
+### Use Case 1-3. Conducting an In-Person Energy Audit of a Home 
 
 #### Description
 
