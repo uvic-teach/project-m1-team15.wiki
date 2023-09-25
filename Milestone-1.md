@@ -38,10 +38,6 @@ None
 6. After appointment, technician uploads field notes to appointment and user receives customer-feedback survey
 7. Technician marks appointment as completed and schedules follow up if neccessary
 
-#### Variations
-
-None
-
 #### Non-Functional 
 
 **Audit duration:** time to conduct must not exceed 1 hour.
@@ -52,6 +48,37 @@ None
 
 What if there are no times available for an initial appointment?
 
+
+### Use Case 1-2. Modifying a scheduled appointment.
+
+#### Description
+
+Homeowners can reschedule or cancel a previously scheduled appointment with a technician.
+
+#### Actors
+- Homeowner (primary)
+- Technician
+
+#### Assumptions
+- Homeowner has installed EcoPower on their mobile device and has created an account on the application.
+- Homeowner is logged into their account.
+- Homeowner has previously scheduled an appointment for some time that hasn’t passed yet.
+
+#### Steps
+1. Homeowner navigates to the ‘appointment’ section of the application.
+2. Homeowner selects “reschedule or cancel an appointment”.
+3. Homeowner interacts with the calendar to reschedule or cancel their appointment.
+4. Relevant technician is alerted of the modified appointment time.
+
+#### Variations
+none
+
+#### Non-Functional
+- Fault tolerance: rescheduling an appointment must be able to tolerate the sudden disconnection of the homeowner. 
+- Timeframe: Homeowner may only freely reschedule an appointment if the previously scheduled appointment is greater than 48 hours in the future. If it is sooner than that, the homeowner must pay a small fee. 
+
+#### Issues
+none
 
 ### Use Case 2-1. View_Dashboard
 
@@ -71,11 +98,6 @@ The dashboard allows users to view detailed information about the energy consump
 1. Homeowner navigates to the "Dashboard" section of the application
 2. Homeowner can scroll up or down to view information if needed
 3. Homeowner can interact with graphs to enlarge them, explore specific time periods, and view different types of visualizations.
-
-#### Variations
-None
-
-#### Non-Functional (optional)
 
 #### Issues
 None
@@ -107,8 +129,6 @@ When one or more connected appliances consumes an above average amount of energy
 3.1 Homeowner interacts with graph associated with warning message
 
 3.2 Homeowner continues to see warning message until they interact with it and chooses next steps
-
-#### Non-Functional (optional)
 
 #### Issues
 None
