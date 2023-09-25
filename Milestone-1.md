@@ -102,7 +102,7 @@ Technician interacts with the system to conduct an energy audit of a homeowner�
 none
 
 
-### Use Case 2-1. View_Dashboard
+### Use Case 2-1. View Dashboard
 
 #### Description
 
@@ -124,7 +124,7 @@ The dashboard allows users to view detailed information about the energy consump
 #### Issues
 None
 
-### Use Case 2-2. High_Energy_Usage_Warnings
+### Use Case 2-2. High Energy Usage Warnings
 
 #### Description
 
@@ -182,25 +182,25 @@ none
 
 ### Use Case 3-1. Connecting Electronic Devices
 
-### Description
+#### Description
 
 Homeowners can add/ connect a new device.
 
-### Actors
+#### Actors
 - Homeowner (primary)
 
-### Assumptions
+#### Assumptions
 
 * The homeowner has installed EcoPower on their mobile device and has created an account on the application.
 * The homeowner is logged into their account.
 
-### Steps
+#### Steps
 
 1. Homeowner navigates to the dashboard section of the application.
 2. Homeowner selects "Add EcoPower supported device".
 3. Homeowner selects their device from the list, and clicks "Add to My Profile".
 
-### Variations
+#### Variations
 
 2.1 Homeowner's desired device might not be visible, if it is not supported.
 
@@ -210,45 +210,45 @@ None
 
 ### Use Case 3-2. Removing Connected Electronic Devices
 
-### Description
+#### Description
 
 Homeowners can delete a connected device from their dashboard.
 
-### Actors
+#### Actors
 - Homeowner (primary)
 - Connected Device
 
-### Assumptions
+#### Assumptions
 
 * The homeowner has installed EcoPower on their mobile device and has created an account on the application.
 * The homeowner is logged into their account.
 
-### Steps
+#### Steps
 
 1. Homeowner navigates to the dashboard section of the application.
 2. Homeowner selects “Manage connected devices”.
 3. Homeowner selects their device from the list, and clicks "Remove from My Profile".
 
-### Issues 
+#### Issues 
 
 None
 
 ### Use Case 3-3. User Registration
 
-### Description
+#### Description
 
 Homeowners can register for the service.
 
-### Actors
+#### Actors
 - Homeowner (primary)
 
-### Assumptions
+#### Assumptions
 
 * The homeowner has downloaded EcoPower on their device and has internet access.
 * The homeowner has an understanding of the English language and knows the appropriate details
 
 
-### Steps
+#### Steps
 
 1. Homeowner accesses the application.
 2. Homeowner accesses the Registration page
@@ -258,11 +258,11 @@ Homeowners can register for the service.
 6. Homeowner books an initial consultation appointment
 
 
-### Variations
+#### Variations
 
 None
 
-### Issues 
+#### Issues 
 
 None
 
