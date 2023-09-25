@@ -180,6 +180,35 @@ Homeowners can remotely cut or restore power to any connected device.
 #### Issues
 none
 
+### Use Case 3-1. Connecting Electronic Devices
+
+### Description
+
+Homeowners can add/ connect a new device.
+
+### Actors
+- Homeowner (primary)
+
+### Assumptions
+
+* The homeowner has installed EcoPower on their mobile device and has created an account on the application.
+* The homeowner is logged into their account.
+
+### Steps
+
+1. Homeowner navigates to the dashboard section of the application.
+2. Homeowner selects "Add EcoPower supported device".
+3. Homeowner selects their device from the list, and clicks "Add to My Profile".
+
+### Variations
+
+2.1 Homeowner's desired device might not be visible, if it is not supported.
+
+### Issues 
+
+None
+
+
 
 
 ## Contributions
@@ -194,3 +223,4 @@ none
 |Jenessa|UC 2-1|created textual use case|
 |Amanda|UC 2-2|created textual use case|
 |Brent|UC 1-1|created textual use case|
+|Anmol| UC 3-1| created textual use case|
