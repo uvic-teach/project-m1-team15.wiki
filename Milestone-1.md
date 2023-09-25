@@ -8,179 +8,7 @@ To achieve these goals, the system has been split into three microservices: a de
 As the energy sector transitions from fossil fuel to renewable energy sources, society requires granularity when monitoring and reducing electricity consumption. This is the goal of EcoPower - to help people take control of their power. 
 
 ## Use Case View
-### Use Case 1-1. Scheduling Appointment
-
-#### Description
-
-**history** created 24/9/2023 Brent Machado.
-
-Homeowners can schedule an in person appointment for technician to service
-
-#### Actors
-- Homeowner (primary)
-- Technician
-
-#### Assumptions
-- Homeowner has installed EcoPower on their mobile device and has created an account on the application.
-- Homeowner is logged into their account.
-
-#### Steps
-1. Homeowner has need to schedule appointment
-   1. Homeowner is notified that in-person audit is available
-   2. Homeowner has registered and needs an initial appointment for connecting appliances
-2. Homeowner opens calendar view for upcoming appointments based on the service
-3. Technicians' availability is presented on the calendar
-4. Homeowner selects a date and time for appointment
-5. Homeowner receives notification of upcoming appointment prior to.
-6. Homeowner is notified when appointment is completed.
-
-#### Non-Functional 
-**Initial Appointment duration:** time to conduct must not exceed 1 hour.
-
-#### Issues
-What if there are no times available for an initial appointment?
-
-
-### Use Case 1-2. Modifying Scheduled Appointment
-
-#### Description
-
-Homeowners can reschedule or cancel a previously scheduled appointment with a technician.
-
-#### Actors
-- Homeowner (primary)
-- Technician
-
-#### Assumptions
-- Homeowner has installed EcoPower on their mobile device and has created an account on the application.
-- Homeowner is logged into their account.
-- Homeowner has previously scheduled an appointment for some time that hasn’t passed yet.
-
-#### Steps
-1. Homeowner navigates to the ‘appointment’ section of the application.
-2. Homeowner selects “reschedule or cancel an appointment”.
-3. Homeowner interacts with the calendar to reschedule or cancel their appointment.
-4. Relevant technician is alerted of the modified appointment time.
-
-#### Non-Functional
-- Fault tolerance: rescheduling an appointment must be able to tolerate the sudden disconnection of the homeowner. 
-- Timeframe: Homeowner may only freely reschedule an appointment if the previously scheduled appointment is greater than 48 hours in the future. If it is sooner than that, the homeowner must pay a small fee. 
-
-#### Issues
-none
-
-
-### Use Case 1-3. Conducting an In-Person Energy Audit of a Home 
-
-#### Description
-
-Technician interacts with the system to conduct an energy audit of a homeowner’s home by working through an interactive checklist and recording data. 
-
-#### Actors
-- Technician (primary)
-- Homeowner 
-
-#### Assumptions
-- Homeowner has installed EcoPower on their mobile device and has created an account on the application.
-- Homeowner is logged into their account.
-- Homeowner has scheduled an appointment for the current time. 
-- Technician has arrived at the home and is prepared to begin the audit. 
-
-#### Steps
-1. Technician navigates to the ‘audit checklist’.
-2. Technician works through the checklist, while recording important data on aspects of the home such as: insulation, appliances and lights. 
-3. Technician completes the audit and the system emails the homeowner the recorded findings. 
-4. Homeowner is emailed a customer-feedback survey. 
-
-#### Variations
-3.1. If Technician finds any safety hazards, they will alert the homeowner and explain the problem before leaving. 
-
-#### Non-Functional
-- Timeframe: Time to conduct audit should be under 2 hours. 
-
-#### Issues
-none
-
-
-### Use Case 2-1. View Dashboard
-
-#### Description
-
-The dashboard allows users to view detailed information about the energy consumption of their appliances in an intuitive visual format that includes graphs.
-
-#### Actors
-- Homeowner (primary)
-
-#### Assumptions
-- The homeowner has installed EcoPower on their mobile device and has created an account on the application.
-- The homeowner is logged into their account.
-- The homeowner has connected at least one smart appliance to their mobile device which EcoPower can read data from.
-
-#### Steps
-1. Homeowner navigates to the "Dashboard" section of the application
-2. Homeowner can scroll up or down to view information if needed
-3. Homeowner can interact with graphs to enlarge them, explore specific time periods, and view different types of visualizations.
-
-#### Issues
-None
-
-### Use Case 2-2. High Energy Usage Warnings
-
-#### Description
-
-When one or more connected appliances consumes an above average amount of energy, the graph associated with it will have a warning message which allows users to get recommendations on how to improve energy usage.
-
-#### Actors
-- Homeowner (primary)
-
-#### Assumptions
-- The homeowner has installed EcoPower on their mobile device and has created an account on the application.
-- The homeowner is logged into their account.
-- The homeowner has connected at least one smart appliance to their mobile device which EcoPower can read data from.
-- One connected smart appliance uses an above average amount of energy.
-
-#### Steps
-1. Homeowner navigates to the "Dashboard" section of the application
-2. Homeowner sees a warning message on one of the graphs
-3. Homeowner interacts with warning message to enlarge it
-4. Homeowner navigates to a recommendations page from warning message
-5. Homeowner chooses to follow a recommendation or chooses to ignore the warnings
-
-#### Variations
-
-3.1 Homeowner interacts with graph associated with warning message
-
-3.2 Homeowner continues to see warning message until they interact with it and chooses next steps
-
-#### Issues
-None
-
-
-### Use Case 2-3. Remotely Control Power to Appliance
-
-#### Description
-
-Homeowners can remotely cut or restore power to any connected device.
-
-#### Actors
-- Homeowner (primary)
-- Connected device
-
-#### Assumptions
-- Homeowner has installed EcoPower on their mobile device and has created an account on the application.
-- Homeowner is logged into their account.
-- Homeowner has connected at least one device to the app.
-
-#### Steps
-1. Homeowner navigates to the dashboard section of the application.
-2. Homeowner selects “manage connected devices”.
-3. Homeowner selects the device to cut or restore power to. 
-4. System sends a signal to the power meter attached to the connected device and tells it to stop or start the flow of electricity. 
-
-#### Issues
-none
-
-### Use Case 3-1. Connecting Electronic Devices
+### Use Case 1-1. Connecting Electronic Devices
 
 #### Description
 
@@ -208,7 +36,7 @@ Homeowners can add/ connect a new device.
 
 None
 
-### Use Case 3-2. Removing Connected Electronic Devices
+### Use Case 1-2. Removing Connected Electronic Devices
 
 #### Description
 
@@ -233,7 +61,7 @@ Homeowners can delete a connected device from their dashboard.
 
 None
 
-### Use Case 3-3. User Registration
+### Use Case 1-3. User Registration
 
 #### Description
 
@@ -267,18 +95,193 @@ None
 None
 
 
+### Use Case 2-1. Scheduling Appointment
+
+#### Description
+
+**history** created 24/9/2023 Brent Machado.
+
+Homeowners can schedule an in person appointment for technician to service
+
+#### Actors
+- Homeowner (primary)
+- Technician
+
+#### Assumptions
+- Homeowner has installed EcoPower on their mobile device and has created an account on the application.
+- Homeowner is logged into their account.
+
+#### Steps
+1. Homeowner has need to schedule appointment
+   1. Homeowner is notified that in-person audit is available
+   2. Homeowner has registered and needs an initial appointment for connecting appliances
+2. Homeowner opens calendar view for upcoming appointments based on the service
+3. Technicians' availability is presented on the calendar
+4. Homeowner selects a date and time for appointment
+5. Homeowner receives notification of upcoming appointment prior to.
+6. Homeowner is notified when appointment is completed.
+
+#### Non-Functional 
+**Initial Appointment duration:** time to conduct must not exceed 1 hour.
+
+#### Issues
+What if there are no times available for an initial appointment?
+
+
+### Use Case 2-2. Modifying Scheduled Appointment
+
+#### Description
+
+Homeowners can reschedule or cancel a previously scheduled appointment with a technician.
+
+#### Actors
+- Homeowner (primary)
+- Technician
+
+#### Assumptions
+- Homeowner has installed EcoPower on their mobile device and has created an account on the application.
+- Homeowner is logged into their account.
+- Homeowner has previously scheduled an appointment for some time that hasn’t passed yet.
+
+#### Steps
+1. Homeowner navigates to the ‘appointment’ section of the application.
+2. Homeowner selects “reschedule or cancel an appointment”.
+3. Homeowner interacts with the calendar to reschedule or cancel their appointment.
+4. Relevant technician is alerted of the modified appointment time.
+
+#### Non-Functional
+- Fault tolerance: rescheduling an appointment must be able to tolerate the sudden disconnection of the homeowner. 
+- Timeframe: Homeowner may only freely reschedule an appointment if the previously scheduled appointment is greater than 48 hours in the future. If it is sooner than that, the homeowner must pay a small fee. 
+
+#### Issues
+none
+
+
+### Use Case 2-3. Conducting an In-Person Energy Audit of a Home 
+
+#### Description
+
+Technician interacts with the system to conduct an energy audit of a homeowner’s home by working through an interactive checklist and recording data. 
+
+#### Actors
+- Technician (primary)
+- Homeowner 
+
+#### Assumptions
+- Homeowner has installed EcoPower on their mobile device and has created an account on the application.
+- Homeowner is logged into their account.
+- Homeowner has scheduled an appointment for the current time. 
+- Technician has arrived at the home and is prepared to begin the audit. 
+
+#### Steps
+1. Technician navigates to the ‘audit checklist’.
+2. Technician works through the checklist, while recording important data on aspects of the home such as: insulation, appliances and lights. 
+3. Technician completes the audit and the system emails the homeowner the recorded findings. 
+4. Homeowner is emailed a customer-feedback survey. 
+
+#### Variations
+3.1. If Technician finds any safety hazards, they will alert the homeowner and explain the problem before leaving. 
+
+#### Non-Functional
+- Timeframe: Time to conduct audit should be under 2 hours. 
+
+#### Issues
+none
+
+
+### Use Case 3-1. View Dashboard
+
+#### Description
+
+The dashboard allows users to view detailed information about the energy consumption of their appliances in an intuitive visual format that includes graphs.
+
+#### Actors
+- Homeowner (primary)
+
+#### Assumptions
+- The homeowner has installed EcoPower on their mobile device and has created an account on the application.
+- The homeowner is logged into their account.
+- The homeowner has connected at least one smart appliance to their mobile device which EcoPower can read data from.
+
+#### Steps
+1. Homeowner navigates to the "Dashboard" section of the application
+2. Homeowner can scroll up or down to view information if needed
+3. Homeowner can interact with graphs to enlarge them, explore specific time periods, and view different types of visualizations.
+
+#### Issues
+None
+
+### Use Case 3-2. High Energy Usage Warnings
+
+#### Description
+
+When one or more connected appliances consumes an above average amount of energy, the graph associated with it will have a warning message which allows users to get recommendations on how to improve energy usage.
+
+#### Actors
+- Homeowner (primary)
+
+#### Assumptions
+- The homeowner has installed EcoPower on their mobile device and has created an account on the application.
+- The homeowner is logged into their account.
+- The homeowner has connected at least one smart appliance to their mobile device which EcoPower can read data from.
+- One connected smart appliance uses an above average amount of energy.
+
+#### Steps
+1. Homeowner navigates to the "Dashboard" section of the application
+2. Homeowner sees a warning message on one of the graphs
+3. Homeowner interacts with warning message to enlarge it
+4. Homeowner navigates to a recommendations page from warning message
+5. Homeowner chooses to follow a recommendation or chooses to ignore the warnings
+
+#### Variations
+
+3.1 Homeowner interacts with graph associated with warning message
+
+3.2 Homeowner continues to see warning message until they interact with it and chooses next steps
+
+#### Issues
+None
+
+
+### Use Case 3-3. Remotely Control Power to Appliance
+
+#### Description
+
+Homeowners can remotely cut or restore power to any connected device.
+
+#### Actors
+- Homeowner (primary)
+- Connected device
+
+#### Assumptions
+- Homeowner has installed EcoPower on their mobile device and has created an account on the application.
+- Homeowner is logged into their account.
+- Homeowner has connected at least one device to the app.
+
+#### Steps
+1. Homeowner navigates to the dashboard section of the application.
+2. Homeowner selects “manage connected devices”.
+3. Homeowner selects the device to cut or restore power to. 
+4. System sends a signal to the power meter attached to the connected device and tells it to stop or start the flow of electricity. 
+
+#### Issues
+none
+
+
+
 ## Contributions
 
 |Team Member Name|Task|Contributed by|
 |------|------|------|
-|Leslie|UC 2-3|created textual use case|
+|Leslie|UC 3-3|created textual use case|
 |Leslie|system description|added to system description|
-|Leslie|UC 1-3|created textual use case|
-|Leslie|UC 1-2|created textual use case|
+|Leslie|UC 2-3|created textual use case|
+|Leslie|UC 2-2|created textual use case|
 |Jenessa|system description|started system description|
-|Jenessa|UC 2-1|created textual use case|
-|Amanda|UC 2-2|created textual use case|
-|Brent|UC 1-1|created textual use case|
-|Anmol| UC 3-1| created textual use case|
-|Anmol| UC 3-2| created textual use case|
-|Fawzan| UC 3-3| created textual use case|
+|Jenessa|UC 3-1|created textual use case|
+|Amanda|UC 3-2|created textual use case|
+|Brent|UC 2-1|created textual use case|
+|Anmol| UC 1-1| created textual use case|
+|Anmol| UC 1-2| created textual use case|
+|Fawzan| UC 1-3| created textual use case|
+|Fawzan| UC| reordered the use cases in order of|
