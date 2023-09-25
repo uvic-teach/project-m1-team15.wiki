@@ -14,38 +14,30 @@ As the energy sector transitions from fossil fuel to renewable energy sources, s
 
 **history** created 24/9/2023 Brent Machado.
 
-Users can schedule an in person appointment for technician to service
+Homeowners can schedule an in person appointment for technician to service
 
 #### Actors
-
-User (primary)
-
-Technician
+- Homeowner (primary)
+- Technician
 
 #### Assumptions
-
-None
+- Homeowner has installed EcoPower on their mobile device and has created an account on the application.
+- Homeowner is logged into their account.
 
 #### Steps
-
-1. User has need to schedule appointment
-   1. User is notified that in-person audit is available
-   2. User has registered and needs an initial appointment for connecting appliances
-2. User opens calendar view for upcoming appointments based on the service
+1. Homeowner has need to schedule appointment
+   1. Homeowner is notified that in-person audit is available
+   2. Homeowner has registered and needs an initial appointment for connecting appliances
+2. Homeowner opens calendar view for upcoming appointments based on the service
 3. Technicians' availability is presented on the calendar
-4. User selects a date and time for appointment
-5. User receives notification of upcoming appointment prior to
-6. After appointment, technician uploads field notes to appointment and user receives customer-feedback survey
-7. Technician marks appointment as completed and schedules follow up if neccessary
+4. Homeowner selects a date and time for appointment
+5. Homeowner receives notification of upcoming appointment prior to.
+6. Homeowner is notified when appointment is completed.
 
 #### Non-Functional 
-
-**Audit duration:** time to conduct must not exceed 1 hour.
-
 **Initial Appointment duration:** time to conduct must not exceed 1 hour.
 
 #### Issues
-
 What if there are no times available for an initial appointment?
 
 
@@ -76,6 +68,39 @@ Homeowners can reschedule or cancel a previously scheduled appointment with a te
 
 #### Issues
 none
+
+
+### Use Case 1-3. Conducting an in-person energy audit of a home. 
+
+#### Description
+
+Technician interacts with the system to conduct an energy audit of a homeowner’s home by working through an interactive checklist and recording data. 
+
+#### Actors
+- Technician (primary)
+- Homeowner 
+
+#### Assumptions
+- Homeowner has installed EcoPower on their mobile device and has created an account on the application.
+- Homeowner is logged into their account.
+- Homeowner has scheduled an appointment for the current time. 
+- Technician has arrived at the home and is prepared to begin the audit. 
+
+#### Steps
+1. Technician navigates to the ‘audit checklist’.
+2. Technician works through the checklist, while recording important data on aspects of the home such as: insulation, appliances and lights. 
+3. Technician completes the audit and the system emails the homeowner the recorded findings. 
+4. Homeowner is emailed a customer-feedback survey. 
+
+#### Variations
+3.1. If Technician finds any safety hazards, they will alert the homeowner and explain the problem before leaving. 
+
+#### Non-Functional
+- Timeframe: Time to conduct audit should be under 2 hours. 
+
+#### Issues
+none
+
 
 ### Use Case 2-1. View_Dashboard
 
@@ -134,6 +159,7 @@ None
 
 |Team Member Name|Task|Contributed by|
 |------|------|------|
+|Leslie|UC 1-3|created textual use case|
 |Leslie|UC 1-2|created textual use case|
 |Jenessa|system description|started system description|
 |Jenessa|UC 2-1|created textual use case|
