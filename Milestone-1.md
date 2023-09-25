@@ -155,10 +155,37 @@ When one or more connected appliances consumes an above average amount of energy
 #### Issues
 None
 
+
+### Use Case 2-3. Cutting/restoring power to an appliance.
+
+#### Description
+
+Homeowners can remotely cut or restore power to any connected device.
+
+#### Actors
+- Homeowner (primary)
+- Connected device
+
+#### Assumptions
+- Homeowner has installed EcoPower on their mobile device and has created an account on the application.
+- Homeowner is logged into their account.
+- Homeowner has connected at least one device to the app.
+
+#### Steps
+1. Homeowner navigates to the dashboard section of the application.
+2. Homeowner selects “manage connected devices”.
+3. Homeowner selects the device to cut or restore power to. 
+4. System sends a signal to the power meter attached to the connected device and tells it to stop or start the flow of electricity. 
+
+#### Issues
+none
+
+
 ## Contributions
 
 |Team Member Name|Task|Contributed by|
 |------|------|------|
+|Leslie|UC 2-3|created textual use case|
 |Leslie|system description|added to system description|
 |Leslie|UC 1-3|created textual use case|
 |Leslie|UC 1-2|created textual use case|
