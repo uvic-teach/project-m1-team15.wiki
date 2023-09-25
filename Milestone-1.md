@@ -134,6 +134,7 @@ None
 
 |Team Member Name|Task|Contributed by|
 |------|------|------|
+|Leslie|UC 1-2|created textual use case|
 |Jenessa|system description|started system description|
 |Jenessa|UC 2-1|created textual use case|
 |Amanda|UC 2-2|created textual use case|
