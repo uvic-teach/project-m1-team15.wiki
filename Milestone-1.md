@@ -70,9 +70,6 @@ Homeowners can reschedule or cancel a previously scheduled appointment with a te
 3. Homeowner interacts with the calendar to reschedule or cancel their appointment.
 4. Relevant technician is alerted of the modified appointment time.
 
-#### Variations
-none
-
 #### Non-Functional
 - Fault tolerance: rescheduling an appointment must be able to tolerate the sudden disconnection of the homeowner. 
 - Timeframe: Homeowner may only freely reschedule an appointment if the previously scheduled appointment is greater than 48 hours in the future. If it is sooner than that, the homeowner must pay a small fee. 
