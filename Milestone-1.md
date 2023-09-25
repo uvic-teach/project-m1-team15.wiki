@@ -7,6 +7,11 @@ To achieve these goals, the system has been split into three microservices: a de
 
 As the energy sector transitions from fossil fuel to renewable energy sources, society requires granularity when monitoring and reducing electricity consumption. This is the goal of EcoPower - to help people take control of their power. 
 
+## Use Case Diagram
+
+![Use Case Diagram Milestone 1 drawio](https://github.com/uvic-teach/project-m1-team15/assets/75967325/9f99d272-e8c9-4e12-a2d0-29254bdec792)
+
+
 ## Use Case View
 ### Use Case 1-1. User Registration
 
