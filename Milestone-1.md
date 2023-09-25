@@ -13,11 +13,13 @@ As the energy sector transitions from fossil fuel to renewable energy sources, s
 #### Description
 
 **history** created 24/9/2023 Brent Machado.
+
 Users can schedule an in person appointment for technician to service
 
 #### Actors
 
 User (primary)
+
 Technician
 
 #### Assumptions
@@ -91,6 +93,7 @@ When one or more connected appliances consumes an above average amount of energy
 - The homeowner has installed EcoPower on their mobile device and has created an account on the application.
 - The homeowner is logged into their account.
 - The homeowner has connected at least one smart appliance to their mobile device which EcoPower can read data from.
+- One connected smart appliance uses an above average amount of energy.
 
 #### Steps
 1. Homeowner navigates to the "Dashboard" section of the application
