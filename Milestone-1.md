@@ -156,7 +156,7 @@ When one or more connected appliances consumes an above average amount of energy
 None
 
 
-### Use Case 2-3. Cutting/restoring power to an appliance.
+### Use Case 2-3. Remotely Control Power to Appliance
 
 #### Description
 
