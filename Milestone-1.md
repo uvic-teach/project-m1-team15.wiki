@@ -106,8 +106,6 @@ None
 
 #### Description
 
-**history** created 24/9/2023 Brent Machado.
-
 Homeowners can schedule an in person appointment for technician to service
 
 #### Actors
