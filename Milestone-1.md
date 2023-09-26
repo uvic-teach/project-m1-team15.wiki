@@ -71,7 +71,7 @@ Homeowners can add/connect a new device.
 
 2.1 Homeowner's desired device might not be visible, if it is not supported.
 
-### Issues 
+#### Issues 
 
 None
 
