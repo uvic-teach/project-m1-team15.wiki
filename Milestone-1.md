@@ -287,12 +287,14 @@ None
 |Jenessa|system description|started system description|
 |Jenessa|UC 3-1|created textual use case|
 |Amanda|UC 3-2|created textual use case|
-|Amanda|UC|updated use case diagram on drawIO|
+|Amanda|use case diagram|updated use case diagram on drawIO for analytics dashboard service|
 |Amanda|system description|updated system description|
 |Brent|UC 2-1|created textual use case|
 |Anmol|UC 1-2|created textual use case|
 |Anmol|UC 1-3|created textual use case|
 |Fawzan|UC 1-1|created textual use case|
-|Fawzan|UC|reordered the use cases in order of|
+|Fawzan|Writeup|reordered the use cases in more of a conceptual sense|
+|Brent|use case diagram|created diagram and produced scheduling micro service|
+|Fawzan|use case diagram| produced use case diagram for registration service|
 
 
