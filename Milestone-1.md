@@ -288,6 +288,7 @@ None
 |Jenessa|UC 3-1|created textual use case|
 |Amanda|UC 3-2|created textual use case|
 |Amanda|UC|updated use case diagram on drawIO|
+|Amanda|UC|updated system description|
 |Brent|UC 2-1|created textual use case|
 |Anmol|UC 1-2|created textual use case|
 |Anmol|UC 1-3|created textual use case|
