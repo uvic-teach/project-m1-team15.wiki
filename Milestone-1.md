@@ -55,6 +55,7 @@ Homeowners can add/connect a new device.
 
 #### Actors
 - Homeowner (primary)
+- Connected devices
 
 #### Assumptions
 
@@ -224,6 +225,7 @@ When one or more connected appliances consumes an above average amount of energy
 
 #### Actors
 - Homeowner (primary)
+- Connected devices
 
 #### Assumptions
 - The homeowner has installed EcoPower on their mobile device and has created an account on the application.
@@ -294,5 +296,6 @@ None
 |Fawzan|Writeup|reordered the use cases in more of a conceptual sense|
 |Brent|use case diagram|created diagram and produced scheduling micro service|
 |Fawzan|use case diagram| produced use case diagram for registration service|
+|Leslie|use case diagram|updated use case diagram to include connected devices as an actor|
 
 
