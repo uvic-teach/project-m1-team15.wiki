@@ -3,11 +3,11 @@
 
 | Microservice         | Team Member |
 |----------------------|-------------|
-| Registration         |             |
-|                      |             |
-| Scheduling and Audit |             |
-|                      |             |
-| Analytics            |             |
-|                      |             |
+| Registration         |  Brent      |
+|                      |  Fawzan     |
+| Scheduling and Audit |  Leslie     |
+|                      |  Anmol      |
+| Analytics            |  Amanda     |
+|                      |  Jenessa    |
 
 
