@@ -1,3 +1,8 @@
+## Use Case Diagram
+
+![Use Case Diagram Milestone 1 drawio](https://github.com/uvic-teach/project-m1-team15/blob/main/final%20Use%20Case%20Diagram%20Milestone%201.drawio.png)
+
+## Use Case View
 ### Use Case 1-1. User Registration
 
 #### Description
