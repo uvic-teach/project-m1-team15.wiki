@@ -16,7 +16,7 @@
 |Fawzan|UC 1-1|created textual use case|
 |Fawzan|Writeup|reordered the use cases in more of a conceptual sense|
 |Brent|use case diagram|created diagram and produced scheduling micro service|
-
-# Milestone 2
 |Fawzan|use case diagram| produced use case diagram for registration service|
 |Leslie|use case diagram|updated use case diagram to include connected devices as an actor|
+
+# Milestone 2
