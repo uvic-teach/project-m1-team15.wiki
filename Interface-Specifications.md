@@ -1,0 +1,1 @@
+- Documentation for each interface or links to external site like Postman or Swaggerhub
