@@ -14,3 +14,8 @@ Description:
 ![3_2_SequenceDiagram drawio](https://github.com/uvic-teach/project-m1-team15/assets/75967325/a306be77-514c-4a33-b310-c158a645b568)
 
 Description: 
+
+### Use Case 3-3
+
+
+Description: 
