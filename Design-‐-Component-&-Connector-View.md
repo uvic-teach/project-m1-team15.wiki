@@ -15,7 +15,7 @@ Description:
 
 Description: 
 
-### Use Case 3-3
+### Use Case 3-3: Remotely Control Power to Appliance
 
 
 Description: 
