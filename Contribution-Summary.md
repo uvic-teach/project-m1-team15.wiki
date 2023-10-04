@@ -20,3 +20,6 @@
 |Leslie|use case diagram|updated use case diagram to include connected devices as an actor|
 
 # Milestone 2
+|Team Member Name|Task|Contributed by|
+|------|------|------|
+|Amanda|Sequence Diagrams|created initial version of 3-1 and 3-2 sequence diagrams|
