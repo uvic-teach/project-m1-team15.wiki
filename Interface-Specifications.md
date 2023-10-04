@@ -2,4 +2,5 @@
 
 ## Analytics
 required:
-- device/appliance list for a user
+- device/appliance list for a user `GetAllDevices(user)`
+- audit results available `HaveNewAuditResults(user)`
