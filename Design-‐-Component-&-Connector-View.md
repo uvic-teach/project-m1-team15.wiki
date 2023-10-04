@@ -10,12 +10,12 @@
 
 Description: 
 
-### Use Case 3-2
+### Use Case 3-2. High Energy Usage Warnings
 ![3_2_SequenceDiagram drawio](https://github.com/uvic-teach/project-m1-team15/assets/75967325/a306be77-514c-4a33-b310-c158a645b568)
 
 Description: 
 
-### Use Case 3-3: Remotely Control Power to Appliance
+### Use Case 3-3. Remotely Control Power to Appliance
 
 
 Description: 
