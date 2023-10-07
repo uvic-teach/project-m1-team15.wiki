@@ -8,7 +8,7 @@
 ### Use Case 3-1. View Dashboard
 ![3_1_SequenceDiagram drawio (1)](https://github.com/uvic-teach/project-m1-team15/assets/75967325/e1d01879-a1d7-416f-b258-0075f3e36480)
 
-Description: Homeowner access dashboard. Dashboard loads basic analytics for all devices connected to homeowner's account. These analytics are displayed on dashboard.
+Description: Homeowner accesses dashboard. Dashboard loads basic analytics for all devices connected to homeowner's account. These analytics are displayed on dashboard.
 
 ### Use Case 3-2. High Energy Usage Warnings
 ![3_2_SequenceDiagram drawio (1)](https://github.com/uvic-teach/project-m1-team15/assets/75967325/54071bcd-466c-493e-96d3-87d242b06fd5)
