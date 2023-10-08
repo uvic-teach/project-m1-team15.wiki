@@ -6,7 +6,7 @@
 ## Registration
 
 ### Use Case 1-1. User Registration
-![UC-3-1 Sequence Diagram](https://github.com/uvic-teach/project-m1-team15/SENG350_UseCase1.1_Seq.drawio.png)
+![UC-1-1 Sequence Diagram](https://github.com/uvic-teach/project-m1-team15/blob/main/SENG350_UseCase1.1_Seq.drawio.png)
 
 Description: Homeowner accesses Registration Page. The UI signals the Registration Service to add a user and their corresponding details. The Registration Service checks if the user exists. If the user does not exist, the Registration Database creates a new user profile and returns a success message. 
 
