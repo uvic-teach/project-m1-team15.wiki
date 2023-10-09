@@ -9,14 +9,14 @@
 |Jenessa|UC 3-1|created textual use case|
 |Jenessa|system description|started system description|
 |Amanda|UC 3-2|created textual use case|
-|Amanda|use case diagram|updated use case diagram on drawIO for analytics dashboard service|
 |Amanda|system description|updated system description|
-|Brent|use case diagram|created diagram and produced scheduling micro service|
+|Amanda|use case diagram|updated use case diagram on drawIO for analytics dashboard service|
 |Brent|UC 2-1|created textual use case|
+|Brent|use case diagram|created diagram and produced scheduling micro service|
 |Anmol|UC 1-2|created textual use case|
 |Anmol|UC 1-3|created textual use case|
-|Fawzan|use case diagram| produced use case diagram for registration service|
 |Fawzan|UC 1-1|created textual use case|
+|Fawzan|use case diagram| produced use case diagram for registration service|
 |Fawzan|Writeup|reordered the use cases in more of a conceptual sense|
 
 # Milestone 2
