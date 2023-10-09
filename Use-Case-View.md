@@ -4,33 +4,33 @@
 
 ## Use Case View
 
-### Use Case 1-1. User Registration
+### UC 1-1. User Registration
 
-**Description**  
+**Description: **  
 Homeowners can register for the service.
 
-**Actors**
-* Homeowner (primary)
+**Actors: **
+- Homeowner (primary)
 
-**Assumptions**
-* The homeowner has downloaded EcoPower on their device and has internet access.
-* The homeowner has an understanding of the English language and knows the appropriate details
+**Assumptions: **
+- The homeowner has downloaded EcoPower on their device and has internet access.
+- The homeowner has an understanding of the English language and knows the appropriate details.
 
-**Steps**
-1. Homeowner accesses the application.
+**Steps: **
+1. Homeowner accesses the application
 2. Homeowner accesses the Registration page
 3. Homeowner enters their personal details
 4. Homeowner enters their house size and details
 5. Homeowner connects their smart devices to their account
 6. Homeowner books an initial consultation appointment
 
-**Variations**  
+**Variations: **  
 None
 
-**Issues**  
+**Issues: **  
 None
 
-### Use Case 1-2. Connecting Electronic Devices
+### UC 1-2. Connecting Electronic Devices
 
 **Description**  
 Homeowners can add/connect a new device.
