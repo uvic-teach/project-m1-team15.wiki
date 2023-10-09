@@ -8,8 +8,8 @@
 |Leslie|use case diagram|updated use case diagram to include connected devices as an actor|
 |Jenessa|UC 3-1|created textual use case|
 |Jenessa|system description|started system description|
-|Amanda|use case diagram|updated use case diagram on drawIO for analytics dashboard service|
 |Amanda|UC 3-2|created textual use case|
+|Amanda|use case diagram|updated use case diagram on drawIO for analytics dashboard service|
 |Amanda|system description|updated system description|
 |Brent|use case diagram|created diagram and produced scheduling micro service|
 |Brent|UC 2-1|created textual use case|
