@@ -1,10 +1,10 @@
-## Use Case Diagram
+# Use Case Diagram
 
 ![Use Case Diagram Milestone 1 drawio](https://github.com/uvic-teach/project-m1-team15/blob/main/final%20Use%20Case%20Diagram%20Milestone%201.drawio.png)
 
-## Use Case View
+# Use Case View
 
-### UC 1-1. User Registration
+## UC 1-1. User Registration
 
 **Description:**  
 Homeowners can register for the service.
@@ -30,7 +30,7 @@ None
 **Issues:**  
 None
 
-### UC 1-2. Connecting Electronic Devices
+## UC 1-2. Connecting Electronic Devices
 
 **Description**  
 Homeowners can add/connect a new device.
@@ -54,7 +54,7 @@ Homeowners can add/connect a new device.
 **Issues**  
 None
 
-### Use Case 1-3. Removing Connected Electronic Devices
+## UC 1-3. Removing Connected Electronic Devices
 
 #### Description
 
@@ -80,7 +80,7 @@ Homeowners can delete a connected device from their dashboard.
 None
 
 
-### Use Case 2-1. Scheduling Appointment
+## UC 2-1. Scheduling Appointment
 
 #### Description
 
@@ -111,7 +111,7 @@ Homeowners can schedule an in person appointment for technician to service
 What if there are no times available for an initial appointment?
 
 
-### Use Case 2-2. Modifying Scheduled Appointment
+## UC 2-2. Modifying Scheduled Appointment
 
 #### Description
 
@@ -140,7 +140,7 @@ Homeowners can reschedule or cancel a previously scheduled appointment with a te
 None
 
 
-### Use Case 2-3. Conducting an In-Person Energy Audit of a Home 
+## UC 2-3. Conducting an In-Person Energy Audit of a Home 
 
 #### Description
 
@@ -172,7 +172,7 @@ Technician interacts with the system to conduct an energy audit of a homeownerâ€
 None
 
 
-### Use Case 3-1. View Dashboard
+## UC 3-1. View Dashboard
 
 #### Description
 
@@ -194,7 +194,7 @@ The dashboard allows users to view detailed information about the energy consump
 #### Issues
 None
 
-### Use Case 3-2. High Energy Usage Warnings
+## UC 3-2. High Energy Usage Warnings
 
 #### Description
 
@@ -227,7 +227,7 @@ When one or more connected appliances consumes an above average amount of energy
 None
 
 
-### Use Case 3-3. Remotely Control Power to Appliance
+## UC 3-3. Remotely Control Power to Appliance
 
 #### Description
 
