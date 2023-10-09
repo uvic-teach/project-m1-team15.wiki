@@ -5,7 +5,7 @@
 ## Use Case View
 ### Use Case 1-1. User Registration
 
-#### Description
+**Description**
 
 Homeowners can register for the service.
 
