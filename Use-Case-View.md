@@ -9,16 +9,14 @@
 **Description**  
 Homeowners can register for the service.
 
-**Actors**  
+**Actors**
 * Homeowner (primary)
 
-**Assumptions**  
+**Assumptions**
 * The homeowner has downloaded EcoPower on their device and has internet access.
 * The homeowner has an understanding of the English language and knows the appropriate details
 
-
-#### Steps
-
+**Steps**
 1. Homeowner accesses the application.
 2. Homeowner accesses the Registration page
 3. Homeowner enters their personal details
@@ -26,13 +24,10 @@ Homeowners can register for the service.
 5. Homeowner connects their smart devices to their account
 6. Homeowner books an initial consultation appointment
 
-
-#### Variations
-
+**Variations**
 None
 
-#### Issues 
-
+**Issues**
 None
 
 
