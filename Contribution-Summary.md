@@ -20,6 +20,6 @@
 |Fawzan|Writeup|reordered the use cases in more of a conceptual sense|
 
 # Milestone 2
-|Team Member Name|Task|Contributed by|
+|Team Member Name|Task|Description|
 |------|------|------|
 |Amanda|Sequence Diagrams|created initial version of 3-1 and 3-2 sequence diagrams|
