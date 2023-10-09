@@ -6,7 +6,7 @@
 
 ### UC 1-1. User Registration
 
-**Description: **  
+**Description:**  
 Homeowners can register for the service.
 
 **Actors: **
