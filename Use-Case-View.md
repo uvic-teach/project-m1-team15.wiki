@@ -24,42 +24,35 @@ Homeowners can register for the service.
 5. Homeowner connects their smart devices to their account
 6. Homeowner books an initial consultation appointment
 
-**Variations**
+**Variations**  
 None
 
-**Issues**
+**Issues**  
 None
-
 
 ### Use Case 1-2. Connecting Electronic Devices
 
-#### Description
-
+**Description**  
 Homeowners can add/connect a new device.
 
-#### Actors
-- Homeowner (primary)
-- Connected devices
+**Actors**
+* Homeowner (primary)
+* Connected devices
 
-#### Assumptions
-
+**Assumptions**
 * The homeowner has installed EcoPower on their mobile device and has created an account on the application.
 * The homeowner is logged into their account.
 
-#### Steps
-
+**Steps**
 1. Homeowner navigates to the dashboard section of the application.
 2. Homeowner selects "Add EcoPower supported device".
 3. Homeowner selects their device from the list, and clicks "Add to My Profile".
 
-#### Variations
-
+**Variations**  
 2.1 Homeowner's desired device might not be visible, if it is not supported.
 
-#### Issues 
-
+**Issues**  
 None
-
 
 ### Use Case 1-3. Removing Connected Electronic Devices
 
