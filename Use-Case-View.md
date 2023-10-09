@@ -9,10 +9,10 @@
 **Description**  
 Homeowners can register for the service.
 
-**Actors**
+**Actors**  
 * Homeowner (primary)
 
-**Assumptions**
+**Assumptions**  
 * The homeowner has downloaded EcoPower on their device and has internet access.
 * The homeowner has an understanding of the English language and knows the appropriate details
 
