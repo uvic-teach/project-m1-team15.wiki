@@ -10,11 +10,11 @@ This table shows which team members are working on each microservice component:
 
 | Microservice         | Team Member |
 |----------------------|-------------|
-| Registration         |  Brent      |
+| User Registration         |  Brent      |
 |                      |  Fawzan     |
-| Scheduling and Audit |  Leslie     |
+| Appointment Scheduling |  Leslie     |
 |                      |  Anmol      |
-| Analytics            |  Amanda     |
+| Data Analytics            |  Amanda     |
 |                      |  Jenessa    |
 
 
