@@ -2,7 +2,7 @@
 
 ![Use Case Diagram Milestone 1 drawio](https://github.com/uvic-teach/project-m1-team15/blob/main/final%20Use%20Case%20Diagram%20Milestone%201.drawio.png)
 
-# Use Case View
+# Use Cases
 
 ## UC 1-1. User Registration
 
@@ -80,19 +80,18 @@ None
 
 ## UC 2-1. Scheduling Appointment
 
-#### Description
+**Description:**  
+Homeowners can schedule an in-person appointment with a technician to service their home.
 
-Homeowners can schedule an in person appointment for technician to service
-
-#### Actors
+**Actors:**
 - Homeowner (primary)
 - Technician
 
-#### Assumptions
+**Assumptions:**
 - Homeowner has installed EcoPower on their mobile device and has created an account on the application.
 - Homeowner is logged into their account.
 
-#### Steps
+**Steps:**
 1. Homeowner has need to schedule appointment
    1. Homeowner is notified that in-person audit is available
    2. Homeowner has registered and needs an initial appointment for connecting appliances
@@ -102,12 +101,11 @@ Homeowners can schedule an in person appointment for technician to service
 5. Homeowner receives notification of upcoming appointment prior to.
 6. Homeowner is notified when appointment is completed.
 
-#### Non-Functional 
-**Initial Appointment duration:** time to conduct must not exceed 1 hour.
+**Non-Functional:**  
+Initial Appointment duration: time to conduct must not exceed 1 hour.
 
-#### Issues
+**Issues:**  
 What if there are no times available for an initial appointment?
-
 
 ## UC 2-2. Modifying Scheduled Appointment
 
