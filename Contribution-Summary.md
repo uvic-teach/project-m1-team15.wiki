@@ -24,3 +24,4 @@
 |------|------|------|
 |Amanda|Sequence Diagrams|created initial version of 3-1 and 3-2 sequence diagrams|
 |Jenessa|Sequence Diagrams|created initial version of 3-3 sequence diagram|
+|Jenessa|Use Case View|updated use case view on Wiki for better readability and easier navigation|
