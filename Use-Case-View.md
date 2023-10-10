@@ -109,140 +109,130 @@ What if there are no times available for an initial appointment?
 
 ## UC 2-2. Modifying Scheduled Appointment
 
-#### Description
-
+**Description:**  
 Homeowners can reschedule or cancel a previously scheduled appointment with a technician.
 
-#### Actors
+**Actors:**
 - Homeowner (primary)
 - Technician
 
-#### Assumptions
+**Assumptions:**
 - Homeowner has installed EcoPower on their mobile device and has created an account on the application.
 - Homeowner is logged into their account.
 - Homeowner has previously scheduled an appointment for some time that hasn’t passed yet.
 
-#### Steps
+**Steps:**
 1. Homeowner navigates to the ‘appointment’ section of the application.
 2. Homeowner selects “reschedule or cancel an appointment”.
 3. Homeowner interacts with the calendar to reschedule or cancel their appointment.
 4. Relevant technician is alerted of the modified appointment time.
 
-#### Non-Functional
+**Non-Functional:**
 - Fault tolerance: rescheduling an appointment must be able to tolerate the sudden disconnection of the homeowner. 
 - Timeframe: Homeowner may only freely reschedule an appointment if the previously scheduled appointment is greater than 48 hours in the future. If it is sooner than that, the homeowner must pay a small fee. 
 
-#### Issues
+**Issues:**  
 None
-
 
 ## UC 2-3. Conducting an In-Person Energy Audit of a Home 
 
-#### Description
-
+**Description:**  
 Technician interacts with the system to conduct an energy audit of a homeowner’s home by working through an interactive checklist and recording data. 
 
-#### Actors
+**Actors:**
 - Technician (primary)
 - Homeowner 
 
-#### Assumptions
+**Assumptions:**
 - Homeowner has installed EcoPower on their mobile device and has created an account on the application.
 - Homeowner is logged into their account.
 - Homeowner has scheduled an appointment for the current time. 
 - Technician has arrived at the home and is prepared to begin the audit. 
 
-#### Steps
+**Steps:**
 1. Technician navigates to the ‘audit checklist’.
 2. Technician works through the checklist, while recording important data on aspects of the home such as: insulation, appliances and lights. 
 3. Technician completes the audit and the system emails the homeowner the recorded findings. 
 4. Homeowner is emailed a customer-feedback survey. 
 
-#### Variations
+**Variations:**  
 3.1. If Technician finds any safety hazards, they will alert the homeowner and explain the problem before leaving. 
 
-#### Non-Functional
+**Non-Functional:**
 - Timeframe: Time to conduct audit should be under 2 hours. 
 
-#### Issues
+**Issues:**  
 None
-
 
 ## UC 3-1. View Dashboard
 
-#### Description
-
+**Description:**
 The dashboard allows users to view detailed information about the energy consumption of their appliances in an intuitive visual format that includes graphs.
 
-#### Actors
+**Actors:**
 - Homeowner (primary)
 
-#### Assumptions
+**Assumptions:**
 - The homeowner has installed EcoPower on their mobile device and has created an account on the application.
 - The homeowner is logged into their account.
 - The homeowner has connected at least one smart appliance to their mobile device which EcoPower can read data from.
 
-#### Steps
+**Steps:**
 1. Homeowner navigates to the "Dashboard" section of the application
 2. Homeowner can scroll up or down to view information if needed
 3. Homeowner can interact with graphs to enlarge them, explore specific time periods, and view different types of visualizations.
 
-#### Issues
+**Issues:**  
 None
 
 ## UC 3-2. High Energy Usage Warnings
 
-#### Description
-
+**Description:**  
 When one or more connected appliances consumes an above average amount of energy, the graph associated with it will have a warning message which allows users to get recommendations on how to improve energy usage.
 
-#### Actors
+**Actors:**
 - Homeowner (primary)
 - Connected devices
 
-#### Assumptions
+**Assumptions:**
 - The homeowner has installed EcoPower on their mobile device and has created an account on the application.
 - The homeowner is logged into their account.
 - The homeowner has connected at least one smart appliance to their mobile device which EcoPower can read data from.
 - One connected smart appliance uses an above average amount of energy.
 
-#### Steps
+**Steps:**
 1. Homeowner navigates to the "Dashboard" section of the application
 2. Homeowner sees a warning message on one of the graphs
 3. Homeowner interacts with warning message to enlarge it
 4. Homeowner navigates to a recommendations page from warning message
 5. Homeowner chooses to follow a recommendation or chooses to ignore the warnings
 
-#### Variations
-
-3.1 Homeowner interacts with graph associated with warning message
-
+**Variations:**  
+3.1 Homeowner interacts with graph associated with warning message  
 3.2 Homeowner continues to see warning message until they interact with it and chooses next steps
 
-#### Issues
+**Issues:**  
 None
-
 
 ## UC 3-3. Remotely Control Power to Appliance
 
-#### Description
-
+**Description:**  
 Homeowners can remotely cut or restore power to any connected device.
 
-#### Actors
+**Actors:**
 - Homeowner (primary)
 - Connected device
 
-#### Assumptions
+**Assumptions:**
 - Homeowner has installed EcoPower on their mobile device and has created an account on the application.
 - Homeowner is logged into their account.
 - Homeowner has connected at least one device to the app.
 
-#### Steps
+**Steps:**
 1. Homeowner navigates to the dashboard section of the application.
 2. Homeowner selects “manage connected devices”.
 3. Homeowner selects the device to cut or restore power to. 
 4. System sends a signal to the power meter attached to the connected device and tells it to stop or start the flow of electricity. 
 
-#### Issues
+**Issues:**  
 None
