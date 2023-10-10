@@ -3,28 +3,38 @@
 
 # Sequence Diagrams
 
-## Registration
+## User Registration
 
-### Use Case 1-1. User Registration
+### UC 1-1. User Registration
 ![UC-1-1 Sequence Diagram](https://github.com/uvic-teach/project-m1-team15/blob/main/SENG350_UseCase1.1_Seq.drawio.png)
 
-Description: Homeowner accesses Registration Page. The UI signals the Registration Service to add a user and their corresponding details. The Registration Service checks if the user exists. If the user does not exist, the Registration Database creates a new user profile and returns a success message. 
+**Description:**  
+Homeowner accesses Registration Page. The UI signals the Registration Service to add a user and their corresponding details. The Registration Service checks if the user exists. If the user does not exist, the Registration Database creates a new user profile and returns a success message. 
 
+## Appointment Scheduling
 
+### UC 2-1.
 
-## Analytics
+### UC 2-2.
 
-### Use Case 3-1. View Dashboard
+### UC 2-3.
+
+## Data Analytics
+
+### UC 3-1. View Dashboard
 ![UC-3-1 Sequence Diagram](https://github.com/uvic-teach/project-m1-team15/assets/75967325/e1d01879-a1d7-416f-b258-0075f3e36480)
 
-Description: Homeowner accesses dashboard. Dashboard loads basic analytics for all devices connected to homeowner's account. These analytics are displayed on dashboard.
+**Description:**  
+Homeowner accesses dashboard. Dashboard loads basic analytics for all devices connected to homeowner's account. These analytics are displayed on dashboard.
 
-### Use Case 3-2. High Energy Usage Warnings
+### UC 3-2. High Energy Usage Warnings
 ![UC-3-2 Sequence Diagram](https://github.com/uvic-teach/project-m1-team15/assets/75967325/54071bcd-466c-493e-96d3-87d242b06fd5)
 
-Description: Homeowner accesses dashboard. Dashboard loads basic analytics for all devices connected to homeowner's account. These analytics are displayed on dashboard. One of the devices has a warning message for high energy usage. Homeowner may interact with analytics for the device with a warning, which loads more detailed analytics on that device. Homeowner then interacts with warning message and is taken to a page with recommendations for reducing abnormal energy usage. The recommendations/warning message is marked as read, and homeowner can choose to take action or not.
+**Description:**  
+Homeowner accesses dashboard. Dashboard loads basic analytics for all devices connected to homeowner's account. These analytics are displayed on dashboard. One of the devices has a warning message for high energy usage. Homeowner may interact with analytics for the device with a warning, which loads more detailed analytics on that device. Homeowner then interacts with warning message and is taken to a page with recommendations for reducing abnormal energy usage. The recommendations/warning message is marked as read, and homeowner can choose to take action or not.
 
-### Use Case 3-3. Remotely Control Power to Appliance
+### UC 3-3. Remotely Control Power to Appliance
 ![UC-3-3 Sequence Diagram](https://github.com/uvic-teach/project-m1-team15/blob/main/3_3_SequenceDiagram.jpg)
 
-Description: 
+**Description:**  
+//Add here
