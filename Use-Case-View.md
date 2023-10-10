@@ -4,7 +4,9 @@
 
 # Use Cases
 
-## UC 1-1. User Registration
+## User Registration
+
+### UC 1-1. User Registration
 
 **Description:**  
 Homeowners can register for the service.
@@ -30,7 +32,7 @@ None
 **Issues:**  
 None
 
-## UC 1-2. Connecting Electronic Devices
+### UC 1-2. Connecting Electronic Devices
 
 **Description:**  
 Homeowners can add/connect a new device.
@@ -54,7 +56,7 @@ Homeowners can add/connect a new device.
 **Issues:**  
 None
 
-## UC 1-3. Removing Connected Electronic Devices
+### UC 1-3. Removing Connected Electronic Devices
 
 **Description:**  
 Homeowners can delete a connected device from their dashboard.
@@ -78,7 +80,9 @@ None
 **Issues:**  
 None
 
-## UC 2-1. Scheduling Appointment
+## Appointment Scheduling
+
+### UC 2-1. Scheduling Appointment
 
 **Description:**  
 Homeowners can schedule an in-person appointment with a technician to service their home.
@@ -107,7 +111,7 @@ Initial Appointment duration: time to conduct must not exceed 1 hour.
 **Issues:**  
 What if there are no times available for an initial appointment?
 
-## UC 2-2. Modifying Scheduled Appointment
+### UC 2-2. Modifying Scheduled Appointment
 
 **Description:**  
 Homeowners can reschedule or cancel a previously scheduled appointment with a technician.
@@ -134,7 +138,7 @@ Homeowners can reschedule or cancel a previously scheduled appointment with a te
 **Issues:**  
 None
 
-## UC 2-3. Conducting an In-Person Energy Audit of a Home 
+### UC 2-3. Conducting an In-Person Energy Audit of a Home 
 
 **Description:**  
 Technician interacts with the system to conduct an energy audit of a homeownerâ€™s home by working through an interactive checklist and recording data. 
@@ -164,7 +168,9 @@ Technician interacts with the system to conduct an energy audit of a homeownerâ€
 **Issues:**  
 None
 
-## UC 3-1. View Dashboard
+## Data Analytics
+
+### UC 3-1. View Dashboard
 
 **Description:**
 The dashboard allows users to view detailed information about the energy consumption of their appliances in an intuitive visual format that includes graphs.
@@ -185,7 +191,7 @@ The dashboard allows users to view detailed information about the energy consump
 **Issues:**  
 None
 
-## UC 3-2. High Energy Usage Warnings
+### UC 3-2. High Energy Usage Warnings
 
 **Description:**  
 When one or more connected appliances consumes an above average amount of energy, the graph associated with it will have a warning message which allows users to get recommendations on how to improve energy usage.
@@ -214,7 +220,7 @@ When one or more connected appliances consumes an above average amount of energy
 **Issues:**  
 None
 
-## UC 3-3. Remotely Control Power to Appliance
+### UC 3-3. Remotely Control Power to Appliance
 
 **Description:**  
 Homeowners can remotely cut or restore power to any connected device.
