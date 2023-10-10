@@ -1,5 +1,6 @@
 # Deployment Diagram
-// Add here  
+// Add deployment diagram here
+
 **Description:**  
 // Add description of chosen deployment technologies, broken down by microservice
 // Describe/show evidence of successful deployment of skeleton microservice stubs?
