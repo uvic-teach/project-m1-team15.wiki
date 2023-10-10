@@ -8,13 +8,11 @@
 # Team Responsibility Table
 This table shows which team members are working on each microservice component:
 
-| Microservice         | Team Member |
-|----------------------|-------------|
+| Microservice              | Team Member |
+|---------------------------|-------------|
 | User Registration         |  Brent      |
-|                      |  Fawzan     |
-| Appointment Scheduling |  Leslie     |
-|                      |  Anmol      |
+|                           |  Fawzan     |
+| Appointment Scheduling    |  Leslie     |
+|                           |  Anmol      |
 | Data Analytics            |  Amanda     |
-|                      |  Jenessa    |
-
-
+|                           |  Jenessa    |
