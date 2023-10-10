@@ -1,5 +1,11 @@
-- UML Deployment Diagram and textual description of chosen deployment technologies (per microservice). Describe and point out evidence that you have successfully deployment skeleton microservice stubs.
-- Team responsibility table showing which team members work on which microservice component
+# Deployment Diagram
+// Add here
+**Description:**  
+// Add description of chosen deployment technologies, broken down by microservice
+// Describe/show evidence of successful deployment of skeleton microservice stubs?
+
+# Team Responsibility Table
+This table shows which team members are working on each microservice component:
 
 | Microservice         | Team Member |
 |----------------------|-------------|
