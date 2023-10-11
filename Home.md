@@ -1,10 +1,12 @@
 Welcome to the project-m1-team15 wiki!
 
-## Milestone 1
-Our Submission (unmodified): 
-- [Combined Milestone 1](https://github.com/uvic-teach/project-m1-team15/wiki/Milestone-1)
+We have different repositories for each microservice.
+- [Registration Microservice](https://github.com/fawzanhussain/ecopower-registration)
+- Scheduling Microservice (not set up yet)
+- [Analytics Microservice](https://github.com/jenessahiggs/ecopower-analytics)
 
-Modified
+## Milestone 1
+Modified after Submission
 - [System Description](https://github.com/uvic-teach/project-m1-team15/wiki/System-Description)
 - [Use Cases](https://github.com/uvic-teach/project-m1-team15/wiki/Use-Case-View)
 - [Contributions](https://github.com/uvic-teach/project-m1-team15/wiki/Contribution-Summary)
