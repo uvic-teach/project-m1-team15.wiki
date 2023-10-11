@@ -22,8 +22,8 @@
 # Milestone 2
 |Team Member Name|Task|Description|
 |------|------|------|
-|Amanda|Sequence Diagrams|created initial version of 3-1 and 3-2 sequence diagrams|
-|Amanda|Deplpyment Diagram|created initial version of deployment diagram|
+|Amanda|Sequence Diagrams|created and updated 3-1 and 3-2 sequence diagrams|
+|Amanda|Deployment Diagram|created initial version of deployment diagram|
 |Amanda|Wiki Home Page|formatted GitHub wiki home page so that milestone submission can be easily found|
 |Jenessa|Sequence Diagrams|created initial version of 3-3 sequence diagram|
 |Jenessa|Use Case View|updated use case view on Wiki for better readability and easier navigation|
