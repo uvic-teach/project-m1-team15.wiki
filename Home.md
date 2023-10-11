@@ -13,7 +13,7 @@ Modified
 In Progress
 - [Component and Connector Diagram/Sequence Diagrams](https://github.com/uvic-teach/project-m1-team15/wiki/Design-%E2%80%90-Component-&-Connector-View)
 - [Interface Specifications](https://github.com/uvic-teach/project-m1-team15/wiki/Interface-Specifications)
-- [Deployment Diagram and Allocation of Microservices](https://github.com/uvic-teach/project-m1-team15/wiki/Allocation-View)
+- [Deployment Diagram/Allocation of Microservices](https://github.com/uvic-teach/project-m1-team15/wiki/Allocation-View)
 - [Contributions](https://github.com/uvic-teach/project-m1-team15/wiki/Contribution-Summary)
 
 ## Milestone 3
