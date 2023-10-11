@@ -1,10 +1,10 @@
 Welcome to the project-m1-team15 wiki!
 
 ## Milestone 1
-### Our submission (unmodified): 
+Our Submission (unmodified): 
 - [Combined Milestone 1](https://github.com/uvic-teach/project-m1-team15/wiki/Milestone-1)
 
-### Copied and modified:
+Modified
 - [System Description](https://github.com/uvic-teach/project-m1-team15/wiki/System-Description)
 - [Use Cases](https://github.com/uvic-teach/project-m1-team15/wiki/Use-Case-View)
 - [Contributions](https://github.com/uvic-teach/project-m1-team15/wiki/Contribution-Summary)
