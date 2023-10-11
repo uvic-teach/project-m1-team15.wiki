@@ -17,8 +17,16 @@ Homeowner accesses Registration Page. The UI signals the Registration Service to
 ## Appointment Scheduling
 
 ### UC 2-1.
+https://github.com/uvic-teach/project-m1-team15/blob/main/2_1_SequenceDiagram.png
+
+**Description:**
+TODO
 
 ### UC 2-2.
+https://github.com/uvic-teach/project-m1-team15/blob/main/2_2%20SequenceDiagram.png
+
+**Description:**
+TODO
 
 ### UC 2-3.
 
