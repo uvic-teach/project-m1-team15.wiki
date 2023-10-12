@@ -9,7 +9,7 @@ As the energy sector transitions from fossil fuel to renewable energy sources, s
 
 ## Use Case Diagram
 
-![Use Case Diagram Milestone 1 drawio](https://github.com/uvic-teach/project-m1-team15/blob/main/final%20Use%20Case%20Diagram%20Milestone%201.drawio.png)
+![Use Case Diagram Milestone 1 drawio](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-1/final%20Use%20Case%20Diagram%20Milestone%201.drawio.png)
 
 
 ## Use Case View
