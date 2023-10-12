@@ -2,7 +2,7 @@ Welcome to the project-m1-team15 wiki!
 
 We have different repositories for each microservice.
 - [Registration Microservice](https://github.com/fawzanhussain/ecopower-registration)
-- [Scheduling Microservice] (https://github.com/anmol-bhalla/EcoPower-Scheduling))
+- [Scheduling Microservice](https://github.com/anmol-bhalla/EcoPower-Scheduling))
 - [Analytics Microservice](https://github.com/jenessahiggs/ecopower-analytics)
 
 ## Milestone 1
