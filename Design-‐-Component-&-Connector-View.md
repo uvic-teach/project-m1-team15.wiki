@@ -14,6 +14,17 @@
 **Description:**  
 Homeowner accesses Registration Page. The UI signals the Registration Service to add a user and their corresponding details. The Registration Service checks if the user exists. If the user does not exist, the Registration Database creates a new user profile and returns a success message. 
 
+### UC 1-2. Connecting Electronic Devices
+![UC-1-2 Sequence Diagram](https://github.com/uvic-teach/project-m1-team15/blob/main/1_2%20SequenceDiagram.png.drawio.png)
+
+**Description:**  
+Homeowner accesses Registration Page. The UI signals the Registration Service to add a user and their corresponding details. The Registration Service checks if the user exists. If the user does not exist, the Registration Database creates a new user profile and returns a success message. 
+
+### UC 1-3. Removing Electronic Devices
+![UC-1-3 Sequence Diagram](https://github.com/uvic-teach/project-m1-team15/blob/main/1_3%20SequenceDiagram.png.drawio.png)
+
+**Description:**  
+Homeowner accesses Registration Page. The UI signals the Registration Service to add a user and their corresponding details. The Registration Service checks if the user exists. If the user does not exist, the Registration Database creates a new user profile and returns a success message. 
 ## Appointment Scheduling
 
 ### UC 2-1.
