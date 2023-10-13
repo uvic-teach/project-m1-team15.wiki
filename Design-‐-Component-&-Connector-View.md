@@ -42,7 +42,7 @@ TODO
 ![UC-2-3 Sequence Diagram](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-2/sequence-diagrams/2_3_Sequence_Diagram.png)
 
 **Description:**
-TODO
+Technician signs on to his scheduled appointment time. The UI signals the Analytics Service to generate an audit checklist for the registered devices. The Technician performs an audit, and passes it. If the devices prompt any error, the UI raises a flag with the Analytics Service, and the results are returned. The audit is completed and the Technician signs off. Final report generated is displayed to the Homeowner.
 
 ## Data Analytics
 
