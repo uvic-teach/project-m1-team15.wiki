@@ -39,6 +39,10 @@ TODO
 TODO
 
 ### UC 2-3.
+![UC-2-3 Sequence Diagram](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-2/sequence-diagrams/2_3_Sequence_Diagram.png)
+
+**Description:**
+TODO
 
 ## Data Analytics
 
