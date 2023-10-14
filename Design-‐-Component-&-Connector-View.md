@@ -27,19 +27,19 @@ The Homeowner fills out a form that includes the device information and vendor, 
 The homeowner click a button that is mapped to a particular device; this will invoke the removeDeviceButton API to the UI, where the UI will request to remove the device with the removeDevice API. An assertion is then made that asserts that the passed through user actually exists in the database; if True, then the Registration System will remove a device from the database with delDeviceRecord, and then remove the device history from the AnalyticsService with the removeDeviceHistory API. The return value indicate success or failure is returned to the user.
 
 ## Scheduling
-### UC 2-1.
-![UC-2-1 Sequence Diagram](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-2/sequence-diagrams/2_1_SequenceDiagram.png)
+### UC 2-1. Schedule Appointment
+![2_1_SequenceDiagram](https://github.com/uvic-teach/project-m1-team15/assets/75967325/6f404d80-670c-4581-b669-ec629dd35117)
 
 **Description:**
 The technician inputs their availability into the calendar UI. The UI will send this data to the scheduling service via the saveAvailability API which will save it in the scheduling database. When a homeowner presses the calendar button on their application, the UI will use the checkAvailbility API to get the scheduling service to return all of the information needed to display a calendar for the homeowner. The UI then displays all this data graphically. If the user inputs a valid appointment time, the UI invokes the scheduleAppointment API to get the scheduling service to save a new appointment date in the scheduling database. The UI receives a message from the scheduling service telling it if the appointment was successfully scheduled and the homeowner is alerted of their appointment status. If the appointment was successfully scheduled, the appropriate technician is alerted by the UI of the upcoming appointment. 
 
-### UC 2-2.
-![UC-2-2 Sequence Diagram](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-2/sequence-diagrams/2_2%20SequenceDiagram.png)
+### UC 2-2. Modifying Scheduled Appointment
+![2_2_SequenceDiagram](https://github.com/uvic-teach/project-m1-team15/assets/75967325/ebf2b532-e5ee-48f4-9a24-38e152164470)
 
 **Description:**
 When a homeowner presses the reschedule button on their application, the UI will use the checkAvailbility API to get the scheduling service to return all of the information needed to display a calendar for the homeowner. The UI then displays all this data graphically. If the user inputs a valid appointment time, the UI invokes the rescheduleAppointment API to get the scheduling service to edit the old appointment date in the scheduling database. The UI receives a message from the scheduling service telling it if the appointment was successfully rescheduled and the homeowner is alerted of their new appointment status. If the appointment was successfully rescheduled, the appropriate technician is alerted by the UI of the new time for the upcoming appointment. 
 
-### UC 2-3.
+### UC 2-3. Conducting an In-Person Energy Audit of a Home
 ![UC-2-3 Sequence Diagram](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-2/sequence-diagrams/2_3_Sequence_Diagram.png)
 
 **Description:**
