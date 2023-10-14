@@ -1,5 +1,5 @@
 # Component and Connectors (C&C) Diagram
-// Add here
+![C C_Diagram](https://github.com/uvic-teach/project-m1-team15/assets/75967325/4ba02785-205b-4ea3-ac08-3818ee08bbeb)
 
 **Description:**  
 // Add description of design here, explaining each microservice
@@ -26,6 +26,7 @@ The Homeowner fills out a form that includes the device information and vendor, 
 **Description:**  
 The homeowner click a button that is mapped to a particular device; this will invoke the removeDeviceButton API to the UI, where the UI will request to remove the device with the removeDevice API. An assertion is then made that asserts that the passed through user actually exists in the database; if True, then the Registration System will remove a device from the database with delDeviceRecord, and then remove the device history from the AnalyticsService with the removeDeviceHistory API. The return value indicate success or failure is returned to the user.
 
+## Scheduling
 ### UC 2-1.
 ![UC-2-1 Sequence Diagram](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-2/sequence-diagrams/2_1_SequenceDiagram.png)
 
