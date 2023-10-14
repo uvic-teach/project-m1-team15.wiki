@@ -1,5 +1,5 @@
 # Deployment Diagram
-// Add deployment diagram here
+![Deployment Diagram](https://github.com/uvic-teach/project-m1-team15/assets/75967325/1698b67b-b7c2-46de-bef5-391c71156b1a)
 
 **Description:**  
 // Add description of chosen deployment technologies, broken down by microservice  
