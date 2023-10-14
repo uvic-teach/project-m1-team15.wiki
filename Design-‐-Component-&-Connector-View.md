@@ -30,13 +30,13 @@ The homeowner click a button that is mapped to a particular device; this will in
 ![UC-2-1 Sequence Diagram](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-2/sequence-diagrams/2_1_SequenceDiagram.png)
 
 **Description:**
-TODO
+The technician inputs their availability into the calendar UI. The UI will send this data to the scheduling service via the saveAvailability API which will save it in the scheduling database. When a homeowner presses the calendar button on their application, the UI will use the checkAvailbility API to get the scheduling service to return all of the information needed to display a calendar for the homeowner. The UI then displays all this data graphically. If the user inputs a valid appointment time, the UI invokes the scheduleAppointment API to get the scheduling service to save a new appointment date in the scheduling database. The UI receives a message from the scheduling service telling it if the appointment was successfully scheduled and the homeowner is alerted of their appointment status. If the appointment was successfully scheduled, the appropriate technician is alerted by the UI of the upcoming appointment. 
 
 ### UC 2-2.
 ![UC-2-2 Sequence Diagram](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-2/sequence-diagrams/2_2%20SequenceDiagram.png)
 
 **Description:**
-TODO
+When a homeowner presses the reschedule button on their application, the UI will use the checkAvailbility API to get the scheduling service to return all of the information needed to display a calendar for the homeowner. The UI then displays all this data graphically. If the user inputs a valid appointment time, the UI invokes the rescheduleAppointment API to get the scheduling service to edit the old appointment date in the scheduling database. The UI receives a message from the scheduling service telling it if the appointment was successfully rescheduled and the homeowner is alerted of their new appointment status. If the appointment was successfully rescheduled, the appropriate technician is alerted by the UI of the new time for the upcoming appointment. 
 
 ### UC 2-3.
 ![UC-2-3 Sequence Diagram](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-2/sequence-diagrams/2_3_Sequence_Diagram.png)
