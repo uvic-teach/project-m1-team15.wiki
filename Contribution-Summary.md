@@ -32,3 +32,4 @@
 |Jenessa|Sequence Diagrams|created 3-3 sequence diagram|
 |Jenessa|Use Case View|updated use case view on Wiki for better readability and easier navigation|
 |Jenessa|C&C Diagram|further diagram formatting|
+|Jenessa|Skeleton Deployment|Skeleton code for data analytics microservice in main.py|
