@@ -14,6 +14,7 @@
 ### getAnalytics 
 
 **Syntax**
+
 `getAnalytics(device: Device, startDate: DateTime, endDate: Datetime): Analytics`
 
 **Description**
