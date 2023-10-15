@@ -22,11 +22,13 @@
 # Milestone 2
 |Team Member Name|Task|Description|
 |------|------|------|
-|Amanda|Sequence Diagrams|created and updated 3-1 and 3-2 sequence diagrams|
-|Amanda|Sequence Diagrams|wrote description for 3-1 and 3-2 sequence diagrams|
-|Amanda|Deployment Diagram|created initial version of deployment diagram|
+|Amanda|Sequence Diagrams|created and updated 3-1 and 3-2 sequence diagrams, added description to wiki, added audit check|
+|Amanda|Deployment Diagram|created and updated deployment diagram, added description to wiki|
 |Amanda|Wiki Home Page|formatted GitHub wiki home page so that milestone submission can be easily found|
-|Amanda|C&C Diagram|updated diagram to add data analysis interfaces, finish formatting, and add to wiki with description|
+|Amanda|C&C Diagram|updated diagram to add data analysis interfaces, finish formatting, and added to wiki with description|
+|Amanda|C&C Diagram|updated diagram to add startTrackingDevice interface|
+|Amanda|Skeleton Deployment|reorganize file structure, added audit check and start device tracking methods|
+|Amanda|Interface Specs|added a list of interfaces to wiki with formatting, completed data analytics interface specs|
 |Jenessa|Sequence Diagrams|created 3-3 sequence diagram|
 |Jenessa|Use Case View|updated use case view on Wiki for better readability and easier navigation|
 |Jenessa|C&C Diagram|further diagram formatting|
