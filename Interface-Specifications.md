@@ -100,6 +100,10 @@
 
 **Postconditions**
 
+**Error Handling**
+
+400 Bad Request: Pre conditions not met
+
 
 ### removeDevice
 **Syntax**
@@ -112,19 +116,23 @@
 
 **Postconditions**
 
+**Error Handling**
+
+400 Bad Request: Pre conditions not met
+
 ## Data Analysis
 ### getAnalytics 
 
 **Syntax**
 
-`getAnalytics(devices: Device[], startDate: DateTime, endDate: Datetime): Analytics[]`
+`getAnalytics(devices: string[], startDate: DateTime, endDate: Datetime): Analytics[]`
 
 **Description**
 
 Returns data about given devices from start to end dates.
 
 **Parameters**
-- devices (Device[]): list of objects with identifying information about devices
+- devices (string[]): list of strings representing a `device_id` that identifies devices
 - startDate (DateTime): earliest date and time to access data from
 - endDate (Datetime): latest date and time to access data from
 
@@ -143,18 +151,18 @@ Returns device data.
 ### getRecommendations 
 **Syntax**
 
-`getRecommendations(devices: Device[]): Recommendations[]`
+`getRecommendations(device_id: string): Recommendations[]`
 
 **Description**
 
-Returns a list of recommendations to improve energy usage for given devices.
+Returns a list of recommendations to improve energy usage for given device.
 
 **Parameters**
-- devices (Device[]): list of objects with identifying information about devices
+- device_id (string): identifies device to get recommendations about
 
 **Preconditions**
 
-Devices exist in data analytics database.
+Device exist in data analytics database.
 
 **Postconditions**
 
@@ -167,15 +175,22 @@ Returns recommendations.
 ### removeDeviceData
 **Syntax**
 
-`removeDeviceData(devices: Device[]): Boolean`
+`removeDeviceData(device_id: string): Void`
 
 **Description**
 
+Removes data associated with device from data analytics database. 
+
 **Parameters**
+- device_id (string): identifies device to remove
 
 **Preconditions**
 
+Device exists.
+
 **Postconditions**
+
+All data associated with device removed from data analytics database.
 
 **Error Handling**
 
@@ -184,13 +199,22 @@ Returns recommendations.
 ### startTrackingDevice
 **Syntax**
 
+`startTrackingDevice(device: Device): Void`
+
 **Description**
 
+Begins tracking energy usage of devices in data analytics database.
+
 **Parameters**
+- device (Device): an object with all required identifying information about device, like `device_id` and `manufacturer`
 
 **Preconditions**
 
+Connected to device.
+
 **Postconditions**
+
+Device added to data analytics database and microservice begins tracking energy usage of devices.
 
 **Error Handling**
 
