@@ -1,7 +1,7 @@
 - Documentation for each interface or links to external site like Postman or Swaggerhub
 
 ## User Registration
-### `createUser` 
+### createUser 
 **Syntax**
 
 **Description**
@@ -12,7 +12,7 @@
 
 **Postconditions**
 
-### `removeUser`
+### removeUser
 **Syntax**
 
 **Description**
@@ -23,7 +23,7 @@
 
 **Postconditions**
 
-### `authenticateUser`
+### authenticateUser
 **Syntax**
 
 **Description**
@@ -34,7 +34,7 @@
 
 **Postconditions**
 
-### `getUser`
+### getUser
 **Syntax**
 
 **Description**
@@ -45,9 +45,9 @@
 
 **Postconditions**
 
-### `getAllDevices`
+### getAllDevices
 
-### `getDevice`
+### getDevice
 **Syntax**
 
 **Description**
@@ -58,7 +58,7 @@
 
 **Postconditions**
 
-### `addDevice`
+### addDevice
 **Syntax**
 
 **Description**
@@ -69,7 +69,7 @@
 
 **Postconditions**
 
-### `removeDevice`
+### removeDevice
 **Syntax**
 
 **Description**
@@ -146,7 +146,7 @@ Returns device data.
 **Postconditions**
 
 ## Appointment Scheduling
-### `getTechnicianSchedule`
+### getTechnicianSchedule
 **Syntax**
 
 **Description**
@@ -157,7 +157,7 @@ Returns device data.
 
 **Postconditions**
 
-### `getCalendar`
+### getCalendar
 **Syntax**
 
 **Description**
@@ -168,7 +168,7 @@ Returns device data.
 
 **Postconditions**
 
-### `getAuditChecklist`
+### getAuditChecklist
 **Syntax**
 
 **Description**
@@ -179,7 +179,7 @@ Returns device data.
 
 **Postconditions**
 
-### `auditResultsAvail`
+### auditResultsAvail
 **Syntax**
 
 **Description**
@@ -190,7 +190,7 @@ Returns device data.
 
 **Postconditions**
  
-### `getAuditResults`
+### getAuditResults
 **Syntax**
 
 **Description**
