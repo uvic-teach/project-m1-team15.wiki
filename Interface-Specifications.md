@@ -1,14 +1,84 @@
 - Documentation for each interface or links to external site like Postman or Swaggerhub
 
 ## User Registration
-- `createUser` 
-- `removeUser`
-- `authenticateUser`
-- `getUser`
-- `getAllDevices`
-- `getDevice`
-- `addDevice`
-- `removeDevice`
+### `createUser` 
+**Syntax**
+
+**Description**
+
+**Parameters**
+
+**Preconditions**
+
+**Postconditions**
+
+### `removeUser`
+**Syntax**
+
+**Description**
+
+**Parameters**
+
+**Preconditions**
+
+**Postconditions**
+
+### `authenticateUser`
+**Syntax**
+
+**Description**
+
+**Parameters**
+
+**Preconditions**
+
+**Postconditions**
+
+### `getUser`
+**Syntax**
+
+**Description**
+
+**Parameters**
+
+**Preconditions**
+
+**Postconditions**
+
+### `getAllDevices`
+
+### `getDevice`
+**Syntax**
+
+**Description**
+
+**Parameters**
+
+**Preconditions**
+
+**Postconditions**
+
+### `addDevice`
+**Syntax**
+
+**Description**
+
+**Parameters**
+
+**Preconditions**
+
+**Postconditions**
+
+### `removeDevice`
+**Syntax**
+
+**Description**
+
+**Parameters**
+
+**Preconditions**
+
+**Postconditions**
 
 ## Data Analysis
 ### getAnalytics 
@@ -38,10 +108,10 @@ Returns device data.
 
 400 Bad Request: Pre conditions not met
 
-### getRecommedendations
+### getRecommendations 
 **Syntax**
 
-`getRecommedendations(devices: Device[]): Recommendations`
+`getRecommendations(devices: Device[]): Recommendations[]`
 
 **Description**
 
@@ -62,13 +132,71 @@ Returns device data.
 
 **Preconditions**
 
+**Postconditions**
+
+### startTrackingDeviceData
+**Syntax**
+
+**Description**
+
+**Parameters**
+
+**Preconditions**
 
 **Postconditions**
 
-
 ## Appointment Scheduling
-- `getTechnicianSchedule`
-- `getCalendar`
-- `getAuditChecklist`
-- `auditResultsAvail` 
-- `getAuditResults`
+### `getTechnicianSchedule`
+**Syntax**
+
+**Description**
+
+**Parameters**
+
+**Preconditions**
+
+**Postconditions**
+
+### `getCalendar`
+**Syntax**
+
+**Description**
+
+**Parameters**
+
+**Preconditions**
+
+**Postconditions**
+
+### `getAuditChecklist`
+**Syntax**
+
+**Description**
+
+**Parameters**
+
+**Preconditions**
+
+**Postconditions**
+
+### `auditResultsAvail`
+**Syntax**
+
+**Description**
+
+**Parameters**
+
+**Preconditions**
+
+**Postconditions**
+ 
+### `getAuditResults`
+**Syntax**
+
+**Description**
+
+**Parameters**
+
+**Preconditions**
+
+**Postconditions**
