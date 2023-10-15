@@ -1,5 +1,5 @@
 # Component and Connectors (C&C) Diagram
-![C C_Diagram V4](https://github.com/uvic-teach/project-m1-team15/assets/75967325/739ae83c-50b9-43e5-9630-56c456e080f9)
+![C C_Diagram V5](https://github.com/uvic-teach/project-m1-team15/assets/75967325/5193f385-248e-4529-9559-1ba3c60b70fd)
 
 **Description:**  
 There are three microservices; Data Analysis, User Registration, and Appointment Scheduling. 
@@ -7,10 +7,11 @@ There are three microservices; Data Analysis, User Registration, and Appointment
 User Registration stores a User Database with user data and the user's associated devices. 
 - Produces interfaces for users: `createUser`, `removeUser`, `authenticateUser`, and `getUser`
 - Produces interfaces for devices: `getAllDevices`, `getDevice`, `addDevice`, and `removeDevice`
-- Requires an interface from Data Analysis microservice: `removeDeviceData`
+- Requires interfaces from Data Analysis microservice: `removeDeviceData` and `startTrackingDevice`
 
 Data Analysis stores a Consumption Database with data on each device connected to EcoPower and its energy usage over time.
 - Produces interfaces for data analysis: `getAnalytics` and `getRecommedendations`
+- Produces interface to begin tracking device data: `startTrackingDevice`
 - Produces interface to remove device data: `removeDeviceData`
 - Requires interfaces from User Registration microservice: `getUser` and `getAllDevices`
 - Requires interface from Appointment Scheduling microservice: `auditResultsAvail`
@@ -66,16 +67,16 @@ Technician signs on to his scheduled appointment time. The UI signals the Analyt
 ## Data Analytics
 
 ### UC 3-1. View Dashboard
-![UC-3-1 Sequence Diagram](https://github.com/uvic-teach/project-m1-team15/assets/75967325/e1d01879-a1d7-416f-b258-0075f3e36480)
+![3_1_SequenceDiagram](https://github.com/uvic-teach/project-m1-team15/assets/75967325/8deb8f8f-7d94-4004-9f9a-77f9ee353804)
 
 **Description:**  
-Homeowner accesses dashboard. Dashboard loads basic analytics for all devices connected to homeowner's account. These analytics are displayed on dashboard.
+Homeowner accesses dashboard. Dashboard asynchronously checks if user has audit results available, and if so, will display a message on UI. Dashboard loads basic analytics for all devices connected to homeowner's account. These analytics are displayed on dashboard.
 
 ### UC 3-2. High Energy Usage Warnings
-![UC-3-2 Sequence Diagram](https://github.com/uvic-teach/project-m1-team15/assets/75967325/54071bcd-466c-493e-96d3-87d242b06fd5)
+![3_2_SequenceDiagram](https://github.com/uvic-teach/project-m1-team15/assets/75967325/a1fb0584-93ac-4c78-a2be-92d676338134)
 
 **Description:**  
-Homeowner accesses dashboard. Dashboard loads basic analytics for all devices connected to homeowner's account. These analytics are displayed on dashboard. One of the devices has a warning message for high energy usage. Homeowner may interact with analytics for the device with a warning, which loads more detailed analytics on that device. Homeowner then interacts with warning message and is taken to a page with recommendations for reducing abnormal energy usage. The recommendations/warning message is marked as read, and homeowner can choose to take action or not.
+Homeowner accesses dashboard. Dashboard asynchronously checks if user has audit results available, and if so, will display a message on UI. Dashboard loads basic analytics for all devices connected to homeowner's account. These analytics are displayed on dashboard. One of the devices has a warning message for high energy usage. Homeowner may interact with analytics for the device with a warning, which loads more detailed analytics on that device. Homeowner then interacts with warning message and is taken to a page with recommendations for reducing abnormal energy usage. The recommendations/warning message is marked as read, and homeowner can choose to take action or not.
 
 ### UC 3-3. Remotely Control Power to Appliance
 ![UC-3-3 Sequence Diagram](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-2/sequence-diagrams/3_3_SequenceDiagram.jpg)
