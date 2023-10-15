@@ -14,5 +14,5 @@ This table shows which team members are working on each microservice component:
 |                           |  Fawzan     |
 | Appointment Scheduling    |  Leslie     |
 |                           |  Anmol      |
-| Data Analytics            |  Amanda     |
+| Data Analysis             |  Amanda     |
 |                           |  Jenessa    |
