@@ -39,8 +39,32 @@ Returns device data.
 400 Bad Request: Pre conditions not met
 
 ### getRecommedendations
+**Syntax**
+
+`getRecommedendations(devices: Device[]): Recommendations`
+
+**Description**
+
+**Parameters**
+
+**Preconditions**
+
+**Postconditions**
 
 ### removeDeviceData
+**Syntax**
+
+`removeDeviceData(devices: Device[]): Boolean`
+
+**Description**
+
+**Parameters**
+
+**Preconditions**
+
+
+**Postconditions**
+
 
 ## Appointment Scheduling
 - `getTechnicianSchedule`
