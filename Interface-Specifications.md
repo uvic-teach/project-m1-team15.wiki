@@ -10,6 +10,10 @@
 
 **Postconditions**
 
+**Error Handling**
+
+400 Bad Request: Pre conditions not met
+
 ### removeUser
 **Syntax**
 
@@ -20,6 +24,10 @@
 **Preconditions**
 
 **Postconditions**
+
+**Error Handling**
+
+400 Bad Request: Pre conditions not met
 
 ### authenticateUser
 **Syntax**
@@ -32,6 +40,10 @@
 
 **Postconditions**
 
+**Error Handling**
+
+400 Bad Request: Pre conditions not met
+
 ### getUser
 **Syntax**
 
@@ -43,7 +55,24 @@
 
 **Postconditions**
 
+**Error Handling**
+
+400 Bad Request: Pre conditions not met
+
 ### getAllDevices
+**Syntax**
+
+**Description**
+
+**Parameters**
+
+**Preconditions**
+
+**Postconditions**
+
+**Error Handling**
+
+400 Bad Request: Pre conditions not met
 
 ### getDevice
 **Syntax**
@@ -56,6 +85,10 @@
 
 **Postconditions**
 
+**Error Handling**
+
+400 Bad Request: Pre conditions not met
+
 ### addDevice
 **Syntax**
 
@@ -66,6 +99,7 @@
 **Preconditions**
 
 **Postconditions**
+
 
 ### removeDevice
 **Syntax**
@@ -113,11 +147,22 @@ Returns device data.
 
 **Description**
 
+Returns a list of recommendations to improve energy usage for given devices.
+
 **Parameters**
+- devices (Device[]): list of objects with identifying information about devices
 
 **Preconditions**
 
+Devices exist in data analytics database.
+
 **Postconditions**
+
+Returns recommendations.
+
+**Error Handling**
+
+400 Bad Request: Pre conditions not met
 
 ### removeDeviceData
 **Syntax**
@@ -132,6 +177,10 @@ Returns device data.
 
 **Postconditions**
 
+**Error Handling**
+
+400 Bad Request: Pre conditions not met
+
 ### startTrackingDevice
 **Syntax**
 
@@ -142,6 +191,10 @@ Returns device data.
 **Preconditions**
 
 **Postconditions**
+
+**Error Handling**
+
+400 Bad Request: Pre conditions not met
 
 ## Appointment Scheduling
 ### getTechnicianSchedule
@@ -155,6 +208,10 @@ Returns device data.
 
 **Postconditions**
 
+**Error Handling**
+
+400 Bad Request: Pre conditions not met
+
 ### getCalendar
 **Syntax**
 
@@ -165,6 +222,10 @@ Returns device data.
 **Preconditions**
 
 **Postconditions**
+
+**Error Handling**
+
+400 Bad Request: Pre conditions not met
 
 ### getAuditChecklist
 **Syntax**
@@ -177,6 +238,10 @@ Returns device data.
 
 **Postconditions**
 
+**Error Handling**
+
+400 Bad Request: Pre conditions not met
+
 ### auditResultsAvail
 **Syntax**
 
@@ -187,6 +252,10 @@ Returns device data.
 **Preconditions**
 
 **Postconditions**
+
+**Error Handling**
+
+400 Bad Request: Pre conditions not met
  
 ### getAuditResults
 **Syntax**
@@ -198,3 +267,7 @@ Returns device data.
 **Preconditions**
 
 **Postconditions**
+
+**Error Handling**
+
+400 Bad Request: Pre conditions not met
