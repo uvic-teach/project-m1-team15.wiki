@@ -26,5 +26,6 @@
 |Amanda|Sequence Diagrams|wrote description for 3-1 and 3-2 sequence diagrams|
 |Amanda|Deployment Diagram|created initial version of deployment diagram|
 |Amanda|Wiki Home Page|formatted GitHub wiki home page so that milestone submission can be easily found|
+|Amanda|C&C Diagram|updated diagram to add data analysis interfaces, finish formatting, and add to wiki with description|
 |Jenessa|Sequence Diagrams|created initial version of 3-3 sequence diagram|
 |Jenessa|Use Case View|updated use case view on Wiki for better readability and easier navigation|
