@@ -32,7 +32,7 @@ State date is before end date, and end date is not after current date and time. 
 
 **Postconditions**
 
-Returns message history
+Returns device data.
 
 **Error Handling**
 
