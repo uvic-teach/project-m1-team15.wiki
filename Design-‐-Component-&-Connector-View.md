@@ -5,21 +5,21 @@
 There are three microservices; Data Analysis, User Registration, and Appointment Scheduling. 
 
 User Registration stores a User Database with user data and the user's associated devices. 
-- Produces interfaces for users: createUser, removeUser, authenticateUser, and getUser
-- Produces interfaces for devices: getAllDevices, getDevice, addDevice, and removeDevice
-- Requires an interface from Data Analysis microservice: removeDeviceData
+- Produces interfaces for users: `createUser`, `removeUser`, `authenticateUser`, and `getUser`
+- Produces interfaces for devices: `getAllDevices`, `getDevice`, `addDevice`, and `removeDevice`
+- Requires an interface from Data Analysis microservice: `removeDeviceData`
 
 Data Analysis stores a Consumption Database with data on each device connected to EcoPower and its energy usage over time.
-- Produces interfaces for data analysis: getAnalytics and getRecommedendations
-- Requires interfaces from User Registration microservice: getUser and getAllDevices
-- Requires interface from Appointment Scheduling microservice: auditResultsAvail
-- Requires interface from external system for each connected device: getConsumptionData
+- Produces interfaces for data analysis: `getAnalytics` and `getRecommedendations`
+- Requires interfaces from User Registration microservice: `getUser` and `getAllDevices`
+- Requires interface from Appointment Scheduling microservice: `auditResultsAvail`
+- Requires interface from external system for each connected device: `getConsumptionData`
 
 Appointment Scheduling stores an Event Database with data on scheduled in-person energy audits, technician's schedules, and the audit results.
-- Produces interfaces for scheduling an appointment: getTechnicianSchedule and get Calendar
-- Produces interface for technician to complete the audit: getAuditChecklist
-- Produces interfaces for audit results: auditResultsAvail and getAuditResults
-- Requires interfaces from User Registration microservice: getUser and getAllDevices
+- Produces interfaces for scheduling an appointment: `getTechnicianSchedule` and `getCalendar`
+- Produces interface for technician to complete the audit: `getAuditChecklist`
+- Produces interfaces for audit results: `auditResultsAvail` and `getAuditResults`
+- Requires interfaces from User Registration microservice: `getUser` and `getAllDevices`
 
 # Sequence Diagrams
 
