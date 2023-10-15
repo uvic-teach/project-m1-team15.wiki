@@ -14,9 +14,10 @@
 ### getAnalytics 
 
 **Syntax**
-getAnalytics(device: Device, startDate: DateTime, endDate: Datetime): Analytics
+`getAnalytics(device: Device, startDate: DateTime, endDate: Datetime): Analytics`
 
 **Description**
+
 Returns data about given device from start to end dates.
 
 **Parameters**
@@ -25,12 +26,15 @@ Returns data about given device from start to end dates.
 - endDate (Datetime): latest date and time to access data from
 
 **Preconditions**
+
 State date is before end date, and end date is not after current date and time. Start and end date are in PST.
 
 **Postconditions**
+
 Returns message history
 
 **Error Handling**
+
 400 Bad Request: Pre conditions not met
 
 - `getRecommedendations`
