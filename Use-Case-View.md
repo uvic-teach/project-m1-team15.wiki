@@ -188,6 +188,9 @@ The dashboard allows users to view detailed information about the energy consump
 2. Homeowner can scroll up or down to view information if needed
 3. Homeowner can interact with graphs to enlarge them, explore specific time periods, and view different types of visualizations.
 
+**Variations:** 
+2.1 If audit results are available, Homeowner can see message on UI directing them to audit results.
+
 **Issues:**  
 None
 
@@ -214,6 +217,7 @@ When one or more connected appliances consumes an above average amount of energy
 5. Homeowner chooses to follow a recommendation or chooses to ignore the warnings
 
 **Variations:**  
+2.1 If audit results are available, Homeowner can see message on UI directing them to audit results.
 3.1 Homeowner interacts with graph associated with warning message  
 3.2 Homeowner continues to see warning message until they interact with it and chooses next steps
 
