@@ -15,14 +15,14 @@
 
 **Syntax**
 
-`getAnalytics(device: Device, startDate: DateTime, endDate: Datetime): Analytics`
+`getAnalytics(devices: Device[], startDate: DateTime, endDate: Datetime): Analytics[]`
 
 **Description**
 
-Returns data about given device from start to end dates.
+Returns data about given devices from start to end dates.
 
 **Parameters**
-- device (Device): object with identifying information about device
+- devices (Device[]): list of objects with identifying information about devices
 - startDate (DateTime): earliest date and time to access data from
 - endDate (Datetime): latest date and time to access data from
 
@@ -38,8 +38,9 @@ Returns message history
 
 400 Bad Request: Pre conditions not met
 
-- `getRecommedendations`
-- `removeDeviceData`
+### getRecommedendations
+
+### removeDeviceData
 
 ## Appointment Scheduling
 - `getTechnicianSchedule`
