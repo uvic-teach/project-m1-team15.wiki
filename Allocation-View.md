@@ -9,11 +9,11 @@ Deployed application on Azure Container Application. There are three microservic
 # Team Responsibility Table
 This table shows which team members are working on each microservice component:
 
-| Microservice              | Team Member |
-|---------------------------|-------------|
-| User Registration         |  Brent      |
-|                           |  Fawzan     |
-| Appointment Scheduling    |  Leslie     |
-|                           |  Anmol      |
-| Data Analysis             |  Amanda     |
-|                           |  Jenessa    |
+| Microservice                            | Team Member |
+|-----------------------------------------|-------------|
+| User Registration ("Registration")      |  Brent      |
+|                                         |  Fawzan     |
+| Appointment Scheduling ("Scheduling")   |  Leslie     |
+|                                         |  Anmol      |
+| Data Analysis ("Analytics")             |  Amanda     |
+|                                         |  Jenessa    |
