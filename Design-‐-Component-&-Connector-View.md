@@ -11,6 +11,7 @@ User Registration stores a User Database with user data and the user's associate
 
 Data Analysis stores a Consumption Database with data on each device connected to EcoPower and its energy usage over time.
 - Produces interfaces for data analysis: `getAnalytics` and `getRecommedendations`
+- Produces interface to remove device data: `removeDeviceData`
 - Requires interfaces from User Registration microservice: `getUser` and `getAllDevices`
 - Requires interface from Appointment Scheduling microservice: `auditResultsAvail`
 - Requires interface from external system for each connected device: `getConsumptionData`
