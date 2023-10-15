@@ -1,5 +1,3 @@
-- Documentation for each interface or links to external site like Postman or Swaggerhub
-
 ## User Registration
 ### createUser 
 **Syntax**
@@ -134,7 +132,7 @@ Returns device data.
 
 **Postconditions**
 
-### startTrackingDeviceData
+### startTrackingDevice
 **Syntax**
 
 **Description**
