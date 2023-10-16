@@ -3,8 +3,8 @@
 The following C&C Diagram represents the architecture for the following microservices:
 
 - [User Registration](#user-registration)
-- [Data Analytics](#data-analytics)
 - [Appointment Scheduling](#appointment-scheduling)
+- [Data Analytics](#data-analytics)
 
 
 ![C C_Diagram V5](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-2/C%26C_Diagram.drawio.png)
