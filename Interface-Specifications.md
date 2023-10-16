@@ -37,14 +37,19 @@ Return true or false, once user has been created. If true, the account has been 
 
 ### removeUser
 **Syntax**
+'removeUser (userID: int): boolean'
 
 **Description**
+Removes user from the system, given the parameters
 
 **Parameters**
+- userID(int): integer count representing user count
 
 **Preconditions**
+userID represents the user’s account ID as an integer
 
 **Postconditions**
+Return true or false once user has been deleted. If true, the user has been deleted. If false, the deletion process has failed. 
 
 **Error Handling**
 - 400 Bad Request: Pre conditions not met
