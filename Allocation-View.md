@@ -27,7 +27,7 @@ Endpoints:
 
 - removeDevice: https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/<username>/devices
 
-- getAllDevices: https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/<username>/<deviceid>
+- getAllDevices: [https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/<username>/devices/<deviceid>](https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/<username>/devices/<deviceid>)
 
 ## Appointment Scheduling Microservice
 
