@@ -33,10 +33,6 @@
 |Jenessa|Use Case View|updated use case view on Wiki for better readability and easier navigation|
 |Jenessa|C&C Diagram|further diagram formatting|
 |Jenessa|Skeleton Deployment|Skeleton code for data analytics microservice in main.py|
-|Leslie|Sequence Diagram|Added diagrams and descriptions for 2-1 and 2-2|
-|Leslie|C&C Diagram|Added interfaces for scheduling microservice, updated description to include all scheduling microservice interfaces|
-|Leslie|Interface Specs|Added interface specifications for scheduling microservice|
-|Leslie|Skeleton Deployment|Skeleton code for scheduling microservice|
 |Anmol|Sequence Diagram|Added diagrams and description for 2-3|
 |Anmol|Deployment diagram| Updated diagram to specify software components|
 |Anmol|Wiki| Added anchor links to improve page navigation|
