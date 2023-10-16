@@ -10,7 +10,7 @@ Detailed Interface Specifications for the following Microservices:
 ### createUser 
 **Syntax**
 
-createUser (userID: int, userName: string, addressName: string, creationDate: DateTime): Boolean
+`createUser (userID: int, userName: string, addressName: string, creationDate: DateTime): Boolean`
 
 **Description**
 
