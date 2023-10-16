@@ -7,7 +7,7 @@ Each Ecopower Microservice operates within its own dedicated Azure Container App
 
 Furthermore, within the Azure Container App Environment, we introduce an essential component named "ecopowerregistry." This is an Azure Container Registry which serves  for efficiently managing and updating Docker containers throughout the development process.
 
-These microservices communicate to eachother through HTTP REST APIs. It's worth noting that these endpoints, while confined to the Azure Container Application and safeguarded within a virtual network, are temporarily made accessible to the public to showcase the initial skeleton implementation of the API framework.
+These microservices communicate to eachother through HTTP REST APIs. It's worth noting that these endpoints, while confined to the Azure Container Application Environment and safeguarded within a virtual network, are temporarily made accessible to the public to showcase the initial skeleton implementation of the API framework.
 
 ## User Registration Microservice
 
