@@ -33,13 +33,47 @@ Endpoints:
 
 Github Repository: https://github.com/anmol-bhalla/EcoPower-Scheduling
 
-Endpoints: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/
+Endpoints: 
+
+- Root: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/
+
+- getEvent: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<event>
+
+- deleteEvent: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<event>
+
+- editEvent: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<event>
+
+- createEvent: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<event>
+
+- getAudit: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<event>/audit
+
+- createAudit: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<event>/audit
+
+- deleteAudit: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<event>/audit
 
 ## Data Analysis Microservice
 
 Github Repository: https://github.com/jenessahiggs/ecopower-analytics
 
-Endpoints: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/
+Endpoints: 
+
+- Root: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/
+
+- getData: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<consumption>
+
+- deleteData: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<consumption>
+
+- startAnalytics: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<deviceinfo>
+
+- getAnalytics: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<deviceinfo>
+
+- deleteAnalytics: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<deviceinfo>
+
+- getRecommendations: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<recommendations>
+
+- removeRecommendations: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<recommendations>
+
+- auditResultsAvail: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/scheduling/<username>
 
 # Team Responsibility Table
 This table shows which team members are working on each microservice component:
