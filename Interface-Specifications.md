@@ -18,7 +18,6 @@ Detailed Interface Specifications for the following Microservices:
 Creates a new user in the system, given the parameters
 
 **Parameters**
-
 - userID(int): integer count representing user count
 - userName(string): string representing the user’s name
 - addressName(string): string representing the user’s address
@@ -26,12 +25,12 @@ Creates a new user in the system, given the parameters
 
 
 **Preconditions**
-
-creationDate represents the date that the account was opened in PST time. userName and addressName can contain a combination of numbers, symbols, characters and letters, to be inclusive of all members of the community. userID represents the user’s account ID as an integer
+- creationDate represents the date that the account was opened in PST time. 
+- userName and addressName can contain a combination of numbers, symbols, characters and letters, to be inclusive of all members of the community. 
+- userID represents the user’s account ID as an integer
 
 **Postconditions**
-
-Return true or false, once user has been created. If true, the account has been created. If false, the creation process has failed. 
+- Return true or false, once user has been created. If true, the account has been created. If false, the creation process has failed. 
 
 **Error Handling**
 - 400 Bad Request: Pre conditions not met
@@ -46,19 +45,15 @@ Return true or false, once user has been created. If true, the account has been 
 Removes user from the system, given the parameters
 
 **Parameters**
-
 - userID(int): integer count representing user count
 
 **Preconditions**
-
-userID represents the user’s account ID as an integer
+- userID represents the user’s account ID as an integer
 
 **Postconditions**
-
-Return true or false once user has been deleted. If true, the user has been deleted. If false, the deletion process has failed. 
+- Return true or false once user has been deleted. If true, the user has been deleted. If false, the deletion process has failed. 
 
 **Error Handling**
-
 - 400 Bad Request: Pre conditions not met
 
 ### authenticateUser
@@ -71,16 +66,13 @@ Return true or false once user has been deleted. If true, the user has been dele
 Authenticates whether or not a user is in the system, given the parameters
 
 **Parameters**
-
 - userName(string): string representing the user’s name 
 
 **Preconditions**
-
-userName can contain a combination of numbers, symbols, characters and letters, to be inclusive of all members of the community 
+- userName can contain a combination of numbers, symbols, characters and letters, to be inclusive of all members of the community 
 
 **Postconditions**
-
-Return true or false once user has been authenticated. If true, the user exists. If false, the user does not. 
+- Return true or false once user has been authenticated. If true, the user exists. If false, the user does not. 
 
 **Error Handling**
 - 400 Bad Request: Pre conditions not met
@@ -95,16 +87,13 @@ Return true or false once user has been authenticated. If true, the user exists.
 Gets user details from the system, given the user ID
 
 **Parameters**
-
 - userID(int): integer count representing user count
 
 **Preconditions**
-
-userID represents the user’s account ID as an integer
+- userID represents the user’s account ID as an integer
 
 **Postconditions**
-
-Return the user details once the function has been executed. 
+- Return the user details once the function has been executed. 
 
 **Error Handling**
 - 400 Bad Request: Pre conditions not met
@@ -112,46 +101,41 @@ Return the user details once the function has been executed.
 ### getAllDevices
 **Syntax**
 
-`getAllDevices(): String[]`
+`getAllDevices(user_id: int): String[]`
 
 **Description**
 
-Gets all device details from the system
+Gets all device details from the system for a given user.
 
 **Parameters**
-
-- N/A
+- user_id (int): unique identifier for user
 
 **Preconditions**
-
-N/A
+- user_id exists in database
 
 **Postconditions**
-
-Return all device details in a String array once the function has been executed. 
+- Return all device_id's in a String array once the function has been executed. 
 
 **Error Handling**
 - 400 Bad Request: Pre conditions not met
 
 ### getDevice
 **Syntax**
-`getDevice(userID): String[]`
+`getDevice(device_id: int): String[]`
 
 **Description**
 
-Gets a user’s device details from the system, given their userID
+Gets all device information for a given device id.
 
 **Parameters**
 
-- userID(int): integer count representing user count
+- device_id (int): unique identifier for the device
 
 **Preconditions**
-
-userID represents the user’s account ID as an integer
+- device_id exists in database
 
 **Postconditions**
-
-Return the user’s device details in a String array once the function has been executed. 
+- Return the device details in a string array once the function has been executed. 
 
 **Error Handling**
 - 400 Bad Request: Pre conditions not met
@@ -171,12 +155,10 @@ Adds a new device to a user, given the userID and a String of deviceDetails
 - deviceDetails[]: String of Device details
 
 **Preconditions**
-
-userID represents the user’s account ID as an integer and deviceDetails[] is a String array representing the device to be added
+- userID represents the user’s account ID as an integer and deviceDetails[] is a String array representing the device to be added
 
 **Postconditions**
-
-Return true or false once the device has been added. If true, the device has been added. If false, the device has not been added. 
+- Return true or false once the device has been added. If true, the device has been added. If false, the device has not been added. 
 
 **Error Handling**
 - 400 Bad Request: Pre conditions not met
@@ -192,18 +174,15 @@ Return true or false once the device has been added. If true, the device has bee
 Removes a new device to a user, given the userID and a String of deviceDetails
 
 **Parameters**
-
 - userID(int): integer count representing user count
 - deviceDetails[]: String of Device details
 
 
 **Preconditions**
-
-userID represents the user’s account ID as an integer and deviceDetails[] is a String array representing the device to be added
+- userID represents the user’s account ID as an integer and deviceDetails[] is a String array representing the device to be added
 
 **Postconditions**
-
-Return true or false once the device has been removed. If true, the device has been removed. If false, the device has not been removed. 
+- Return true or false once the device has been removed. If true, the device has been removed. If false, the device has not been removed. 
 
 **Error Handling**
 - 400 Bad Request: Pre conditions not met
