@@ -13,19 +13,33 @@ These microservices communicate to eachother through HTTP REST APIs. It's worth 
 
 Github Repository: https://github.com/fawzanhussain/ecopower-registration
 
-Endpoint: https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/
+Endpoints: 
+
+- Root: https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/
+
+- createUser: https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users
+
+- getUser: https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/<username>
+
+- deleteUser: https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/<username>
+
+- createDevice: https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/<username>/devices
+
+- removeDevice: https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/<username>/devices
+
+- getAllDevices: https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/<username>/<deviceid>
 
 ## Appointment Scheduling Microservice
 
 Github Repository: https://github.com/anmol-bhalla/EcoPower-Scheduling
 
-Endpoint: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/
+Endpoints: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/
 
 ## Data Analysis Microservice
 
 Github Repository: https://github.com/jenessahiggs/ecopower-analytics
 
-Endpoint: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/
+Endpoints: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/
 
 # Team Responsibility Table
 This table shows which team members are working on each microservice component:
