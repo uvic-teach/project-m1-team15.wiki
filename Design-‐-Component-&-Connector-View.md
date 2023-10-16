@@ -1,4 +1,12 @@
 # Component and Connectors (C&C) Diagram
+
+The following C&C Diagram represents the architecture for the following microservices:
+
+- [User Registration](#user-registration)
+- [Data Analytics](#data-analytics)
+- [Appointment Scheduling](#appointment-scheduling)
+
+
 ![C C_Diagram V5](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-2/C%26C_Diagram.drawio.png)
 
 **Description:**  
@@ -25,7 +33,7 @@ Appointment Scheduling stores an Event Database with data on scheduled in-person
 
 # Sequence Diagrams
 
-## User Registration
+<h1 id="user-registration">User Registration</h1>
 
 ### UC 1-1. User Registration
 ![UC-1-1 Sequence Diagram](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-2/sequence-diagrams/SENG350_UseCase1.1_Seq.drawio.png)
@@ -45,7 +53,7 @@ The Homeowner fills out a form that includes the device information and vendor, 
 **Description:**  
 The homeowner click a button that is mapped to a particular device; this will invoke the removeDeviceButton API to the UI, where the UI will request to remove the device with the removeDevice API. An assertion is then made that asserts that the passed through user actually exists in the database; if True, then the Registration System will remove a device from the database with delDeviceRecord, and then remove the device history from the AnalyticsService with the removeDeviceHistory API. The return value indicate success or failure is returned to the user.
 
-## Scheduling
+<h1 id="appointment-scheduling">Appointment Scheduling</h1>
 ### UC 2-1. Schedule Appointment
 ![2_1_SequenceDiagram](https://github.com/uvic-teach/project-m1-team15/assets/75967325/6f404d80-670c-4581-b669-ec629dd35117)
 
@@ -64,7 +72,7 @@ When a homeowner presses the reschedule button on their application, the UI will
 **Description:**
 Technician signs on to his scheduled appointment time. The UI signals the Analytics Service to generate an audit checklist for the registered devices. The Technician performs an audit, and passes it. If the devices prompt any error, the UI raises a flag with the Analytics Service, and the results are returned. The audit is completed and the Technician signs off. Final report generated is displayed to the Homeowner.
 
-## Data Analytics
+<h1 id="data-analytics">Data Analytics</h1>
 
 ### UC 3-1. View Dashboard
 ![3_1_SequenceDiagram](https://github.com/uvic-teach/project-m1-team15/assets/75967325/8deb8f8f-7d94-4004-9f9a-77f9ee353804)
