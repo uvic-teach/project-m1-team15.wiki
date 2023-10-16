@@ -41,6 +41,8 @@
 |Brent|Wiki|Reorganize drawio file structure to be separated by milestone number|
 |Brent|Sequence Diagram|Added diagrams and description for 1-2 and 1-3|
 |Brent|C&CDiagram|Started C&C diagram|
+|Brent|Allocation View|updated deployment diagrams|
+|Brent|Allocation View|updated textual description|
 |Fawzan|Sequence Diagram|Added diagram and description for 1-1|
 |Fawzan|Interface Specs|Added interface specifications for registration microservice|
 |Fawzan|C&C Diagram|Updated diagram to include scheduler|
