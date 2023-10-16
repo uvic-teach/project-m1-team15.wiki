@@ -371,7 +371,7 @@ Analyzes data about a particular user and their devices, then produces a checkli
 
 ### rescheduleAppointment
 **Syntax**
-`rescheduleAppointment(appointment: DateTime, newAppointment: DateTime): apptScheduled`
+`rescheduleAppointment(appointment: DateTime, newAppointment: DateTime): boolean`
 
 **Description**
 
@@ -415,7 +415,7 @@ Returns a list of all scheduled appointments for a given user
 ### scheduleAppointment
 **Syntax**
 
-`scheduleAppointment(newAppointment: DateTime): apptScheduled`
+`scheduleAppointment(newAppointment: DateTime): boolean`
 
 **Description**
 
@@ -436,7 +436,7 @@ schedules an appointment at the given time.
 ### saveAuditResults
 **Syntax**
 
-`saveAuditResults(auditResults: string[]): resultsSaved`
+`saveAuditResults(auditResults: string[]): boolean`
 
 **Description**
 
@@ -457,7 +457,7 @@ saves the results of an audit as input by a technician.
 ### auditResultsAvail
 **Syntax**
 
-`auditResultsAvail(appointment: DateTime): avail`
+`auditResultsAvail(appointment: DateTime): boolean`
 
 **Description**
 
