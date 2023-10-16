@@ -37,7 +37,7 @@ Return true or false, once user has been created. If true, the account has been 
 
 ### removeUser
 **Syntax**
-'removeUser (userID: int): boolean'
+`removeUser (userID: int): boolean`
 
 **Description**
 Removes user from the system, given the parameters
