@@ -1,8 +1,10 @@
 Detailed Interface Specifications for the following Microservices:
 
-- [User Registration](#user-registration)
-- [Data Analysis](#data-analysis)
-- [Appointment Scheduling](#appointment-scheduling)
+- [**User Registration**](#user-registration)
+- [**Data Analysis**](#data-analysis)
+- [**Appointment Scheduling**](#appointment-scheduling)
+
+
 
 <h1 id="user-registration">User Registration</h1>
 ### createUser 
