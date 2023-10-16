@@ -129,7 +129,10 @@ Returns data about given devices from start to end dates.
 - endDate (Datetime): latest date and time to access data from
 
 **Preconditions**
-- State date is before end date, and end date is not after current date and time. Start and end date are in PST.
+- Devices exist in database.
+- State date is before end date.
+- End date is current time or in the past. 
+- Start and end date are in same time zone as database. 
 
 **Postconditions**
 - Returns device data.
