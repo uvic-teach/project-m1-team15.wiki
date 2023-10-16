@@ -1,5 +1,5 @@
 # Deployment Diagram
-![Deployment Diagram-2 drawio](https://github.com/uvic-teach/project-m1-team15/assets/75967325/13f1c7a6-6efb-4224-ad35-dd5e60df285f)
+![Deployment Diagram-2 drawio](https://github.com/uvic-teach/project-m1-team15/milestone-2/Deployment%20Diagram-2.png)
 
 **Description:**  
 
