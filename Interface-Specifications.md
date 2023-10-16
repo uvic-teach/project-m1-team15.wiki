@@ -7,6 +7,7 @@ Detailed Interface Specifications for the following Microservices:
 
 
 <h1 id="user-registration">User Registration</h1>
+
 ### createUser 
 **Syntax**
 
@@ -208,6 +209,7 @@ Return true or false once the device has been removed. If true, the device has b
 - 400 Bad Request: Pre conditions not met
 
 <h1 id="data-analysis">Data Analysis</h1>
+
 ### getAnalytics 
 
 **Syntax**
@@ -300,6 +302,7 @@ Begins tracking energy usage of devices in data analytics database.
 - 400 Bad Request: Pre conditions not met
 
 <h1 id="appointment-scheduling">Appointment Scheduling</h1>
+
 ### getTechnicianSchedule
 **Syntax**
 
