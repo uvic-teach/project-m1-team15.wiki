@@ -19,7 +19,7 @@ Endpoint: https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentr
 
 Github Repository
 
-Endpoint:
+Endpoint: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/
 
 ## Data Analysis Microservice
 
