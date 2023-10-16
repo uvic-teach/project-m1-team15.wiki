@@ -49,3 +49,8 @@
 |Fawzan|Interface Specs|Added interface specifications for registration microservice|
 |Fawzan|C&C Diagram|Updated diagram to include scheduler|
 |Fawzan|Skeleton Deployment|Skeleton code for registration microservice|
+|Leslie|Skeleton Deployment|Skeleton code for scheduling microservice|
+|Leslie|c&c diagram|added interfaces for scheduling microservice|
+|Leslie|sequence diagrams|created sequence diagrams for use case 2-1 and 2-2|
+|Leslie|sequence diagrams|write out the descriptions for use case 2-1 and 2-2|
+|Leslie|interface specifications|created interface specifications for scheduling microservice|
