@@ -1,5 +1,5 @@
 # Component and Connectors (C&C) Diagram
-![C C_Diagram V5](https://github.com/uvic-teach/project-m1-team15/assets/75967325/5193f385-248e-4529-9559-1ba3c60b70fd)
+![C C_Diagram V5](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-2/C%26C_Diagram.drawio.png)
 
 **Description:**  
 There are three microservices; Data Analysis, User Registration, and Appointment Scheduling. 
