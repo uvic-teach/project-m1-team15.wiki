@@ -62,18 +62,23 @@ Return true or false once user has been deleted. If true, the user has been dele
 
 ### authenticateUser
 **Syntax**
+
 `authenticateUser (userName: string): boolean`
 
 **Description**
+
 Authenticates whether or not a user is in the system, given the parameters
 
 **Parameters**
+
 - userName(string): string representing the user’s name 
 
 **Preconditions**
+
 userName can contain a combination of numbers, symbols, characters and letters, to be inclusive of all members of the community 
 
 **Postconditions**
+
 Return true or false once user has been authenticated. If true, the user exists. If false, the user does not. 
 
 **Error Handling**
