@@ -87,13 +87,23 @@ Return true or false once user has been authenticated. If true, the user exists.
 ### getUser
 **Syntax**
 
+`getUser (userID: int): String`
+
 **Description**
+
+Gets user details from the system, given the user ID
 
 **Parameters**
 
+- userID(int): integer count representing user count
+
 **Preconditions**
 
+userID represents the user’s account ID as an integer
+
 **Postconditions**
+
+Return the user details once the function has been executed. 
 
 **Error Handling**
 - 400 Bad Request: Pre conditions not met
@@ -101,27 +111,46 @@ Return true or false once user has been authenticated. If true, the user exists.
 ### getAllDevices
 **Syntax**
 
+`getAllDevices(): String[]`
+
 **Description**
+
+Gets all device details from the system
 
 **Parameters**
 
+- N/A
+
 **Preconditions**
 
+N/A
+
 **Postconditions**
+
+Return all device details in a String array once the function has been executed. 
 
 **Error Handling**
 - 400 Bad Request: Pre conditions not met
 
 ### getDevice
 **Syntax**
+`getDevice(userID): String[]`
 
 **Description**
 
+Gets a user’s device details from the system, given their userID
+
 **Parameters**
+
+- userID(int): integer count representing user count
 
 **Preconditions**
 
+userID represents the user’s account ID as an integer
+
 **Postconditions**
+
+Return the user’s device details in a String array once the function has been executed. 
 
 **Error Handling**
 - 400 Bad Request: Pre conditions not met
@@ -129,13 +158,24 @@ Return true or false once user has been authenticated. If true, the user exists.
 ### addDevice
 **Syntax**
 
+`addDevice(userID, deviceDetails[]): boolean`
+
 **Description**
+
+Adds a new device to a user, given the userID and a String of deviceDetails
 
 **Parameters**
 
+- userID(int): integer count representing user count
+- deviceDetails[]: String of Device details
+
 **Preconditions**
 
+userID represents the user’s account ID as an integer and deviceDetails[] is a String array representing the device to be added
+
 **Postconditions**
+
+Return true or false once the device has been added. If true, the device has been added. If false, the device has not been added. 
 
 **Error Handling**
 - 400 Bad Request: Pre conditions not met
@@ -144,13 +184,25 @@ Return true or false once user has been authenticated. If true, the user exists.
 ### removeDevice
 **Syntax**
 
+`removeDevice(userID, deviceDetails[]): boolean`
+
 **Description**
+
+Removes a new device to a user, given the userID and a String of deviceDetails
 
 **Parameters**
 
+- userID(int): integer count representing user count
+- deviceDetails[]: String of Device details
+
+
 **Preconditions**
 
+userID represents the user’s account ID as an integer and deviceDetails[] is a String array representing the device to be added
+
 **Postconditions**
+
+Return true or false once the device has been removed. If true, the device has been removed. If false, the device has not been removed. 
 
 **Error Handling**
 - 400 Bad Request: Pre conditions not met
