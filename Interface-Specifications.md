@@ -11,8 +11,7 @@
 **Postconditions**
 
 **Error Handling**
-
-400 Bad Request: Pre conditions not met
+- 400 Bad Request: Pre conditions not met
 
 ### removeUser
 **Syntax**
@@ -26,8 +25,7 @@
 **Postconditions**
 
 **Error Handling**
-
-400 Bad Request: Pre conditions not met
+- 400 Bad Request: Pre conditions not met
 
 ### authenticateUser
 **Syntax**
@@ -41,8 +39,7 @@
 **Postconditions**
 
 **Error Handling**
-
-400 Bad Request: Pre conditions not met
+- 400 Bad Request: Pre conditions not met
 
 ### getUser
 **Syntax**
@@ -56,8 +53,7 @@
 **Postconditions**
 
 **Error Handling**
-
-400 Bad Request: Pre conditions not met
+- 400 Bad Request: Pre conditions not met
 
 ### getAllDevices
 **Syntax**
@@ -71,8 +67,7 @@
 **Postconditions**
 
 **Error Handling**
-
-400 Bad Request: Pre conditions not met
+- 400 Bad Request: Pre conditions not met
 
 ### getDevice
 **Syntax**
@@ -86,8 +81,7 @@
 **Postconditions**
 
 **Error Handling**
-
-400 Bad Request: Pre conditions not met
+- 400 Bad Request: Pre conditions not met
 
 ### addDevice
 **Syntax**
@@ -101,8 +95,7 @@
 **Postconditions**
 
 **Error Handling**
-
-400 Bad Request: Pre conditions not met
+- 400 Bad Request: Pre conditions not met
 
 
 ### removeDevice
@@ -117,8 +110,7 @@
 **Postconditions**
 
 **Error Handling**
-
-400 Bad Request: Pre conditions not met
+- 400 Bad Request: Pre conditions not met
 
 ## Data Analysis
 ### getAnalytics 
@@ -137,16 +129,13 @@ Returns data about given devices from start to end dates.
 - endDate (Datetime): latest date and time to access data from
 
 **Preconditions**
-
-State date is before end date, and end date is not after current date and time. Start and end date are in PST.
+- State date is before end date, and end date is not after current date and time. Start and end date are in PST.
 
 **Postconditions**
-
-Returns device data.
+- Returns device data.
 
 **Error Handling**
-
-400 Bad Request: Pre conditions not met
+- 400 Bad Request: Pre conditions not met
 
 ### getRecommendations 
 **Syntax**
@@ -161,16 +150,13 @@ Returns a list of recommendations to improve energy usage for given device.
 - device_id (string): identifies device to get recommendations about
 
 **Preconditions**
-
-Device exist in data analytics database.
+- Device exist in data analytics database.
 
 **Postconditions**
-
-Returns recommendations.
+- Returns valid recommendations.
 
 **Error Handling**
-
-400 Bad Request: Pre conditions not met
+- 400 Bad Request: Pre conditions not met
 
 ### removeDeviceData
 **Syntax**
@@ -185,16 +171,13 @@ Removes data associated with device from data analytics database.
 - device_id (string): identifies device to remove
 
 **Preconditions**
-
-Device exists.
+- Device exists.
 
 **Postconditions**
-
-All data associated with device removed from data analytics database.
+- All data associated with device removed from data analytics database.
 
 **Error Handling**
-
-400 Bad Request: Pre conditions not met
+- 400 Bad Request: Pre conditions not met
 
 ### startTrackingDevice
 **Syntax**
@@ -209,23 +192,23 @@ Begins tracking energy usage of devices in data analytics database.
 - device (Device): an object with all required identifying information about device, like `device_id` and `manufacturer`
 
 **Preconditions**
-
-Connected to device.
+- Connected to device.
 
 **Postconditions**
-
-Device added to data analytics database and microservice begins tracking energy usage of devices.
+- Device added to data analytics database.
+- Microservice begins tracking energy usage of devices.
 
 **Error Handling**
-
-400 Bad Request: Pre conditions not met
+- 400 Bad Request: Pre conditions not met
 
 ## Appointment Scheduling
 ### getTechnicianSchedule
 **Syntax**
-getTechnicianSchedule(month: int, year: int): schedules[]
+
+`getTechnicianSchedule(month: int, year: int): schedules[]`
 
 **Description**
+
 returns compiled data for all technician scheduled based on their availability. 
 
 **Parameters**
@@ -240,14 +223,15 @@ returns compiled data for all technician scheduled based on their availability.
 returns a list of all technician availability data. 
 
 **Error Handling**
-
-400 Bad Request: Pre conditions not met
+- 400 Bad Request: Pre conditions not met
 
 ### getCalendar
 **Syntax**
-getCalendar(month: int, year: int): Calendar[]
+
+`getCalendar(month: int, year: int): Calendar[]`
 
 **Description**
+
 returns compiled data about all available appointment times for the given month in the given year.
 
 **Parameters**
@@ -262,14 +246,15 @@ returns compiled data about all available appointment times for the given month 
 - returns all data needed to display a calendar.
 
 **Error Handling**
-
-400 Bad Request: Pre conditions not met
+- 400 Bad Request: Pre conditions not met
 
 ### getAuditChecklist
 **Syntax**
-getAuditChecklist(user: string, devices: string[]): checklist[]
+
+`getAuditChecklist(user: string, devices: string[]): checklist[]`
 
 **Description**
+
 Analyzes data about a particular user and their devices, then produces a checklist for an audit technician to work through. 
 
 **Parameters**
@@ -284,13 +269,14 @@ Analyzes data about a particular user and their devices, then produces a checkli
 - returns an audit checklist in string form. 
 
 **Error Handling**
-400 Bad Request: Pre conditions not met
+- 400 Bad Request: Pre conditions not met
 
 ### rescheduleAppointment
 **Syntax**
-rescheduleAppointment(appointment: DateTime, newAppointment: DateTime): apptScheduled.
+`rescheduleAppointment(appointment: DateTime, newAppointment: DateTime): apptScheduled`
 
 **Description**
+
 reschedules a previously scheduled appointment.
 
 **Parameters**
@@ -305,13 +291,15 @@ reschedules a previously scheduled appointment.
 - returns a boolean confirming whether or not the appointment was successfully scheduled. 
 
 **Error Handling**
-400 Bad Request: Pre conditions not met
+- 400 Bad Request: Pre conditions not met
 
 ### getScheduledAppointment
 **Syntax**
-getScheduledAppointment(user: string): appointment[]
+
+`getScheduledAppointment(user: string): appointment[]`
 
 **Description**
+
 Returns a list of all scheduled appointments for a given user
 
 **Parameters**
@@ -324,13 +312,15 @@ Returns a list of all scheduled appointments for a given user
 - returns a list of all appointments for that user
 
 **Error Handling**
-400 Bad Request: Pre conditions not met
+- 400 Bad Request: Pre conditions not met
 
 ### scheduleAppointment
 **Syntax**
-scheduleAppointment(newAppointment: DateTime): apptScheduled
+
+`scheduleAppointment(newAppointment: DateTime): apptScheduled`
 
 **Description**
+
 schedules an appointment at the given time.
 
 **Parameters**
@@ -343,13 +333,15 @@ schedules an appointment at the given time.
 - returns a boolean confirming if the appointment was successfully scheduled or not. 
 
 **Error Handling**
-400 Bad Request: Pre conditions not met
+- 400 Bad Request: Pre conditions not met
 
 ### saveAuditResults
 **Syntax**
-saveAuditResults(auditResults: string[]): resultsSaved.
+
+`saveAuditResults(auditResults: string[]): resultsSaved`
 
 **Description**
+
 saves the results of an audit as input by a technician. 
 
 **Parameters**
@@ -362,13 +354,15 @@ saves the results of an audit as input by a technician.
 - returns a boolean confirming if the results were successfully saved or not. 
 
 **Error Handling**
-400 Bad Request: Pre conditions not met
+- 400 Bad Request: Pre conditions not met
 
 ### auditResultsAvail
 **Syntax**
-auditResultsAvail(appointment: DateTime): avail.
+
+`auditResultsAvail(appointment: DateTime): avail`
 
 **Description**
+
 confirms whether or not the audit results are available for a particular appointment.
 
 **Parameters**
@@ -381,13 +375,15 @@ confirms whether or not the audit results are available for a particular appoint
 - returns a boolean confirming if the audit results are available or not. 
 
 **Error Handling**
-400 Bad Request: Pre conditions not met
+- 400 Bad Request: Pre conditions not met
  
 ### getAuditResults
 **Syntax**
-getAuditResults(appointment: DateTime): auditResults
+
+`getAuditResults(appointment: DateTime): auditResults`
 
 **Description**
+
 returns the audit results for a specific appointment. 
 
 **Parameters**
@@ -400,4 +396,4 @@ returns the audit results for a specific appointment.
 - returns a string list containing the audit results for that particular audit.
 
 **Error Handling**
-400 Bad Request: Pre conditions not met
+- 400 Bad Request: Pre conditions not met
