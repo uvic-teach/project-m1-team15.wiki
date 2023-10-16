@@ -46,4 +46,4 @@
 |Fawzan|Sequence Diagram|Added diagram and description for 1-1|
 |Fawzan|Interface Specs|Added interface specifications for registration microservice|
 |Fawzan|C&C Diagram|Updated diagram to include scheduler|
-|Brent|Skeleton Deployment|Skeleton code for registration microservice|
+|Fawzan|Skeleton Deployment|Skeleton code for registration microservice|
