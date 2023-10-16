@@ -1,10 +1,17 @@
 # Use Case Diagram
 
+The Use-Case Diagram implements the individual use cases from the following microservices:
+
+- [User Registration](#user-registration)
+- [Data Analysis](#data-analysis)
+- [Appointment Scheduling](#appointment-scheduling)
+
+
 ![Use Case Diagram Milestone 1 drawio](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-1/final%20Use%20Case%20Diagram%20Milestone%201.drawio.png)
 
 # Use Cases
 
-## User Registration
+<h1 id="user-registration">User Registration</h1>
 
 ### UC 1-1. User Registration
 
@@ -80,7 +87,7 @@ None
 **Issues:**  
 None
 
-## Appointment Scheduling
+<h1 id="appointment-scheduling">Appointment Scheduling</h1>
 
 ### UC 2-1. Scheduling Appointment
 
@@ -168,7 +175,7 @@ Technician interacts with the system to conduct an energy audit of a homeownerâ€
 **Issues:**  
 None
 
-## Data Analytics
+<h1 id="data-analysis">Data Analysis</h1>
 
 ### UC 3-1. View Dashboard
 
