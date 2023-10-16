@@ -33,3 +33,16 @@
 |Jenessa|Use Case View|updated use case view on Wiki for better readability and easier navigation|
 |Jenessa|C&C Diagram|further diagram formatting|
 |Jenessa|Skeleton Deployment|Skeleton code for data analytics microservice in main.py|
+|Leslie|Sequence Diagram|Added diagrams and descriptions for 2-1 and 2-2|
+|Leslie|C&C Diagram|Added interfaces for scheduling microservice, updated description to include all scheduling microservice interfaces|
+|Leslie|Interface Specs|Added interface specifications for scheduling microservice|
+|Leslie|Skeleton Deployment|Skeleton code for scheduling microservice|
+|Anwol|Sequence Diagram|Added diagrams and description for 2-3|
+|Brent|Skeleton Deployment|Skeleton code for registration microservice|
+|Brent|Skeleton Deployment|Setup docker and deploy all three microservices|
+|Brent|Wiki|Reorganize drawio file structure to be separated by milestone number|
+|Brent|Sequence Diagram|Added diagrams and description for 1-2 and 1-3|
+|Brent|C&CDiagram|Started C&C diagram|
+|Fawzan|Sequence Diagram|Added diagram and description for 1-1|
+|Fawzan|Interface Specs|Added interface specifications for registration microservice|
+|Fawzan|C&C Diagram|Updated diagram to include scheduler|
