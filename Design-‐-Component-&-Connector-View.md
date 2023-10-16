@@ -55,6 +55,7 @@ The homeowner click a button that is mapped to a particular device; this will in
 
 <h1 id="appointment-scheduling">Appointment Scheduling</h1>
 ### UC 2-1. Schedule Appointment
+
 ![2_1_SequenceDiagram](https://github.com/uvic-teach/project-m1-team15/assets/75967325/6f404d80-670c-4581-b669-ec629dd35117)
 
 **Description:**
