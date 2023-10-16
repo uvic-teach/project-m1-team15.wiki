@@ -37,7 +37,7 @@
 |Leslie|C&C Diagram|Added interfaces for scheduling microservice, updated description to include all scheduling microservice interfaces|
 |Leslie|Interface Specs|Added interface specifications for scheduling microservice|
 |Leslie|Skeleton Deployment|Skeleton code for scheduling microservice|
-|Anwol|Sequence Diagram|Added diagrams and description for 2-3|
+|Anmol|Sequence Diagram|Added diagrams and description for 2-3|
 |Brent|Skeleton Deployment|Skeleton code for registration microservice|
 |Brent|Skeleton Deployment|Setup docker and deploy all three microservices|
 |Brent|Wiki|Reorganize drawio file structure to be separated by milestone number|
