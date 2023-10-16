@@ -38,6 +38,7 @@
 |Leslie|Interface Specs|Added interface specifications for scheduling microservice|
 |Leslie|Skeleton Deployment|Skeleton code for scheduling microservice|
 |Anmol|Sequence Diagram|Added diagrams and description for 2-3|
+|Anmol|Deployment diagram| Updated diagram to specify software components|
 |Brent|Skeleton Deployment|Skeleton code for registration microservice|
 |Brent|Skeleton Deployment|Setup docker and deploy all three microservices|
 |Brent|Wiki|Reorganize drawio file structure to be separated by milestone number|
