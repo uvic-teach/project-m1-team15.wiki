@@ -10,13 +10,27 @@ Detailed Interface Specifications for the following Microservices:
 ### createUser 
 **Syntax**
 
+createUser (userID: int, userName: string, addressName: string, creationDate: DateTime): Boolean
+
 **Description**
+
+Creates a new user in the system, given the parameters
 
 **Parameters**
 
+- userID(int): integer count representing user count
+- userName(string): string representing the user’s name
+- addressName(string): string representing the user’s address
+- creationDate (DateTime): creation date of the user account
+
+
 **Preconditions**
 
+creationDate represents the date that the account was opened in PST time. userName and addressName can contain a combination of numbers, symbols, characters and letters, to be inclusive of all members of the community. userID represents the user’s account ID as an integer
+
 **Postconditions**
+
+Return true or false, once user has been created. If true, the account has been created. If false, the creation process has failed. 
 
 **Error Handling**
 - 400 Bad Request: Pre conditions not met
