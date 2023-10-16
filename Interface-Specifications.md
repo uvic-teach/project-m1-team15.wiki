@@ -251,7 +251,67 @@ Device added to data analytics database and microservice begins tracking energy 
 
 400 Bad Request: Pre conditions not met
 
+### scheduleAppointment
+**Syntax**
+
+**Description**
+
+**Parameters**
+
+**Preconditions**
+
+**Postconditions**
+
+**Error Handling**
+
+400 Bad Request: Pre conditions not met
+
+### rescheduleAppointment
+**Syntax**
+
+**Description**
+
+**Parameters**
+
+**Preconditions**
+
+**Postconditions**
+
+**Error Handling**
+
+400 Bad Request: Pre conditions not met
+
+### getScheduledAppointment
+**Syntax**
+
+**Description**
+
+**Parameters**
+
+**Preconditions**
+
+**Postconditions**
+
+**Error Handling**
+
+400 Bad Request: Pre conditions not met
+
 ### getAuditChecklist
+**Syntax**
+
+**Description**
+
+**Parameters**
+
+**Preconditions**
+
+**Postconditions**
+
+**Error Handling**
+
+400 Bad Request: Pre conditions not met
+
+### saveAuditResults
 **Syntax**
 
 **Description**
