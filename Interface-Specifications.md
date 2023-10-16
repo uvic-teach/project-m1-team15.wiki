@@ -1,4 +1,10 @@
-## User Registration
+Detailed Interface Specifications for the following Microservices:
+
+- [User Registration](#user-registration)
+- [Data Analysis](#data-analysis)
+- [Appointment Scheduling](#appointment-scheduling)
+
+<h1 id="user-registration">User Registration</h1>
 ### createUser 
 **Syntax**
 
@@ -112,7 +118,7 @@
 **Error Handling**
 - 400 Bad Request: Pre conditions not met
 
-## Data Analysis
+<h1 id="data-analysis">Data Analysis</h1>
 ### getAnalytics 
 
 **Syntax**
@@ -204,7 +210,7 @@ Begins tracking energy usage of devices in data analytics database.
 **Error Handling**
 - 400 Bad Request: Pre conditions not met
 
-## Appointment Scheduling
+<h1 id="appointment-scheduling">Appointment Scheduling</h1>
 ### getTechnicianSchedule
 **Syntax**
 
