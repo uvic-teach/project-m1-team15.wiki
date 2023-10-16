@@ -18,8 +18,8 @@ Data Analysis stores a Consumption Database with data on each device connected t
 - Requires interface from external system for each connected device: `getConsumptionData`
 
 Appointment Scheduling stores an Event Database with data on scheduled in-person energy audits, technician's schedules, and the audit results.
-- Produces interfaces for scheduling an appointment: `getTechnicianSchedule`, `getCalendar`, 'scheduleAppointment', 'rescheduleAppointment' and 'getScheduledAppointment'.
-- Produces interface for technician to complete the audit: `getAuditChecklist` and 'saveAuditResults'
+- Produces interfaces for scheduling an appointment: `getTechnicianSchedule`, `getCalendar`, 'scheduleAppointment`, 'rescheduleAppointment` and 'getScheduledAppointment`.
+- Produces interface for technician to complete the audit: `getAuditChecklist` and 'saveAuditResults`
 - Produces interfaces for audit results: `auditResultsAvail` and `getAuditResults`
 - Requires interfaces from User Registration microservice: `getUser` and `getAllDevices`
 
