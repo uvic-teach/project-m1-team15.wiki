@@ -37,33 +37,44 @@ Return true or false, once user has been created. If true, the account has been 
 
 ### removeUser
 **Syntax**
+
 `removeUser (userID: int): boolean`
 
 **Description**
+
 Removes user from the system, given the parameters
 
 **Parameters**
+
 - userID(int): integer count representing user count
 
 **Preconditions**
+
 userID represents the user’s account ID as an integer
 
 **Postconditions**
+
 Return true or false once user has been deleted. If true, the user has been deleted. If false, the deletion process has failed. 
 
 **Error Handling**
+
 - 400 Bad Request: Pre conditions not met
 
 ### authenticateUser
 **Syntax**
+`authenticateUser (userName: string): boolean`
 
 **Description**
+Authenticates whether or not a user is in the system, given the parameters
 
 **Parameters**
+- userName(string): string representing the user’s name 
 
 **Preconditions**
+userName can contain a combination of numbers, symbols, characters and letters, to be inclusive of all members of the community 
 
 **Postconditions**
+Return true or false once user has been authenticated. If true, the user exists. If false, the user does not. 
 
 **Error Handling**
 - 400 Bad Request: Pre conditions not met
