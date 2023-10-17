@@ -19,13 +19,13 @@ Endpoints:
 
 - createUser: https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users
 
-- getUser: https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/\<username\>
+- getUser: [https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/\<username\>](https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/<username>)
 
-- deleteUser: https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/\<username\>
+- deleteUser: [https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/\<username\>](https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/\<username\>)
 
-- createDevice: https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/\<username\>/devices
+- createDevice: [https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/\<username\>/devices](https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/<username>/devices)
 
-- removeDevice: https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/\<username\>/devices
+- removeDevice: [https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/\<username\>/devices](https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/<username>/devices)
 
 - getAllDevices: [https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/\<username\>/devices/\<deviceid\>](https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/<username>/devices/<deviceid>)
 
