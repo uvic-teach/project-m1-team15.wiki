@@ -19,15 +19,15 @@ Endpoints:
 
 - createUser: https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users
 
-- getUser: https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/<username>
+- getUser: https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/\<username\>
 
-- deleteUser: https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/<username>
+- deleteUser: https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/\<username\>
 
-- createDevice: https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/<username>/devices
+- createDevice: https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/\<username\>/devices
 
-- removeDevice: https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/<username>/devices
+- removeDevice: https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/\<username\>/devices
 
-- getAllDevices: [https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/<username>/devices/<deviceid>](https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/<username>/devices/<deviceid>)
+- getAllDevices: [https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/\<username\>/devices/\<deviceid\>](https://ecopower-registration--q2gy0u5.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/users/<username>/devices/<deviceid>)
 
 ## Appointment Scheduling Microservice
 
@@ -37,19 +37,19 @@ Endpoints:
 
 - Root: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/
 
-- getEvent: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<event>
+- getEvent: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<event\>
 
-- deleteEvent: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<event>
+- deleteEvent: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<event\>
 
-- editEvent: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<event>
+- editEvent: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<event\>
 
-- createEvent: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<event>
+- createEvent: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<event\>
 
-- getAudit: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<event>/audit
+- getAudit: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<event\>/audit
 
-- createAudit: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<event>/audit
+- createAudit: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<event\>/audit
 
-- deleteAudit: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<event>/audit
+- deleteAudit: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<event\>/audit
 
 ## Data Analysis Microservice
 
@@ -59,21 +59,21 @@ Endpoints:
 
 - Root: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/
 
-- getData: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<consumption>
+- getData: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<consumption\>
 
-- deleteData: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<consumption>
+- deleteData: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<consumption\>
 
-- startAnalytics: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<deviceinfo>
+- startAnalytics: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<deviceinfo\>
 
-- getAnalytics: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<deviceinfo>
+- getAnalytics: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<deviceinfo\>
 
-- deleteAnalytics: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<deviceinfo>
+- deleteAnalytics: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<deviceinfo\>
 
-- getRecommendations: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<recommendations>
+- getRecommendations: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<recommendations\>
 
-- removeRecommendations: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<recommendations>
+- removeRecommendations: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<recommendations\>
 
-- auditResultsAvail: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/scheduling/<username>
+- auditResultsAvail: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/scheduling/\<username\>
 
 # Team Responsibility Table
 This table shows which team members are working on each microservice component:
