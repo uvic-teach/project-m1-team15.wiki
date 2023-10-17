@@ -37,19 +37,19 @@ Endpoints:
 
 - Root: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/
 
-- getEvent: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<event\>
+- getEvent: [https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<event\>](https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<event>)
 
-- deleteEvent: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<event\>
+- deleteEvent: [https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<event\>](https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<event>)
 
-- editEvent: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<event\>
+- editEvent: [https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<event\>](https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<event>)
 
-- createEvent: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<event\>
+- createEvent: [https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<event\>](https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<event>)
 
-- getAudit: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<event\>/audit
+- getAudit: [https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<event\>/audit](https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<event>/audit)
 
-- createAudit: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<event\>/audit
+- createAudit: [https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<event\>/audit](https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<event>/audit)
 
-- deleteAudit: https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<event\>/audit
+- deleteAudit: [https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<event\>/audit](https://ecopower-scheduling--htrky3f.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<event>/audit)
 
 ## Data Analysis Microservice
 
@@ -59,21 +59,21 @@ Endpoints:
 
 - Root: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/
 
-- getData: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<consumption\>
+- getData: [https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<consumption\>](https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<consumption>)
 
-- deleteData: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<consumption\>
+- deleteData: [https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<consumption\>](https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<consumption>)
 
-- startAnalytics: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<deviceinfo\>
+- startAnalytics: [https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<deviceinfo\>](https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<deviceinfo>)
 
-- getAnalytics: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<deviceinfo\>
+- getAnalytics: [https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<deviceinfo\>](https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<deviceinfo>)
 
-- deleteAnalytics: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<deviceinfo\>
+- deleteAnalytics: [https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<deviceinfo\>](https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<deviceinfo>)
 
-- getRecommendations: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<recommendations\>
+- getRecommendations: [https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<recommendations\>](https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<recommendations>)
 
-- removeRecommendations: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<recommendations\>
+- removeRecommendations: [https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/\<recommendations\>](https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/data/<recommendations>)
 
-- auditResultsAvail: https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/scheduling/\<username\>
+- auditResultsAvail: [https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/scheduling/\<username\>](https://ecopower-analytics--87vudli.mangostone-dbcf4991.canadacentral.azurecontainerapps.io/api/scheduling/<username>)
 
 # Team Responsibility Table
 This table shows which team members are working on each microservice component:
