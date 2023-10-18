@@ -8,7 +8,8 @@ On you wiki, include a page "Incremental Construction" where you describe the co
 - finish code for UC 1-1
 - Focus on the all user related stuff for Milestone 3
 ## Appointment Scheduling
-- database stuff
+- finish UC 2-1
+- Finish UC 2-2
 ## Data Analytics
 - Finish code for UC 3-1
 - Finish code for UC 3-2
