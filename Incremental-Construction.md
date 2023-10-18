@@ -5,6 +5,7 @@ On you wiki, include a page "Incremental Construction" where you describe the co
 
 # Construction Goals for Milestone 3
 ## User Registration
+- Focus on the user registration for Milestone 3
 ## Appointment Scheduling
 ## Data Analytics
 - Finish code for UC 3-1
