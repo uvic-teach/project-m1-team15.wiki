@@ -1,3 +1,8 @@
+# Tasks  
+This milestone is one of two major design and construction "sprints". Your system is not expected to be complete at the end of milestone 3, but defined parts of the system should be complete and deployable. Make sure that you deliberately plan the parts that you want to finish in this "sprint".
+
+On you wiki, include a page "Incremental Construction" where you describe the construction goals for the two sprints (Milestone 3 and Milestone 4). Before submission, report what was achieved in terms of the Milestone 3 goals and which adjustments you had to make to Milestone 4 goals (if any). Be prepared to demo your Milestone 3 result in the lab.
+
 # Construction Goals for Milestone 
 
 # Construction Goals for Milestone 3
