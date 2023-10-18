@@ -20,5 +20,13 @@ Modified after Submission
 - [Contributions](https://github.com/uvic-teach/project-m1-team15/wiki/Contribution-Summary)
 
 ## Milestone 3
+- [Construct Incrementally](https://github.com/uvic-teach/project-m1-team15/wiki/Incremental-Construction)
+- [Architectural Tactic for Availability](https://github.com/uvic-teach/project-m1-team15/wiki/Architectural-Tactic-%E2%80%90-Availability)
+- [Design Patterns](https://github.com/uvic-teach/project-m1-team15/wiki/Design-Patterns)
+- [State Models](https://github.com/uvic-teach/project-m1-team15/wiki/State-Models)
+- [Activity Model](https://github.com/uvic-teach/project-m1-team15/wiki/Activity-Model)
+- [Contributions](https://github.com/uvic-teach/project-m1-team15/wiki/Contribution-Summary#milestone-3)
 
 ## Milestone 4
+Not started
+- [Contributions](https://github.com/uvic-teach/project-m1-team15/wiki/Contribution-Summary#milestone-4)
