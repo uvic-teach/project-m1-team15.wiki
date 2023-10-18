@@ -1,0 +1,1 @@
+Specify the major process activity of your application with an activity diagram with regions (swim lanes). On your Wiki, create a section "Activity Model" where you include the Activity Diagrams. Please add a textual explanation (not just the diagram).
