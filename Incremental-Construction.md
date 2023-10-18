@@ -7,6 +7,8 @@ On you wiki, include a page "Incremental Construction" where you describe the co
 ## User Registration
 ## Appointment Scheduling
 ## Data Analytics
+- Finish code for UC 3-1
+- Finish code for UC 3-2
 
 # Achieved Goals and Resulting Milestone 4 Goal Changes
 
