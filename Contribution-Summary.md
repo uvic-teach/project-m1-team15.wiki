@@ -52,3 +52,10 @@
 |Leslie|sequence diagrams|created sequence diagrams for use case 2-1 and 2-2|
 |Leslie|sequence diagrams|write out the descriptions for use case 2-1 and 2-2|
 |Leslie|interface specifications|created interface specifications for scheduling microservice|
+
+# Milestone 3
+|Team Member Name|Task|Description|
+|------|------|------|
+|name|task|placeholder so grid works|
+
+# Milestone 4
