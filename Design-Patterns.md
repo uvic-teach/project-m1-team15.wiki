@@ -1,1 +1,7 @@
 For each microservice component, identify or plan at least one design pattern that you have in your design. (It may be a pattern that you implement or even a pattern that's implied by the library or framework you are using.) On your Wiki, create a section "Design Patterns" where you describe each of these design patterns in general and how they manifest in your design.
+
+User Registration System:
+
+For the User Registration System, we have decided to use the Abstract Factory System because it is simple to use, allows for scalable code and makes for good code quality.
+
+Link: https://flask.palletsprojects.com/en/2.3.x/patterns/appfactories/
