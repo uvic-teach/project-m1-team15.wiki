@@ -8,10 +8,17 @@ Create section "Architecture Tactics - Availability" where you
 4. how you plan to test whether your quality attribute objective will be met. 
 
 # Checklist
-- Allocation of responsibility 
-- Coordination model
-- Data model
-- Management of resources
-- Mapping among architectural elements
-- Binding time decisions
-- Choice of technology
+1. Allocation of responsibility
+- Which units need to be highly available?
+- Who is responsible for detection, prevention, and repairs of failures?
+2. Coordination model
+- Who coordinates work under faulty conditions?
+- Who coordinates repairs and reintroduction?
+3. Data model
+- Which data needs to be highly available?
+- What failures may arise from data being unavailable or incorrect?
+- Can faulty data be ignored? Cached? Recovered?
+4. Management of resources
+5. Mapping among architectural elements
+6. Binding time decisions
+7. Choice of technology
