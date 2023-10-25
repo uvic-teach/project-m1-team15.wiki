@@ -19,6 +19,12 @@ Create section "Architecture Tactics - Availability" where you
 - What failures may arise from data being unavailable or incorrect?
 - Can faulty data be ignored? Cached? Recovered?
 4. Management of resources
+- What resources are needed for all services to meet availability attributes?
+- Can we predict unavailability based on resource consumption?
 5. Mapping among architectural elements
+- Which artifacts may produce faulty behaviour?
+- How can artifacts be reconfigured in the presence of faults?
+- How quickly can artifacts be reconfigured?
 6. Binding time decisions
+ - Is the availability plan working for all variations to choose from?
 7. Choice of technology
