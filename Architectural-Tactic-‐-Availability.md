@@ -6,3 +6,12 @@ Create section "Architecture Tactics - Availability" where you
 2. the architecture tactic you selected 
 3. how this tactic is manifested in your design 
 4. how you plan to test whether your quality attribute objective will be met. 
+
+# Checklist
+- Allocation of responsibility 
+- Coordination model
+- Data model
+- Management of resources
+- Mapping among architectural elements
+- Binding time decisions
+- Choice of technology
