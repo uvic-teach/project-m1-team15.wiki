@@ -1,3 +1,9 @@
+This page as the contributions for each milestone and team member:
+- [Milestone 1](https://github.com/uvic-teach/project-m1-team15/wiki/Contribution-Summary#milestone-1)
+- [Milestone 2](https://github.com/uvic-teach/project-m1-team15/wiki/Contribution-Summary#milestone-2)
+- [Milestone 3](https://github.com/uvic-teach/project-m1-team15/wiki/Contribution-Summary#milestone-3)
+- [Milestone 4](https://github.com/uvic-teach/project-m1-team15/wiki/Contribution-Summary#milestone-4)
+
 # Milestone 1
 |Team Member Name|Task|Description|
 |------|------|------|
