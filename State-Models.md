@@ -3,7 +3,7 @@ For each microservice, describe the stateful bahviour with a UML Statemachine. M
 # Registration Microservice
 # Scheduling Microservice
 # Analytics Microservice
-
+![State Diagram (Analytics Dashboard)](https://github.com/uvic-teach/project-m1-team15/blob/main/State%20Diagram%20(Analytics%20Dashboard).drawio)
 **Description**  
 The analytics system has six states:
 - Initial Pseudostate: This is the starting state of the dashboard. When a user creates an account, the dashboard enters this state. The list of the user’s smart home devices is retrieved.
