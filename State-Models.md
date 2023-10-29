@@ -13,7 +13,9 @@ The analytics system has six states:
 - Initial Pseudostate: This is the starting state of the dashboard. When a user creates an account, the dashboard enters this state. The list of the user’s smart home devices is retrieved.
 - Data Polling: After initialization, the dashboard enters this state. It routinely polls data from the smart home devices about their states and energy consumption. If there is no new data or user interactions, the dashboard enters this state.
 - Data Calculation: Once the data is polled, the dashboard enters this state. It performs calculations such as average energy consumption over time.
-- Data Display: After calculations, the dashboard enters this state. It displays the data to users in the form of easy-to-read graphs in a dashboard format.
+- Data Display: After calculations, the dashboard enters this state upon user interaction. It displays the data to users in the form of easy-to-read graphs in a dashboard format.
+- Data Deletion: If a user deletes their account, their data is removed from the analytics dashboard database.
+- Final State: If the user device list and data has been deleted, the state loop is exited.
 
 
 These states and transitions form a cycle that continues as long as the user is interacting with the dashboard or there are changes in device states or new data available.
