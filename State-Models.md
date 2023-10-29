@@ -4,4 +4,13 @@ For each microservice, describe the stateful bahviour with a UML Statemachine. M
 # Scheduling Microservice
 # Analytics Microservice
 
-Description: These states and transitions form a cycle that continues as long as the user is interacting with the dashboard or there are changes in device states or new data available.
+**Description**  
+The analytics system has six states:
+- Initial Pseudostate: This is the starting state of the dashboard. When a user creates an account, the dashboard enters this state. The list of the user’s smart home devices is retrieved.
+- Data Polling: After initialization, the dashboard enters this state. It routinely polls data from the smart home devices about their states and energy consumption.
+- Data Calculation: Once the data is polled, the dashboard enters this state. It performs calculations such as average energy consumption over time.
+- Data Display: After calculations, the dashboard enters this state. It displays the data to users in the form of easy-to-read graphs in a dashboard format.
+- Idle: If there is no new data or user interactions, the dashboard enters this idle state.
+- Update: If there are any changes in device states or new data available, the dashboard goes back to the Data Polling state from either the Idle or Data Display states.  
+
+These states and transitions form a cycle that continues as long as the user is interacting with the dashboard or there are changes in device states or new data available.
