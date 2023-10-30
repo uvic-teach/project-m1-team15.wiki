@@ -5,3 +5,7 @@ User Registration System:
 For the User Registration System, we have decided to use the Abstract Factory System because it is simple to use, allows for scalable code and makes for good code quality.
 
 Link: https://flask.palletsprojects.com/en/2.3.x/patterns/appfactories/
+
+Scheduling System:
+
+For the Scheduling System, the Observer design pattern seems the most appropriate. This pattern allows for a one-to-many relationship between objects, enabling them to be informed of changes and updates. So, the other microservices can be easily notified regarding any updates for the current or future appointment schedules for EcoPower customers. 
