@@ -8,23 +8,24 @@ Create section "Architecture Tactics - Availability" where you
 4. how you plan to test whether your quality attribute objective will be met. 
 
 # Checklist
+
 1. Allocation of responsibility
-- Which units need to be highly available?
-- Who is responsible for detection, prevention, and repairs of failures?
+- All microservices should be available at least 99% of the time for user satisfaction, as users may register/login, book appointments, or view the analytics dashboard at any time. The analytics dashboard should be consistently polling data from smart devices. Each microservice should be responsible for their own failure detection, prevention, and repairs.
+
 2. Coordination model
-- Who coordinates work under faulty conditions?
-- Who coordinates repairs and reintroduction?
+- Each microservice should coordinate their own work under faulty conditions, as well as their own repairs and reintroduction. Multiple microservices may work together for integration faults.
+
 3. Data model
-- Which data needs to be highly available?
-- What failures may arise from data being unavailable or incorrect?
-- Can faulty data be ignored? Cached? Recovered?
+- The User Registration data will need to be highly available as it is used by the other microservices. The other microservice databases should also be available at least 99% of the time for user satisfaction, as users may book/change appointments or view the analytics dashboard at any time. Failures due to unavailable/incorrect data include: missed appointments, incorrect device analytics, users unable to login. Faulty data should be recovered if possible.
+
 4. Management of resources
-- What resources are needed for all services to meet availability attributes?
-- Can we predict unavailability based on resource consumption?
+- The list of user devices is required for all services to meet availability attributes. Resource consumption could be modelled using the database sizes.
+
 5. Mapping among architectural elements
-- Which artifacts may produce faulty behaviour?
-- How can artifacts be reconfigured in the presence of faults?
-- How quickly can artifacts be reconfigured?
+- Any of the microservices could produce faulty behaviour. All microservices can be quickly reconfigured and deployed. Any affected artifacts should be taken offline during this time.
+
 6. Binding time decisions
- - Is the availability plan working for all variations to choose from?
+- The availability plan should work for all variations.
+
 7. Choice of technology
+- Each microservice team can choose their own programming language(s). Microsoft Azure was chosen to host the project.
