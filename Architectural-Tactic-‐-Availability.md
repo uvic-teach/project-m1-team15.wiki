@@ -16,16 +16,16 @@ Create section "Architecture Tactics - Availability" where you
 - Each microservice should coordinate their own work under faulty conditions, as well as their own repairs and reintroduction. Multiple microservices may work together for integration faults.
 
 3. Data model
-- The User Registration data will need to be highly available as it is used by the other microservices. The other microservice databases should also be available at least 99% of the time for user satisfaction, as users may book/change appointments or view the analytics dashboard at any time. Failures due to unavailable/incorrect data include: missed appointments, incorrect device analytics, users unable to login. Faulty data should be recovered if possible.
+- The User Registration data will need to be highly available as it is used by the other microservices. The other microservice databases should also be available at least 99% of the time for user satisfaction, as users may book/change appointments or view the analytics dashboard at any time. Failures due to unavailable/incorrect data include: app crashing, missed appointments, incorrect device analytics, users unable to login, and incomplete user profiles. Faulty data should be recognized and repaired as soon as possible.
 
 4. Management of resources
-- The list of user devices is required for all services to meet availability attributes. Resource consumption could be modelled using the database sizes.
+- The list of user devices is required for all services to meet availability attributes. Resource consumption could be modeled using the database sizes.
 
 5. Mapping among architectural elements
-- Any of the microservices could produce faulty behaviour. All microservices can be quickly reconfigured and deployed. Any affected artifacts should be taken offline during this time.
+- Any of the microservices could produce faulty behavior. All microservices can be quickly reconfigured and deployed. Any affected artifacts should be taken offline during this time. Unavailability may be predicted when there are scheduled system outages.
 
 6. Binding time decisions
 - The availability plan should work for all variations.
 
 7. Choice of technology
-- Each microservice team can choose their own programming language(s). Microsoft Azure was chosen to host the project.
+- Microsoft Azure was chosen to host the project.
