@@ -28,4 +28,4 @@ Create section "Architecture Tactics - Availability" where you
 - The availability plan should work for all variations.
 
 7. Choice of technology
-- Microsoft Azure was chosen to host the project.
+- Microsoft Azure was chosen to host the project. Python is being used as the primary programming language, with Flask and VSCode. This gives us an advantage as Python is a relatively simple language and is quick to debug.
