@@ -6,7 +6,7 @@ For each microservice, describe the stateful bahviour with a UML Statemachine. M
 
 # Analytics Microservice
 
-![State Diagram (Analytics Dashboard)](https://github.com/uvic-teach/project-m1-team15/blob/main/State%20Diagram%20(Analytics%20Dashboard).drawio)
+![State Diagram (Analytics Dashboard)](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-3/State%20Diagram%20(Analytics%20Dashboard).png)
 
 **Description**  
 The analytics system has six states:
