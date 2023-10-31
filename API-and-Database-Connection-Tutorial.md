@@ -1,9 +1,13 @@
-Software to download
+# Tutorial
+
+## Software to download
 
 1. psql: an interactive terminal for working with the PostgreSQL database system. PostgreSQL is a powerful, open-source object-relational database system.
 2. postman: a popular tool used by developers for testing and interacting with APIs
 
 In this tutorial, I will show you how to setup a database locally, and then deploy a database and modify the code to test and ensure that it works.
+
+## Creating the database
 
 Step 1: Start postgreSQL service
 
@@ -58,13 +62,15 @@ When you have the postgres service running, the connection URL will be as shown 
 DATABASE_URL = 'postgresql://myappuser:password@localhost/myappdb’
 ```
 
+## Reconfigure App
+
 Step 8: In you vscode terminal (with a dedicated python environment hopefully), install the following libraries:
 
 ```bash
 pip install Flask Flask-SQLAlchemy psycopg2-binary psycopg2
 ```
 
-Step 9: Modify the original [[app.py](http://app.py/)](http://app.py) with this code, right under where you initiliaze the app instance. Use the URL from step 3.
+Step 9: Modify the original [app.py](http://app.py) with this code, right under where you initiliaze the app instance. Use the URL from step 3.
 
 ```bash
 DATABASE_URL = 'postgresql://myappuser:password@localhost/myappdb’ // with your password
@@ -130,38 +136,36 @@ Then run the flask app:
 flask app.py
 ```
 
-Step 9: Test the post requests. To do so, open postman. it should look like below:
+## Testing via Postman
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/47388c88-b96a-40c4-ab21-6209bd8c6fbd/21476747-09c8-444d-99a9-5ae8440000e0/Untitled.png)
+![Untitled](https://github.com/uvic-teach/project-m1-team15/assets/65056763/2745bfc0-15dd-42c3-b59f-6917b01ba0b0)
+
+Step 9: Test the post requests. To do so, open postman. it should look like below:
 
 Step 10: Create a new https request by clicking on new in the top left area
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/47388c88-b96a-40c4-ab21-6209bd8c6fbd/4eca585b-db5d-43da-8321-12f8e4278e2c/Untitled.png)
+![Untitled 1](https://github.com/uvic-teach/project-m1-team15/assets/65056763/f5031682-0b39-4652-abe7-5786c8bca583)
 
 Select http request
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/47388c88-b96a-40c4-ab21-6209bd8c6fbd/661f3dc2-1c1c-43c5-9544-24968948589c/Untitled.png)
+![Untitled 2](https://github.com/uvic-teach/project-m1-team15/assets/65056763/2caccde7-4392-460d-bb06-5054e827419f)
 
 Step 11: Switch the request to the post method:
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/47388c88-b96a-40c4-ab21-6209bd8c6fbd/bb078cd3-7be8-44f5-9837-e798c89451cc/Untitled.png)
+![Untitled 3](https://github.com/uvic-teach/project-m1-team15/assets/65056763/ed86821e-2eb9-42d7-a3c6-6982e7e279f0)
 
 Step 12: Enter the URL and the corresponding route to the API created in step 6:
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/47388c88-b96a-40c4-ab21-6209bd8c6fbd/4533a1cc-657e-4262-8f2a-506841fd559d/Untitled.png)
-
+![Untitled 4](https://github.com/uvic-teach/project-m1-team15/assets/65056763/ba8f1a21-36e8-4b5d-8136-25fa231c0296)
 Step 13: Go into the headers tab, and make sure there is an entry with the key of Content-Type and the Value of applications/json
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/47388c88-b96a-40c4-ab21-6209bd8c6fbd/4ff44d78-6df5-431e-8d31-278ca2b65181/Untitled.png)
-
+![Untitled 5](https://github.com/uvic-teach/project-m1-team15/assets/65056763/29c3121a-7140-4d35-a129-cd30b3f43a66)
 Step 14: In the body tab, select the raw option, then add the corresponding fields that were implemented in step 9:
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/47388c88-b96a-40c4-ab21-6209bd8c6fbd/f1b0317c-959b-41aa-bde8-b15d1fa3fd05/Untitled.png)
-
+![Untitled 6](https://github.com/uvic-teach/project-m1-team15/assets/65056763/d99f0869-0ea7-4b4d-97cc-93f8fd99b711)
 Step 15: Send the request. If the request worked, you won’t get an error in the output, as shown
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/47388c88-b96a-40c4-ab21-6209bd8c6fbd/00562918-a9c6-41d9-a727-2e1208b086b5/Untitled.png)
-
+![Untitled 7](https://github.com/uvic-teach/project-m1-team15/assets/65056763/99878fb2-c5be-49ef-8de3-b2324c3b3dfe)
 Step 16: Check the database to see if new changes were made to the table. To do so, open the psql cli as shown in step 6:
 
 ```python
@@ -176,7 +180,8 @@ See if the tables were made from step 7:
 
 with the output: 
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/47388c88-b96a-40c4-ab21-6209bd8c6fbd/d956c4cd-8be5-4f73-8a59-c06b854a4f21/Untitled.png)
+![Untitled 8](https://github.com/uvic-teach/project-m1-team15/assets/65056763/e20c7d84-46db-42a8-b930-bdbfa2f6ce47)
+05bf232dfa5d/Untitled%208.png)
 
 Then use the following query to see the new entry:
 
@@ -186,8 +191,7 @@ SELECT * FROM "user";
 
 With the output:
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/47388c88-b96a-40c4-ab21-6209bd8c6fbd/132c3f3e-abe5-4b77-8b56-cc4ddd4720db/Untitled.png)
-
+![Untitled 9](https://github.com/uvic-teach/project-m1-team15/assets/65056763/ee0f4c22-51dd-4e48-89d6-617d63131961)
 Congrats! You have a database connected to the flask app. Now to deploy a database:
 
 Step 16: (optional if do not want to use azure) Deploy on azure.
@@ -200,8 +204,7 @@ export DATABASE_URL='<database_url'
 
 Step 18: In the code, modify the DATABASE_URL line to grab from environment variables:
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/47388c88-b96a-40c4-ab21-6209bd8c6fbd/2ed5c645-8064-4eff-88a8-2e7ee481d505/Untitled.png)
-
+![Untitled 10](https://github.com/uvic-teach/project-m1-team15/assets/65056763/b923050f-d99a-47a4-bb4a-09b5801c95f6)
 Step 19: Test it following the same procedures as steps 7-15.
 
 **Still figuring out how to set up with docker so azure will be happy.**
