@@ -7,6 +7,8 @@ Specify the major process activity of your application with an activity diagram 
 # Scheduling Microservice
 ![Activity_SchedulingMicroservice drawio](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-3/Activity_SchedulingMicroservice.png)
 
+Description: blah blah blah here
+
 # Analytics Microservice
 
 ![Activity_AnalyticsMicroservice drawio](https://github.com/uvic-teach/project-m1-team15/assets/75967325/3e41601b-8191-418e-8e89-479e5424c887)
