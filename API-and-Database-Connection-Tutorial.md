@@ -17,6 +17,9 @@ sudo service postgresql start
 
 // on mac
 brew services start postgresql
+
+// on windows
+runas service postgresql start
 ```
 
 Step 2:  After installation, PostgreSQL will start automatically. By default, PostgreSQL creates a user named **`postgres`** with role **`postgres`**. Switch to this user (you will need to do so every time):
