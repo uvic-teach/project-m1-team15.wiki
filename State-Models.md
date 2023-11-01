@@ -2,6 +2,8 @@ For each microservice, describe the stateful bahviour with a UML Statemachine. M
 
 # Registration Microservice
 
+![State Diagram (Registration Dashboard)](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-3/ConnectDevices_UserDiagram.png)
+
 # Scheduling Microservice
 
 # Analytics Microservice
