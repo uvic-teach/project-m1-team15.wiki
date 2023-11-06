@@ -62,6 +62,6 @@ This page as the contributions for each milestone and team member:
 # Milestone 3
 |Team Member Name|Task|Description|
 |------|------|------|
-|name|task|placeholder so grid works|
+|Jenessa|Incremental Construction|Added description of database schema|
 
 # Milestone 4
