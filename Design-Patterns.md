@@ -10,5 +10,9 @@ Link: https://flask.palletsprojects.com/en/2.3.x/patterns/appfactories/
 
 For the Scheduling System, the Observer design pattern seems the most appropriate. This pattern allows for a one-to-many relationship between objects, enabling them to be informed of changes and updates. So, the other microservices can be easily notified regarding any updates for the current or future appointment schedules for EcoPower customers.
 
-# Data Analytics
-Model-View-Controller pattern.
+# Data Analytics  
+
+The implementation of this microservice will utilize three different design patterns:  
+- Event Sourcing
+- Command Query Responsibility Segregation (CQRS)
+- Model-View-Controller (MVC)  
