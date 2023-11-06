@@ -13,9 +13,10 @@ On you wiki, include a page "Incremental Construction" where you describe the co
 - Finish UC 2-1
 - Finish UC 2-2
 ## Data Analytics
-- Create and Deploy Database
-- Finish code for UC 3-1
-- Finish code for UC 3-2
+**Create and Deploy Database**  
+
+**Finish code for UC 3-1**  
+**Finish code for UC 3-2**  
 
 # Achieved Goals and Resulting Milestone 4 Goal Changes
 
