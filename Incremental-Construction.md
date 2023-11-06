@@ -19,7 +19,7 @@ The raw data collection will store the data collected from the user's connected 
 - userID
 - applianceID
 - timestamp
-- value 
+- value  
 The calculated data collection will store the results on calculations performed on the raw data. A single data point in this collection will contain the following fields:
 - userID
 - applianceID
