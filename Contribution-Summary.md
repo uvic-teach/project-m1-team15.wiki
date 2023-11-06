@@ -64,5 +64,6 @@ This page as the contributions for each milestone and team member:
 |------|------|------|
 |Jenessa|Incremental Construction|Added description of database schema|
 |Jenessa|State Models|Added diagram and description of state model for Data Analytics microservice|
+|Jenessa|Design Patterns|Added description of 3 design patterns for development of Data Analytics microservice|
 
 # Milestone 4
