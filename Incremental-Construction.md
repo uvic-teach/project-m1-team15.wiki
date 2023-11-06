@@ -20,18 +20,21 @@ On you wiki, include a page "Incremental Construction" where you describe the co
 ## Data Analytics
 
 **Create and Deploy Database**  
+
 The database schema for this microservice will have two collections: raw data and calculated data.  
 The raw data collection will store the data collected from the user's connected smart devices. A single data point in this collection will contain the following fields:  
 - userID
 - applianceID
 - timestamp
 - value  
+
 The calculated data collection will store the results on calculations performed on the raw data. A single data point in this collection will contain the following fields:
 - userID
 - applianceID
 - timestamp
 - type
 - result  
+
 Both of these collections will be partitioned by userID and applianceID to ensure efficiency and scalability.    
 
 **Finish code for UC 3-1** 
