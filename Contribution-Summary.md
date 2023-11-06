@@ -63,5 +63,6 @@ This page as the contributions for each milestone and team member:
 |Team Member Name|Task|Description|
 |------|------|------|
 |Jenessa|Incremental Construction|Added description of database schema|
+|Jenessa|State Models|Added diagram and description of state model for Data Analytics microservice|
 
 # Milestone 4
