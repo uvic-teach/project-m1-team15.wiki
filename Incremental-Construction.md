@@ -31,7 +31,7 @@ The raw data collection will store the data collected from the user's connected 
 The calculated data collection will store the results on calculations performed on the raw data. A single data point in this collection will contain the following fields:
 - userID: A unique identifier for the user who owns the appliance.
 - applianceID: A unique identifier for the appliance.
-- timestamp: The time at which the data was collected.
+- timestamp: The time at which the calculation was performed.
 - type: The type of calculation performed (ex: average energy consumption over time).
 - result: The result of the calculation.  
 
