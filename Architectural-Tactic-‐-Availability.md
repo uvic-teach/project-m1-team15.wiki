@@ -3,6 +3,10 @@ Work through the checklist of deciding on how to address the quality attribute o
 
 We are selecting PING as our first architecture tactic. Explain how its manifested in our design and how we plan to test whether the quality attribute objective is met.
 
+The registration microservice is using time stamps and exception handling for covering availability detection. The time stamps will be manifested by leveraging the python datetime library, and recording when any writing is done to the databases; this will be contained in a creation_date column. The exception handling will be manifested by wrapping critical operations in a try/except clause.
+
+We plan to test whether availability is met by running a set piece of code that contains exception handling branches and observing the database to see whether the operations contain an allocated timestamp. We should expect the timestamp to be within 2-3 minutes of executing the command. 
+
 # Checklist
 
 1. Allocation of responsibility
