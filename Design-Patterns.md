@@ -13,6 +13,6 @@ For the Scheduling System, the Observer design pattern seems the most appropriat
 # Data Analytics  
 
 The implementation of this microservice will utilize three different design patterns:  
-- Event Sourcing
-- Command Query Responsibility Segregation (CQRS)
-- Model-View-Controller (MVC)  
+- Event Sourcing: This is a behavioral pattern that will be used for data gathering and storage.
+- Command Query Responsibility Segregation (CQRS): This is a behavioral pattern that will be used for data calculations.
+- Model-View-Controller (MVC): This is a structural pattern that will be used to display the user dashboard.  
