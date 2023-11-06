@@ -23,17 +23,17 @@ On you wiki, include a page "Incremental Construction" where you describe the co
 
 The database schema for this microservice will have two collections: raw data and calculated data.  
 The raw data collection will store the data collected from the user's connected smart devices. A single data point in this collection will contain the following fields:  
-- userID
-- applianceID
-- timestamp
-- value  
+- userID: A unique identifier for the user who owns the appliance.
+- applianceID: A unique identifier for the appliance.
+- timestamp: The time at which the data was collected.
+- value: The raw data collected from the appliance.  
 
 The calculated data collection will store the results on calculations performed on the raw data. A single data point in this collection will contain the following fields:
-- userID
-- applianceID
-- timestamp
-- type
-- result  
+- userID: A unique identifier for the user who owns the appliance.
+- applianceID: A unique identifier for the appliance.
+- timestamp: The time at which the data was collected.
+- type: The type of calculation performed (ex: average energy consumption over time).
+- result: The result of the calculation.  
 
 Both of these collections will be partitioned by userID and applianceID to ensure efficiency and scalability.    
 
