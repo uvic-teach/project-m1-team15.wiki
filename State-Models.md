@@ -7,7 +7,13 @@ For each microservice, describe the stateful bahviour with a UML Statemachine. M
 **Description**
 The Device Registration system has four states:
 - Initial Psudostate: This is the starting state. When a user first adds a device, the device registration enters this initial state.
-- TODO FINISH
+- Connecting Device to EcoPower: After initialization, the user connects their device to EcoPower by entering their device details on the EcoPower application.
+- Pending: Upon entering their device details, the user will wait as the EcoPower system attempts to add the data to the database. During this state, EcoPower will check to see if this value is valid and/or is duplicated.
+- Approved: If the device is unique and valid, the Database will hold an approved message to be deployed to the EcoPower system
+- Rejected: If the device is invalid and duplicated, the Database will hold a rejected message to be deployed to the EcoPower system
+- Finalizing: Once the status has been confirmed, the Database will send the message to the EcoPower system to be sent to the user.
+- Send message to User about Status: Now that the message has been created, the EcoPower system will now deploy a message to the user letting them know about the status of their device and actions
+- Final State: The message has been sent to the user and the process is now completed. 
 
 # Scheduling Microservice
 
