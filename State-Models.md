@@ -6,6 +6,13 @@ For each microservice, describe the stateful bahviour with a UML Statemachine. M
 
 # Scheduling Microservice
 
+![State Diagram (Scheduling Microservice) (https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-3/scheduler_stateModel_diagram.drawio.png)
+
+**Description**
+The scheduler system has seven states:
+- Initial Psudostate: This is the starting state. When a user first creates an account the scheduler enters this initial state. Once the user presses on the calendar button on their device, this state transitions into the calendar display. 
+- TODO FINISH
+
 # Analytics Microservice
 
 ![State Diagram (Analytics Dashboard)](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-3/State%20Diagram%20(Analytics%20Dashboard).png)
