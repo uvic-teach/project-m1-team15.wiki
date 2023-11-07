@@ -22,30 +22,32 @@ On you wiki, include a page "Incremental Construction" where you describe the co
 **Create and Deploy Database**  
 
 The database schema for this microservice will have two collections: raw data and calculated data.  
-The raw data collection will store the data collected from the user's connected smart devices. A single data point in this collection will contain the following fields:  
-- userID: A unique identifier for the user who owns the appliance.
-- applianceID: A unique identifier for the appliance.
-- timestamp: The time at which the data was collected.
-- value: The raw data collected from the appliance.  
+The raw data collection will store the data collected from the user's connected smart devices. This table will be called `data_collection`. A single data point in this collection will contain the following fields:  
+- `id`: A unique identifier for the data collection record
+- `userID`: A unique identifier for the user who owns the appliance.
+- `applianceID`: A unique identifier for the appliance.
+- `timestamp`: The time at which the data was collected.
+- `value`: The raw data collected from the appliance.  
 
-The calculated data collection will store the results on calculations performed on the raw data. A single data point in this collection will contain the following fields:
-- userID: A unique identifier for the user who owns the appliance.
-- applianceID: A unique identifier for the appliance.
-- timestamp: The time at which the calculation was performed.
-- type: The type of calculation performed (ex: average energy consumption over time).
-- result: The result of the calculation.  
+The calculated data collection will store the results on calculations performed on the raw data. This table will be called `data_calculation`. A single data point in this collection will contain the following fields:
+- `id`: A unique identifier for the data calculation record
+- `userID`: A unique identifier for the user who owns the appliance.
+- `applianceID`: A unique identifier for the appliance.
+- `timestamp`: The time at which the calculation was updated.
+- `type`: The type of calculation performed (ex: average energy consumption over time).
+- `result`: The result of the calculation.  
 
 Both of these collections will be partitioned by userID and applianceID to ensure efficiency and scalability.    
 
-**Finish code for UC 3-1** 
+**Finish code for Use Case 3-1** 
  
-**Finish code for UC 3-2**  
+**Finish code for Use Case 3-2**  
 
 # Achieved Goals and Resulting Milestone 4 Goal Changes
 
 # Construction Goals for Milestone 4
 ## User Registration
-- Finish code for UC 1-2 and 1-3?
+- Finish code for UC 1-2 and 1-3
 - Focus on the all device related stuff for Milestone 4
 ## Appointment Scheduling
 - Finish UC 2-3
