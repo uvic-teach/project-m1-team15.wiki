@@ -30,6 +30,7 @@ Work through the checklist of deciding on how to address the quality attribute o
 The registration microservice is using time stamps and exception handling for covering availability detection. The time stamps will be manifested by leveraging the python datetime library, and recording when any writing is done to the databases; this will be contained in a creation_date column. The exception handling will be manifested by wrapping critical operations in a try/except clause.
 
 ## Scheduling Microservice
+The Scheduling Microservice is using time stamps, exception handling and sanity checking for covering availability detection. Time stamps will be used via the datetime library and will record the moment in time when an appointment is scheduled/rescheduled. This data will be stored in the appointment database. Exception handling will be used by putting all critical operations in a try/except statement to avoid exceptions being thrown. Sanity checking will be used to verify that all appointments scheduled/rescheduled are valid appointments (with a reasonable upcoming date and location, given the user's information).
 
 ## Data Analytics Microservice
 The data analytics is using ping/echo and exception handling. Ping/echo will be manifested by pinging analytics microservice for asynchronous API call to determine if audit results are available. The exception handling will be handled similar to registration microservice, by wrapping critical operations in a try/except clause.
