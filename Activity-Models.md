@@ -1,10 +1,8 @@
-Specify the major process activity of your application with an activity diagram with regions (swim lanes). On your Wiki, create a section "Activity Model" where you include the Activity Diagrams. Please add a textual explanation (not just the diagram).
-
 # Registration Microservice
 
 ![Activity_RegistrationMicroservice drawio](https://github.com/uvic-teach/project-m1-team15/blob/main/Activity_RegistrationMicroservice.png)
 
-The user starts the registration process by filling the forms fields and clicking the signup button in the front-end. When the user signs up, the UI signals the registration service to add a user to the database. If the user does not exist, a new entry is placed in the database, and a successful return value is returned. If the user already exists, a failing return message is sent. 
+Description: The user starts the registration process by filling the forms fields and clicking the signup button in the front-end. When the user signs up, the UI signals the registration service to add a user to the database. If the user does not exist, a new entry is placed in the database, and a successful return value is returned. If the user already exists, a failing return message is sent. 
 
 This resulting return message is then displayed to the Homeowner, and based on that message they either continue the registration process and connect their first device, or either try signing up again with different credentials or login with their existing account. They then start the device registration process by filling out and submitting the form with their device information. This signals the Registration Service to authenticate that the given user exists. If the user exists, write a new entry to the device table; otherwise skip and return an error message. The resulting return message is then sent back to the homeowner where they have successfully registered an account and a device.
 
