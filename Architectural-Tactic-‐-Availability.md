@@ -25,9 +25,14 @@ Work through the checklist of deciding on how to address the quality attribute o
 - Microsoft Azure was chosen to host the project. Python is being used as the primary programming language, with Flask and VSCode. This gives us an advantage as Python is a relatively simple language and is quick to debug.
 
 # Selected Tactics
-We are selecting PING as our first architecture tactic. Explain how its manifested in our design and how we plan to test whether the quality attribute objective is met.
 
+## Registration Microservice
 The registration microservice is using time stamps and exception handling for covering availability detection. The time stamps will be manifested by leveraging the python datetime library, and recording when any writing is done to the databases; this will be contained in a creation_date column. The exception handling will be manifested by wrapping critical operations in a try/except clause.
+
+## Scheduling Microservice
+
+## Data Analytics Microservice
+The data analytics is using ping/echo and exception handling. Ping/echo will be manifested by pinging analytics microservice for asynchronous API call to determine if audit results are available. The exception handling will be handled similar to registration microservice, by wrapping critical operations in a try/except clause.
 
 # Testing Availability
 
