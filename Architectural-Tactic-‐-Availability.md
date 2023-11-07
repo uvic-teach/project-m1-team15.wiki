@@ -1,11 +1,5 @@
-# Tasks  
+# Tasks (REMOVE BEFORE SUBMISSION)
 Work through the checklist of deciding on how to address the quality attribute of Availability in your system. (See Week 7's lecture/reading content.) Select appropriate architectural tactics to ensure availability based on your decisions. Your architecture should use at least three architectural availability tactics. 
-
-We are selecting PING as our first architecture tactic. Explain how its manifested in our design and how we plan to test whether the quality attribute objective is met.
-
-The registration microservice is using time stamps and exception handling for covering availability detection. The time stamps will be manifested by leveraging the python datetime library, and recording when any writing is done to the databases; this will be contained in a creation_date column. The exception handling will be manifested by wrapping critical operations in a try/except clause.
-
-We plan to test whether availability is met by running a set piece of code that contains exception handling branches and observing the database to see whether the operations contain an allocated timestamp. We should expect the timestamp to be within 2-3 minutes of executing the command. 
 
 # Checklist
 
@@ -30,7 +24,16 @@ We plan to test whether availability is met by running a set piece of code that 
 7. Choice of technology
 - Microsoft Azure was chosen to host the project. Python is being used as the primary programming language, with Flask and VSCode. This gives us an advantage as Python is a relatively simple language and is quick to debug.
 
-# Tactics
+# Selected Tactics
+We are selecting PING as our first architecture tactic. Explain how its manifested in our design and how we plan to test whether the quality attribute objective is met.
+
+The registration microservice is using time stamps and exception handling for covering availability detection. The time stamps will be manifested by leveraging the python datetime library, and recording when any writing is done to the databases; this will be contained in a creation_date column. The exception handling will be manifested by wrapping critical operations in a try/except clause.
+
+# Testing Availability
+
+We plan to test whether availability is met by running a set piece of code that contains exception handling branches and observing the database to see whether the operations contain an allocated timestamp. We should expect the timestamp to be within 2-3 minutes of executing the command. 
+
+# Possible Tactics (REMOVE BEFORE SUBMISSION)
 - Ping/echo. In this tactic, an asynchronous request/response message pair is exchanged between nodes; it is used to determine reachability and the round-trip delay through the associated network path. In addition, the echo indicates that the pinged component is alive. The ping is often sent by a system monitor. Ping/echo requires a time threshold to be set; this threshold tells the pinging component how long to wait for the echo before considering the pinged component to have failed (“timed out”). Standard implementations of ping/echo are available for nodes interconnected via Internet Protocol (IP).
 
 - Sanity checking. This tactic checks the validity or reasonableness of specific operations or outputs of a component. It is typically based on a knowledge of the internal design, the state of the system, or the nature of the information under scrutiny. It is most often employed at interfaces, to examine a specific information flow.
