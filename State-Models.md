@@ -6,7 +6,7 @@ For each microservice, describe the stateful bahviour with a UML Statemachine. M
 
 # Scheduling Microservice
 
-![State Diagram (Scheduling Microservice) (https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-3/scheduler_stateModel_diagram.drawio.png)
+![State Diagram (Scheduling Microservice)](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-3/scheduler_stateModel_diagram.drawio.png)
 
 **Description**
 The scheduler system has seven states:
