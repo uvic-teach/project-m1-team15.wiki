@@ -4,6 +4,11 @@ For each microservice, describe the stateful bahviour with a UML Statemachine. M
 
 ![State Diagram (Registration Dashboard)](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-3/UPDATED_ConnectDevices_UserDiagram.png)
 
+**Description**
+The Device Registration system has four states:
+- Initial Psudostate: This is the starting state. When a user first adds a device, the device registration enters this initial state.
+- TODO FINISH
+
 # Scheduling Microservice
 
 ![State Diagram (Scheduling Microservice)](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-3/scheduler_stateModel_diagram.drawio.png)
