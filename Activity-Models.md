@@ -1,6 +1,6 @@
 # Registration Microservice
 
-![Activity_RegistrationMicroservice drawio](https://github.com/uvic-teach/project-m1-team15/blob/main/Activity_RegistrationMicroservice.png)
+![Activity_RegistrationMicroservice drawio](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-3/Activity_RegistrationMicroservice.png)
 
 Description: The user starts the registration process by filling the forms fields and clicking the signup button in the front-end. When the user signs up, the UI signals the registration service to add a user to the database. If the user does not exist, a new entry is placed in the database, and a successful return value is returned. If the user already exists, a failing return message is sent. 
 
