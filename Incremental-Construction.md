@@ -22,14 +22,14 @@ On you wiki, include a page "Incremental Construction" where you describe the co
 **Create and Deploy Database**  
 
 The database schema for this microservice will have two collections: raw data and calculated data.  
-The raw data collection will store the data collected from the user's connected smart devices. This table will be called `data_collection`. A single data point in this collection will contain the following fields:  
+The raw data collection will store the data collected from the user's connected smart devices. This table will be called `RawData`. A single data point in this collection will contain the following fields:  
 - `id`: A unique identifier for the data collection record
 - `userID`: A unique identifier for the user who owns the appliance.
 - `applianceID`: A unique identifier for the appliance.
 - `timestamp`: The time at which the data was collected.
 - `value`: The raw data collected from the appliance.  
 
-The calculated data collection will store the results on calculations performed on the raw data. This table will be called `data_calculation`. A single data point in this collection will contain the following fields:
+The calculated data collection will store the results on calculations performed on the raw data. This table will be called `CalculatedData`. A single data point in this collection will contain the following fields:
 - `id`: A unique identifier for the data calculation record
 - `userID`: A unique identifier for the user who owns the appliance.
 - `applianceID`: A unique identifier for the appliance.
