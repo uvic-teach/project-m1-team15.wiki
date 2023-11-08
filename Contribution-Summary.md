@@ -68,5 +68,7 @@ This page as the contributions for each milestone and team member:
 |Amanda|Incremental Construction|Updated description of database schema|
 |Amanda|Activity Models|Added diagram and description of activity model for Data Analytics microservice|
 |Amanda|Availability Tactics|Added description of tactics used by Data Analytics microservice|
+|Brent|Activity Models|Added diagram and description of activity model for scheduling|
+|Brent|Availability Tactics| Added activity tactics justification|
 
 # Milestone 4
