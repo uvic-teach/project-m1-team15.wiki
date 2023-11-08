@@ -9,9 +9,9 @@ This resulting return message is then displayed to the Homeowner, and based on t
 # Scheduling Microservice
 ![Activity_SchedulingMicroservice drawio](https://github.com/uvic-teach/project-m1-team15/blob/main/Activity_SchedulingMicroservice.png)
 
-Description: For scheduling an in-person appointment with the homeowner, the technician first fills out their availability into the calendar UI, and it is then stored in the scheduling database. To view the available time slots, the homeowner accessed the calendar button on the EcoPower app, which displays all the options graphically. The user then chooses a suitable slot and schedules the appointment. If the time slot is not valid, they can update the information in the app. 
+Description: For scheduling an in-person appointment with the homeowner, the technician first fills out their availability into the calendar UI, and it is then stored in the scheduling database. To view the available time slots, the homeowner accesses the calendar button on the EcoPower app, which displays all the options graphically. The homeowner then chooses a suitable slot and schedules the appointment. If the time slot is not valid, they can update the information in the app. 
 
-The scheduling service then accepts the new appointment and updates the calendar, scheduling db with this information. The technician is alerted of this appointment via the scheduling service, and they perform the audit at that time. After the audit, the technician generates a checklist which is provided to the Analytics Service which verifies it. The audit is now successfully completed and the technician can sign off. The Homeowner can view the final report in the UI.
+The scheduling service then accepts the new appointment and updates the calendar and the scheduling db with this information. The technician is alerted of this appointment via the scheduling service, and they perform the audit at that time. After the audit, the technician generates a checklist which is provided to the Analytics Service, which verifies it. The audit is now successfully completed and the technician can sign off. The Homeowner can view the final report in the UI.
 
 # Analytics Microservice
 
