@@ -160,7 +160,7 @@ Step 11: Switch the request to the post method:
 Step 12: Enter the URL and the corresponding route to the API created in step 6:
 
 ![Untitled 4](https://github.com/uvic-teach/project-m1-team15/assets/65056763/ba8f1a21-36e8-4b5d-8136-25fa231c0296)
-Step 13: Go into the headers tab, and make sure there is an entry with the key of Content-Type and the Value of applications/json
+Step 13: Go into the headers tab, and make sure there is an entry with the key of Content-Type and the Value of application/json
 
 ![Untitled 5](https://github.com/uvic-teach/project-m1-team15/assets/65056763/29c3121a-7140-4d35-a129-cd30b3f43a66)
 Step 14: In the body tab, select the raw option, then add the corresponding fields that were implemented in step 9:
