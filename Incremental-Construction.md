@@ -36,6 +36,7 @@ The calculated data collection will store the results on calculations performed 
 - `timestamp`: The time at which the calculation was updated.
 - `type`: The type of calculation performed (ex: average energy consumption over time).
 - `result`: The result of the calculation.  
+- `high_usage`: Boolean, true if the resulting value indicates that above average energy was used by the device.  
 
 Both of these collections will be partitioned by userID and applianceID to ensure efficiency and scalability.    
 
@@ -53,3 +54,4 @@ Both of these collections will be partitioned by userID and applianceID to ensur
 - Finish UC 2-3
 ## Data Analytics
 - Finish code for UC 3-3
+- Finish API for interfaces used by registration microservice to remove all data related to a user or device
