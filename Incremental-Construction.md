@@ -1,5 +1,3 @@
-# Tasks  
-
 # Construction Goals for Milestone 3
 
 ## User Registration
