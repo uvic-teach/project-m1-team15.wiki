@@ -7,32 +7,54 @@ On you wiki, include a page "Incremental Construction" where you describe the co
 
 ## User Registration
 
-- Create and Deploy Database
-- Finish code for UC 1-1
-- Focus on the all user related stuff for Milestone 3
+| Task            | Details                           | Completed? | Notes                                                                  |
+|-----------------|-----------------------------------|------------|------------------------------------------------------------------------|
+| Create database |                                   |            |                                                                        |
+| Deploy database |                                   |            |                                                                        |
+| Code for UC 1-1 |                                   |            |                                                                        |
+
+Note: Focus on user-related tasks for Milestone 3
 
 ## Appointment Scheduling
 
-- Create and Deploy Database
-- Finish UC 2-1
-- Finish UC 2-2
+| Task            | Details                           | Completed? | Notes                                                                  |
+|-----------------|-----------------------------------|------------|------------------------------------------------------------------------|
+| Create database |                                   |            |                                                                        |
+| Deploy database |                                   |            |                                                                        |
+| Code for UC 2-1 |                                   |            |                                                                        |
+| Code for UC 2-2 |                                   |            |                                                                        |
 
 ## Data Analytics
 
-**Create and Deploy Database**     
-
-**Finish code for Use Case 3-1** 
- 
-**Finish code for Use Case 3-2**  
-
-# Achieved Goals and Resulting Milestone 4 Goal Changes
+| Task            | Details                           | Completed? | Notes                                                                  |
+|-----------------|-----------------------------------|------------|------------------------------------------------------------------------|
+| Create database | Plan in Database Schema wiki page | Yes        | Database is planned, and script was created for desired tables/columns |
+| Deploy database |                                   | No         | Work in progress                                                       |
+| Code for UC 3-1 |                                   | No         | Started code, but required deployed database to test                   |
+| Code for UC 3-2 |                                   | No         | Started code, but required deployed database to test                   |
+| API to remove user/devices |                        | No         | Started code, but required deployed database to test                   |
 
 # Construction Goals for Milestone 4
+
+Complete tasks planned for milestone 3, and following goals for each microservice.
+
 ## User Registration
-- Finish code for UC 1-2 and 1-3
-- Focus on the all device related stuff for Milestone 4
+
+| Task            | Details                           | Completed? | Notes                                                                  |
+|-----------------|-----------------------------------|------------|------------------------------------------------------------------------|
+| Code for UC 1-2 |                                   | No         |                                                                        |
+| Code for UC 1-3 |                                   | No         |                                                                        |
+
+Note: Focus on device-related tasks for Milestone 4
+
 ## Appointment Scheduling
-- Finish UC 2-3
+
+| Task            | Details                           | Completed? | Notes                                                                  |
+|-----------------|-----------------------------------|------------|------------------------------------------------------------------------|
+| Code for UC 2-3 |                                   | No         |                                                                        |
+
 ## Data Analytics
-- Finish code for UC 3-3
-- Finish API for interfaces used by registration microservice to remove all data related to a user or device
+
+| Task            | Details                           | Completed? | Notes                                                                  |
+|-----------------|-----------------------------------|------------|------------------------------------------------------------------------|
+| Code for UC 3-3 |                                   | No         |                                                                        |
