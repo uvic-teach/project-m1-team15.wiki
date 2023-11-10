@@ -1,12 +1,10 @@
-For each microservice, describe the stateful bahviour with a UML Statemachine. Make sure that the Statemachines are able to communicate with appropriate events (or messages) that are also consistent with your Sequence Diagrams (update if need be) and Activity Diagrams (see below). On your Wiki, create a section "State Models" where you include the Statemachine Diagrams. Please add a textual explanation (not just the diagrams).
-
 # Registration Microservice
 
 ![State Diagram (Registration Dashboard)](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-3/UPDATED_ConnectDevices_UserDiagram.png)
 
 **Description**
 The Device Registration system has four states:
-- Initial Psudostate: This is the starting state. When a user first adds a device, the device registration enters this initial state.
+- Initial Pseudostate: This is the starting state. When a user first adds a device, the device registration enters this initial state.
 - Connecting Device to EcoPower: After initialization, the user connects their device to EcoPower by entering their device details on the EcoPower application.
 - Pending: Upon entering their device details, the user will wait as the EcoPower system attempts to add the data to the database. During this state, EcoPower will check to see if this value is valid and/or is duplicated.
 - Approved: If the device is unique and valid, the Database will hold an approved message to be deployed to the EcoPower system
@@ -21,8 +19,15 @@ The Device Registration system has four states:
 
 **Description**
 The scheduler system has seven states:
-- Initial Psudostate: This is the starting state. When a user first creates an account the scheduler enters this initial state. Once the user presses on the calendar button on their device, this state transitions into the calendar display. 
-- TODO FINISH
+- Initial Pseudostate: This is the starting state. When a user first creates an account the scheduler enters this initial state. Once the user presses on the calendar button on their device, this state transitions into the calendar display. 
+- Calendar display: After initialization, enters this state. Displays an interactable calendar that facilitates transitions into other states.
+- Updating calendar: Two ways to enter this state, either when a technician updates their availability in the calendar or homeowner selects an appointment time. Service stays in this state until update is saved and completed.
+- Display available times: Whenever a homeowner would like to schedule or reschedule an audit appointment the service enters this state. Only exit is when homeowner selects an appointment time, and the calendar transitions to the updating calendar state.
+- Generate audit checklist, send to technician: Two days before scheduled audit, service generates an audit checklist to technician. Remain in this state until audit checklist is complete and saved in scheduling service.
+- Send final audit report to homeowner: If audit has been completed by technician, report is sent to homeowner. Once report is sent, service returns to calendar display state.
+- Final state: If the user data has been deleted, state loop is exited.
+
+These states and transitions form a cycle that continues as long as the user exists, as they may always schedule an appointment and technicians are updating their availability.
 
 # Analytics Microservice
 
