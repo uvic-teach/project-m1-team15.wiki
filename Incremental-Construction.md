@@ -9,7 +9,7 @@ On you wiki, include a page "Incremental Construction" where you describe the co
 
 | Task            | Details                           | Completed? | Notes                                                                  |
 |-----------------|-----------------------------------|------------|------------------------------------------------------------------------|
-| Create database |                                   |            |                                                                        |
+| Design database |                                   |            |                                                                        |
 | Deploy database |                                   |            |                                                                        |
 | Code for UC 1-1 |                                   |            |                                                                        |
 
@@ -19,7 +19,7 @@ Note: Focus on user-related tasks for Milestone 3
 
 | Task            | Details                           | Completed? | Notes                                                                  |
 |-----------------|-----------------------------------|------------|------------------------------------------------------------------------|
-| Create database |                                   |            |                                                                        |
+| Design database |                                   |            |                                                                        |
 | Deploy database |                                   |            |                                                                        |
 | Code for UC 2-1 |                                   |            |                                                                        |
 | Code for UC 2-2 |                                   |            |                                                                        |
@@ -28,7 +28,7 @@ Note: Focus on user-related tasks for Milestone 3
 
 | Task            | Details                           | Completed? | Notes                                                                  |
 |-----------------|-----------------------------------|------------|------------------------------------------------------------------------|
-| Create database | Plan in Database Schema wiki page | Yes        | Database is planned, and script was created for desired tables/columns |
+| Design database | Plan in Database Schema wiki page | Yes        | Database is planned, and script was created for desired tables/columns |
 | Deploy database |                                   | No         | Work in progress                                                       |
 | Code for UC 3-1 |                                   | No         | Started code, but required deployed database to test                   |
 | Code for UC 3-2 |                                   | No         | Started code, but required deployed database to test                   |
