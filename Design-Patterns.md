@@ -1,8 +1,8 @@
 # User Registration
 
-For the User Registration System, we have decided to use the Abstract Factory System because it is simple to use, allows for scalable code and makes for good code quality. In terms of what we're doing, this Design Pattern helps our microservice combine various components together and allow them to become more cohesive. 
+For the User Registration System, we are using the Singleton pattern. This pattern lets us make a single instance of the database and application that is used throughout the project. In addition, the Decorator pattern is repeatedly use throughout our Flask application and in particular, it helps in declaring the root. Finally, the Factory pattern is useful to create the app with different configs. 
 
-Link: https://flask.palletsprojects.com/en/2.3.x/patterns/appfactories/
+
 
 # Appointment Scheduling
 
