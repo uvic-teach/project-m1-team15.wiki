@@ -73,7 +73,7 @@ This page as the contributions for each milestone and team member:
 |Brent|Activity Models|Added diagram and description of activity model for scheduling|
 |Brent|Availability Tactics| Added activity tactics justification|
 |Fawzan|State Models|Added diagram and description of state model for User Registration microservice|
-|Fawzan|Design Patterns|Brainstormed Design Patterns for User Registration microservice|
+|Fawzan|Design Patterns|Brainstormed and wrote Design Patterns for User Registration microservice|
 |Fawzan|Code|Worked on coding several of the User Registration microservice's getDevice and other functions|
 
 # Milestone 4
