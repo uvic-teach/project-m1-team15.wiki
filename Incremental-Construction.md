@@ -4,9 +4,10 @@
 
 | Task            | Details                           | Completed? | Notes                                                                  |
 |-----------------|-----------------------------------|------------|------------------------------------------------------------------------|
-| Design database |                                   |            |                                                                        |
-| Deploy database |                                   |            |                                                                        |
-| Code for UC 1-1 |                                   |            |                                                                        |
+| Design database |                                   | Yes        |                                                                        |
+| Deploy database |                                   | Yes        |                                                                        |
+| Code for UC 1-1 |                                   | Yes        |                                                                        |
+| Code for UC 1-2 |                                   | Yes        |                                                                        |
 
 Note: Focus on user-related tasks for Milestone 3
 
