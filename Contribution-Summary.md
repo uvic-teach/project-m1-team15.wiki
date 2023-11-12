@@ -75,5 +75,9 @@ This page as the contributions for each milestone and team member:
 |Fawzan|State Models|Added diagram and description of state model for User Registration microservice|
 |Fawzan|Design Patterns|Brainstormed and wrote Design Patterns for User Registration microservice|
 |Fawzan|Code|Worked on coding several of the User Registration microservice's getDevice and other functions|
+|Leslie|State model|Designed state model for scheduler|
+|Leslie|State model|Added to description for scheduler state model|
+|Leslie|Availability tactics|Wrote availability tactics for the scheduler service|
+ 
 
 # Milestone 4
