@@ -20,9 +20,9 @@ The Device Registration system has four states:
 **Description**
 The scheduler system has seven states:
 - Initial Pseudostate: This is the starting state. When a user first creates an account the scheduler enters this initial state. Once the user presses on the calendar button on their device, this state transitions into the calendar display. 
-- Calendar display: After initialization, enters this state. Displays an interactable calendar that facilitates transitions into other states.
-- Updating calendar: Two ways to enter this state, either when a technician updates their availability in the calendar or homeowner selects an appointment time. Service stays in this state until update is saved and completed.
+- Calendar display: This state displays an intractable calendar that displays appointment information and facilitates transitions into other states.
 - Display available times: Whenever a homeowner would like to schedule or reschedule an audit appointment the service enters this state. Only exit is when homeowner selects an appointment time, and the calendar transitions to the updating calendar state.
+- Updating calendar: This state updates the calendar information when new information is acquired such as a new appointment time or new technician availability. Service stays in this state until data is successfully updated.
 - Generate audit checklist, send to technician: Two days before scheduled audit, service generates an audit checklist to technician. Remain in this state until audit checklist is complete and saved in scheduling service.
 - Send final audit report to homeowner: If audit has been completed by technician, report is sent to homeowner. Once report is sent, service returns to calendar display state.
 - Final state: If the user data has been deleted, state loop is exited.
