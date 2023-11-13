@@ -72,6 +72,9 @@ This page as the contributions for each milestone and team member:
 |Amanda|Incremental Construction|Moved database schema to separate wiki page, and made incremental construction goals into a table|
 |Brent|Activity Models|Added diagram and description of activity model for User registration|
 |Brent|Availability Tactics| Added activity tactics justification|
+|Brent| Database Schema| added database schema info for registration|
+|Brent| Incremental Construction| Deployed all databases|
+|Brent| Implementation| Implemented user functionality and redesign flask app to manifest design patterns|
 |Fawzan|State Models|Added diagram and description of state model for User Registration microservice|
 |Fawzan|Design Patterns|Brainstormed and wrote Design Patterns for User Registration microservice|
 |Fawzan|Code|Worked on coding several of the User Registration microservice's getDevice and other functions|
