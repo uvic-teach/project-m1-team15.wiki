@@ -1,5 +1,18 @@
 # Registration
 
+The database schema for this microservice will have two collections: A user table and device table. The user table will store all user information required for signing up and logging in, while the device table will store all devices corresponding to a particular owner of the device. The columns for user table are the following:
+
+- 'id': A unique identifier for the user, a primary key as well.
+- 'username': The login username for the user.
+- 'password': the password used to authenticate the user.
+- 'email': the email address of the user.
+
+The columns for the device table are:
+
+- 'id': A unique identifier for the device, a primary key.
+- 'name': The name of the device.
+- 'user_id': The owners user id, a foreign key.
+
 # Scheduling
 The database schema for this microservice will have two collections: Technician data and Appointment info.
 The technician data collection will store information about the technician. This table will be called `Technician`. A single data point in this collection will contain the following fields:
