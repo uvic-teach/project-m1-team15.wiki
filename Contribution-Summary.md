@@ -81,6 +81,7 @@ This page as the contributions for each milestone and team member:
 |Anmol| Design Patterns| Selected and described the chosen Design Pattern for Scheduling microservice|
 |Anmol| Activity Models| Added diagram and description of activity model for Scheduling|
 |Anmol| Code| Set up scheduling db in PSQL|
-Anmol| Code| Worked on code implementation for several functions of Scheduling, and API|
+|Anmol| Code| Worked on code implementation for several functions of Scheduling, and API|
+|Anmol| Database Schema| Added info about the schemas for Scheduling dbs|
 
 # Milestone 4
