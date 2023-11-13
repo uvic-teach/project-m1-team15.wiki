@@ -6,10 +6,8 @@
 |-----------------|-----------------------------------|------------|------------------------------------------------------------------------|
 | Design database | Involved determining essential fields  | Yes  |     See the Database Schema Wiki Page                                                                   |
 | Deploy database |  Database deployed in PostgreSQL Azure Database | Yes | Cheapest plan was 1 vCore(s), 5 GG, at ecopower-userdata.postgres.database.azure.com (roughly 40 $ a month)|
-| Code for UC 1-1 |                                   | Yes        |                                                                        |
-| Code for UC 1-2 |                                   | Yes        |                                                                        |
-
-Note: Focus on user-related tasks for Milestone 3
+| Code for UC 1-1 | See use case for details  | Yes        |  Implemented register_user, get_user, register_device, get_all_devices |
+| Code for UC 1-2 |  See use case for details   | Yes        | Implemented register_user, get_user, register_device, get_all_devices |
 
 ## Appointment Scheduling
 
@@ -17,8 +15,8 @@ Note: Focus on user-related tasks for Milestone 3
 |-----------------|-----------------------------------|------------|------------------------------------------------------------------------|
 | Design database |   Involved determining essential fields  |      Yes      |   See the Database Schema Wiki Page                                                                                |
 | Deploy database |  Database Deployed on PostgreSQL Heroku Database |  Yes   |   Cheapest plan was 5$ a month at ec2-34-202-53-101.compute-1.amazonaws.com|
-| Code for UC 2-1 |                                   |            |                                                                        |
-| Code for UC 2-2 |                                   |            |                                                                        |
+| Code for UC 2-1 |  See use case for details  | Yes  | Implemented createTechnician, getTechnician, createAppointment, getAppointment |
+| Code for UC 2-2 |   See use case for details    |  Yes    |  Implemented createTechnician, getTechnician, createAppointment, getAppointment |
 
 ## Data Analytics
 
@@ -26,9 +24,8 @@ Note: Focus on user-related tasks for Milestone 3
 |-----------------|-----------------------------------|------------|------------------------------------------------------------------------|
 | Design database | Database is planned, and script was created for desired tables/columns | Yes| Plan in Database Schema wiki page |
 | Deploy database |  Database Deployed on PostgreSQL Heroku Database   | Yes  | Cheapest plan was 5$ a month at ec2-3-212-70-5.compute-1.amazonaws.com   |
-| Code for UC 3-1 |                                   | No         | Started code, but required deployed database to test                   |
-| Code for UC 3-2 |                                   | No         | Started code, but required deployed database to test                   |
-| API to remove user/devices |                        | No         | Started code, but required deployed database to test                   |
+| Code for UC 3-1 | See use case for details | Yes         | Implemented add_raw_data, get_analytics, get_analytics_device  |
+| Code for UC 3-2 | See use case for details  | Yes         | Implemented add_raw_data, get_analytics, get_analytics_device       |
 
 # Construction Goals for Milestone 4
 
