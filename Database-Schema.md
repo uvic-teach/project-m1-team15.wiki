@@ -3,9 +3,9 @@
 # Scheduling
 The database schema for this microservice will have two collections: Technician data and Appointment info.
 The technician data collection will store information about the technician. This table will be called `Technician`. A single data point in this collection will contain the following fields:
-- 'id': A unique identifier for the data collection record
-- 'username' : A unique identifier for the technician
-- 'email' : technician's associated email
+- 'id': A unique identifier for the data collection record.
+- 'username': A unique identifier for the technician.
+- 'email': technician's associated email.
 
 The Appointment info will contain all the necessary information about the suitable time slot and will be called 'Appoitment'. A single data point in this collection will contain the following fields:
 - 'id': A unique identifier for the data collection record
