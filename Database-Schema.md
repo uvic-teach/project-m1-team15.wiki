@@ -8,7 +8,7 @@ The technician data collection will store information about the technician. This
 - `username`: A unique identifier for the technician.
 - `email`: technician's associated email.
 
-The Appointment info will contain all the necessary information about the suitable time slot and will be called `Appoitment`. A single data point in this collection will contain the following fields:
+The Appointment info will contain all the necessary information about the suitable time slot and will be called `Appointment`. A single data point in this collection will contain the following fields:
 - `id`: A unique identifier for the data collection record.
 - `time`: The time chosen for the appointment.
 - `confirmation_status`: Final update about the status of the appointment.
