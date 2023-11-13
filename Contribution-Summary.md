@@ -70,7 +70,7 @@ This page as the contributions for each milestone and team member:
 |Amanda|Availability Tactics|Added description of tactics used by Data Analytics microservice|
 |Amanda|Code|Updated database creation code and started Data Analytics API's for planned webpages/interfaces needed|
 |Amanda|Incremental Construction|Moved database schema to separate wiki page, and made incremental construction goals into a table|
-|Brent|Activity Models|Added diagram and description of activity model for scheduling|
+|Brent|Activity Models|Added diagram and description of activity model for User registration|
 |Brent|Availability Tactics| Added activity tactics justification|
 |Fawzan|State Models|Added diagram and description of state model for User Registration microservice|
 |Fawzan|Design Patterns|Brainstormed and wrote Design Patterns for User Registration microservice|
@@ -78,6 +78,9 @@ This page as the contributions for each milestone and team member:
 |Leslie|State model|Designed state model for scheduler|
 |Leslie|State model|Added to description for scheduler state model|
 |Leslie|Availability tactics|Wrote availability tactics for the scheduler service|
- 
+|Anmol| Design Patterns| Selected and described the chosen Design Pattern for Scheduling microservice|
+|Anmol| Activity Models| Added diagram and description of activity model for Scheduling|
+|Anmol| Code| Set up scheduling db in PSQL|
+Anmol| Code| Worked on code implementation for several functions of Scheduling, and API|
 
 # Milestone 4
