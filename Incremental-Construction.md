@@ -4,7 +4,7 @@
 
 | Task            | Details                           | Completed? | Notes                                                                  |
 |-----------------|-----------------------------------|------------|------------------------------------------------------------------------|
-| Design database |                                   | Yes        |                                                                        |
+| Design database | Involved determining essential fields  | Yes  |     See the Database Schema Wiki Page                                                                   |
 | Deploy database |                                   | Yes        |                                                                        |
 | Code for UC 1-1 |                                   | Yes        |                                                                        |
 | Code for UC 1-2 |                                   | Yes        |                                                                        |
@@ -15,7 +15,7 @@ Note: Focus on user-related tasks for Milestone 3
 
 | Task            | Details                           | Completed? | Notes                                                                  |
 |-----------------|-----------------------------------|------------|------------------------------------------------------------------------|
-| Design database |                                   |            |                                                                        |
+| Design database |                                   |      Yes      |   See the Database Schema Wiki Page                                                                                |
 | Deploy database |                                   |            |                                                                        |
 | Code for UC 2-1 |                                   |            |                                                                        |
 | Code for UC 2-2 |                                   |            |                                                                        |
@@ -24,7 +24,7 @@ Note: Focus on user-related tasks for Milestone 3
 
 | Task            | Details                           | Completed? | Notes                                                                  |
 |-----------------|-----------------------------------|------------|------------------------------------------------------------------------|
-| Design database | Plan in Database Schema wiki page | Yes        | Database is planned, and script was created for desired tables/columns |
+| Design database | Database is planned, and script was created for desired tables/columns | Yes        | Plan in Database Schema wiki page |
 | Deploy database |                                   | No         | Work in progress                                                       |
 | Code for UC 3-1 |                                   | No         | Started code, but required deployed database to test                   |
 | Code for UC 3-2 |                                   | No         | Started code, but required deployed database to test                   |
