@@ -1,0 +1,3 @@
+Build an architecture documentation package for Maintainers as your stakeholders. As discussed in class, Maintainers need a good amount of detail in module and C&C views and also a reasonable focus on the allocation views. 
+
+Build the documentation package using the GitHub Wiki, [using the Template for a View (discussed in class) and also the Template for Documentation Beyond Views (discussed in class).](https://wiki.sei.cmu.edu/confluence/display/SAD/Software+Architecture+Documentation+Template)
