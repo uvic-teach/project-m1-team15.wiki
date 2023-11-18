@@ -7,10 +7,10 @@ Build the documentation package using the GitHub Wiki, [using the Template for a
 ### Template for View
 1. Primary Presentation
 2. Element Catalog
-    a. Elements and their Properties
-    b. Relations and their Properties
-    c. Element Interfaces
-    d. Element Behaviour
+    1. Elements and their Properties
+    2. Relations and their Properties
+    3. Element Interfaces
+    4. Element Behaviour
 3. Context Diagram
 4. Variability Guide
 5. Rationale
