@@ -5,6 +5,7 @@
 ### Module Views (High level and each module)
 ### C&C Views
 ### Allocation Views (Deployment, Implementation, etc)
+- Deployment Diagram
 ## Mapping between Views
 ## Rationale
 ## Mapping Requirements to Architecture
