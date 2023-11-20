@@ -1,10 +1,24 @@
+## Documentation Roadmap
+## How View is Documented
+## System Overview
+## Views (each one uses template for view)
+### Module Views (High level and each module)
+### C&C Views
+### Allocation Views (Deployment, Implementation, etc)
+## Mapping between Views
+## Rationale
+## Mapping Requirements to Architecture
+## Directory
+### Glossary and Acronyms
+### Referenced Materials
+
+## Reminders - Documentation Package
+
 Build an architecture documentation package for Maintainers as your stakeholders. As discussed in class, Maintainers need a good amount of detail in module and C&C views and also a reasonable focus on the allocation views. 
 
 Build the documentation package using the GitHub Wiki, [using the Template for a View (discussed in class) and also the Template for Documentation Beyond Views (discussed in class).](https://wiki.sei.cmu.edu/confluence/display/SAD/Software+Architecture+Documentation+Template)
 
-## Reminders - Documentation Package
-
-### Template for View
+## Template for View
 1. Primary Presentation
 
 TODO: Add here the diagram (or non-graphical representation) that shows the elements and relations in this view. Indicate the language or notation being used. If it's not a standard notation such as UML, add a notation key.
