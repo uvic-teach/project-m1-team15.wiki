@@ -4,6 +4,7 @@
 ## Views (each one uses template for view)
 ### Module Views (High level and each module)
 ### C&C Views
+- C&C Diagram
 ### Allocation Views (Deployment, Implementation, etc)
 - Deployment Diagram
 ## Mapping between Views
