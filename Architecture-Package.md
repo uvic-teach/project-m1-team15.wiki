@@ -1,12 +1,35 @@
 ## Documentation Roadmap
-## How View is Documented
+TODO: Sub-parts of this section provide information that will help readers or users of the Software Architecture Document (SAD) quickly find information that will enable them to do their jobs. Readers of the SAD seeking an overview should begin here, as should readers interested in finding particular information to answer a specific question.
+- How the SAD is organized explains the information that is found in each section of the SAD.
+- How a view is documented explains how architectural views are documented in this SAD.
+
+### How View is Documented
+TODO: Explain how view is documented
+
 ## System Overview
-## Views (each one uses template for view)
-### Module Views (High level and each module)
+TODO: 
+
+## Views 
+### Module Views 
+#### Entire System
+#### Registration Microservice
+#### Scheduling Microservice
+#### Analytics Microservice
+
+- Allocation Views 
+    - Deployment Diagram x1
+
+
 ### C&C Views
-- C&C Diagram
-### Allocation Views (Deployment, Implementation, etc)
-- Deployment Diagram
+#### Component Diagram
+#### Registration State Model
+#### Scheduling State Model
+#### Analytics State Model
+#### Registration Activity Model
+#### Scheduling Activity Model
+#### Analytics Activity Model
+### Allocation Views
+#### Deployment Diagram
 ## Mapping between Views
 ## Rationale
 ## Mapping Requirements to Architecture
@@ -14,11 +37,6 @@
 ### Glossary and Acronyms
 ### Referenced Materials
 
-## Reminders - Documentation Package
-
-Build an architecture documentation package for Maintainers as your stakeholders. As discussed in class, Maintainers need a good amount of detail in module and C&C views and also a reasonable focus on the allocation views. 
-
-Build the documentation package using the GitHub Wiki, [using the Template for a View (discussed in class) and also the Template for Documentation Beyond Views (discussed in class).](https://wiki.sei.cmu.edu/confluence/display/SAD/Software+Architecture+Documentation+Template)
 
 ## Template for View
 1. Primary Presentation
@@ -47,32 +65,9 @@ Examples of variability include: optional components (e.g., plug-ins, add-ons); 
 TODO: Describe here the rationale for any significant design decisions whose scope is limited to this view. Also describe any significant rejected alternatives. This section may also indicate assumptions, constraints, results of analysis and experiments, and architecturally significant requirements that affect the view.
 
 
-### Template Beyond of Views
-1. Documentation Roadmap
-2. How View is Documented
-3. System Overview
-4. Mapping between Views
-5. Rationale
-6. Directory - index, glossary, acronym
-
-### Overview (using example from class)
-Contents
-- Documentation Roadmap
-- How View is Documented
-- System Overview
-- Views (each one uses template for view)
-    - Module Views (High level and each module)
-    - C&C Views
-    - Allocation Views (Deployment, Implementation, etc)
-- Mapping between Views
-- Rationale
-- Mapping Requirements to Architecture
-- Directory
-    - Glossary and Acronyms
-    - Referenced Materials
-
-
 ## Reminders - Maintainers 
+Build the documentation package using the GitHub Wiki, [using the Template for a View (discussed in class) and also the Template for Documentation Beyond Views (discussed in class).](https://wiki.sei.cmu.edu/confluence/display/SAD/Software+Architecture+Documentation+Template)
+
 care about similar things as developers - but also need to do impact analysis
 need to know about:
 - general idea behind system
