@@ -4,38 +4,44 @@ TODO: Sub-parts of this section provide information that will help readers or us
 - How a view is documented explains how architectural views are documented in this SAD.
 
 ### How View is Documented
-TODO: Explain how view is documented
+TODO: Explain how view is documented (essentially the template)
 
 ## System Overview
-TODO: 
+TODO: ??
 
 ## Views 
 ### Module Views 
-#### Entire System
-#### Registration Microservice
-#### Scheduling Microservice
-#### Analytics Microservice
-
-- Allocation Views 
-    - Deployment Diagram x1
-
+- Entire System
+- Registration Microservice
+- Scheduling Microservice
+- Analytics Microservice
 
 ### C&C Views
-#### Component Diagram
-#### Registration State Model
-#### Scheduling State Model
-#### Analytics State Model
-#### Registration Activity Model
-#### Scheduling Activity Model
-#### Analytics Activity Model
+- Component Diagram
+- Registration State Model
+- Scheduling State Model
+- Analytics State Model
+- Registration Activity Model
+- Scheduling Activity Model
+- Analytics Activity Model
+
 ### Allocation Views
-#### Deployment Diagram
+- Deployment Diagram
 ## Mapping between Views
+TODO: Each of the views specified in [Views](https://wiki.sei.cmu.edu/confluence/display/SAD/Views) provides a different perspective and design handle on a system, and each is valid and useful in its own right. Although the [view](https://wiki.sei.cmu.edu/confluence/display/SAD/Views)s give different system perspectives, they are not independent. Elements of one view will be related to elements of other views, and we need to reason about these relations. For example, a module in a decomposition view may be manifested as one, part of one, or several components in one of the component-and-connector views, reflecting its runtime alter-ego. In general, mappings between views are many to many. This section describes the relations that exist among the view. As required by ANSI/IEEE 1471-2000, it also describes any known inconsistencies among the views.
+
 ## Rationale
+TODO: ??
+
 ## Mapping Requirements to Architecture
+TODO: ??
+
 ## Directory
 ### Glossary and Acronyms
+TODO: This section provides citations for each reference document. All references should be anchored so they can be be linked or transcluded from other pages.
+
 ### Referenced Materials
+TODO: This section provides citations for each reference document. All references should be anchored so they can be be linked or transcluded from other pages.
 
 
 ## Template for View
