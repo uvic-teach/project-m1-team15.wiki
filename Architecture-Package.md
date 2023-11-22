@@ -7,7 +7,7 @@ TODO: Sub-parts of this section provide information that will help readers or us
 TODO: Explain how view is documented (essentially the template)
 
 ## System Overview
-TODO: ??
+TODO: This section describes the general function and purpose for the system or subsystem whose architecture is described in this SAD. (take inspiration from existing wiki page)
 
 ## Views 
 ### Module Views 
@@ -34,7 +34,7 @@ TODO: Each of the views specified in [Views](https://wiki.sei.cmu.edu/confluence
 TODO: ??
 
 ## Mapping Requirements to Architecture
-TODO: ??
+TODO: This section describes the requirements (original or derived) addressed by the software architecture, with a short statement about where in the architecture each requirement is addressed.
 
 ## Directory
 ### Glossary and Acronyms
