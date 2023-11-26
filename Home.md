@@ -6,7 +6,6 @@ We have different repositories for each microservice.
 - [Analytics Microservice](https://github.com/jenessahiggs/ecopower-analytics)
 
 ## Milestone 1
-Modified after Submission
 - [System Description](https://github.com/uvic-teach/project-m1-team15/wiki/System-Description)
 - [Use Cases](https://github.com/uvic-teach/project-m1-team15/wiki/Use-Case-View)
 - [Contributions](https://github.com/uvic-teach/project-m1-team15/wiki/Contribution-Summary)
