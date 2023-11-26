@@ -7,23 +7,36 @@ The subject of the review is the entire system, because as according to the purp
 # 3 Build or adapt appropriate question sets
 
 1. Question Set Name
-Can maintainers use architecture documentation to manage system evolution?
+    - Can maintainers use architecture documentation to manage system evolution?
 2. Purpose
-The purpose of this question set to gauge if the included material in the architecture documentation will allow the maintainer stakeholders to manage system evolution. This helps to ascertain if these stakeholders have sufficient information both to do their job and know when their job is completed. The emphasis is on if the artifacts are understandable.
+    - The purpose of this question set to gauge if the included material in the architecture documentation will allow the maintainer stakeholders to manage system evolution. This helps to ascertain if these stakeholders have sufficient information both to do their job and know when their job is completed. The emphasis is on if the artifacts are understandable.
 3. Stakeholders and Concerns
-The maintainers are meant to manage the evolution of the functioning system. The maintainers would like to use architecture document to understand what the system is meant to accomplish, any critical design decisions that were made and why, and how different components work together to function.
+    - The maintainers are meant to manage the evolution of the functioning system. The maintainers would like to use architecture document to understand what the system is meant to accomplish, any critical design decisions that were made and why, and how different components work together to function.
 
 4. (a) Questions
-
+    
+    Respondents: Maintainers 
+    - Is the context of the system and its subsystems clearly defined?
+    - Have the requirements, constraints, standards, and quality assurance policies been clearly defined?
+    - Are the architecturally significant requirements (ASRs) which the system must satisfy clearly articulated, unambiguous, and testable?
+    - Is it clear which techniques the architect used to achieve the ASRs? Have alternatives that were considered but not chosen documented?
+    - Is it clear how the architecture fulfills requirements other than the ASRs?
+    - Has the architectural document (AD) identified key decisions and their rationale? If so, where?
+    - Within each view, do you understand what its contents are conveying? 
+    - For correspondences across views, do you understand how they are represented? If so, where?
+    - Are the views sufficiently complete to understand how the system functions and interacts?
+    - Are the concepts and notations underlying the AD clearly explained?
 
 4. (b) Expected Answers
-
+    - The maintainers should provide a convincing argument that the documentation captures what design decisions were made to support desired quality attributes like availability, and how the different components interact and function together.
 
 4. (c) Criticality
-
+   - Questions revealing missing system components or design decisions are the most critical.
+   - Questions revealing incompleteness or ambiguity in understanding the system are also critical.
 
 5. Advice
-
+    - The scope of this evaluation has some overlap with both "Question set for supporting development" and "Question set for supporting evaluation". 
+    - The focus of this evaluation is the maintainer stakeholders, so other stakeholders would need a separate review proccess.
 
 # 4 Plan the details of the review
 The review will occur on November 28, from 3:45-5:30 pm. Therefore the reviewers will have a maximum of one hour to review the architecture documentation and begin responding to the questions. Another 30 minutes will be used to ensure all questions are answered. The review participants will be a group of peers developing a similar product.
