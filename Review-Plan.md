@@ -5,9 +5,20 @@ Plan the review of your architecture package with a question set. Conduct this r
 Document the plan and result of this review using the 6-step process on the Wiki.
 
 
-1. Establish purpose of review
-2. Establish the subject of the review
-3. Build or adapt appropriate question sets
-4. Plan the details of the review
-5. Perform the review
-6. Analyze and summarize results
+# 1 Establish purpose of review
+# 2 Establish the subject of the review
+# 3 Build or adapt appropriate question sets
+
+## 1 Question Set Name
+## 2 Purpose
+## 3 Stakeholders and Concerns
+Maintainers
+
+## 4(a) Questions
+## 4(b) Expected Answers
+## 4(c) Criticality
+## 5 Advice
+
+# 4 Plan the details of the review
+# 5 Perform the review
+# 6 Analyze and summarize results
