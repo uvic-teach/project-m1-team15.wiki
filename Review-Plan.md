@@ -1,10 +1,3 @@
-As discussed in class, architecture packages should be reviewed to assure they are fit for purpose. See section 11.3 in "Documenting Software Architectures:Views and Beyond" for an example. 
-
-Plan the review of your architecture package with a question set. Conduct this review with the members of another group. (We will use Nov. 28 class time to conduct this review.)
-
-Document the plan and result of this review using the 6-step process on the Wiki.
-
-
 # 1 Establish purpose of review
 The purpose of this review is to verify that the architecture document supports maintainers in using the architecture to manage the evolution of the system and ensure it remains operational.
 
@@ -14,9 +7,9 @@ The subject of the review is the entire system, because as according to the purp
 # 3 Build or adapt appropriate question sets
 
 1. Question Set Name
-    - Can maintainers use architecture documentation to manage system evolution?
+Can maintainers use architecture documentation to manage system evolution?
 2. Purpose
-    - The purpose of this question set to gauge if the included material in the architecture documentation will allow the maintainer stakeholders to manage system evolution. This helps to ascertain if these stakeholders have sufficient information both to do their job and know when their job is completed. The emphasis is on if the artifacts are understandable.
+The purpose of this question set to gauge if the included material in the architecture documentation will allow the maintainer stakeholders to manage system evolution. This helps to ascertain if these stakeholders have sufficient information both to do their job and know when their job is completed. The emphasis is on if the artifacts are understandable.
 3. Stakeholders and Concerns
 The maintainers are meant to manage the evolution of the functioning system. The maintainers would like to use architecture document to understand what the system is meant to accomplish, any critical design decisions that were made and why, and how different components work together to function.
 
@@ -24,8 +17,13 @@ The maintainers are meant to manage the evolution of the functioning system. The
 
 
 4. (b) Expected Answers
+
+
 4. (c) Criticality
-5 Advice
+
+
+5. Advice
+
 
 # 4 Plan the details of the review
 The review will occur on November 28, from 3:45-5:30 pm. Therefore the reviewers will have a maximum of one hour to review the architecture documentation and begin responding to the questions. Another 30 minutes will be used to ensure all questions are answered. The review participants will be a group of peers developing a similar product.
