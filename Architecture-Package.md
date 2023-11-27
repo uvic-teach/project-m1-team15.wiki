@@ -31,7 +31,7 @@ The system is described [here](https://github.com/uvic-teach/project-m1-team15/w
 - Entire System
 - Registration Microservice
 - Scheduling Microservice
-- Analytics Microservice
+- [Analytics Microservice](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Document-%E2%80%90-Analytics-Module-View)
 
 ### C&C Views
 - Component Diagram
