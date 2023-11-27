@@ -21,7 +21,10 @@ The subject of the review is the entire system, because as according to the purp
     - Are the architecturally significant requirements (ASRs) which the system must satisfy clearly articulated, unambiguous, and testable?
     - Is it clear which techniques the architect used to achieve the ASRs? Have alternatives that were considered but not chosen documented?
     - Is it clear how the architecture fulfills requirements other than the ASRs?
+    - Can you navigate from implementation units to its associated requirements?
     - Has the architectural document (AD) identified key decisions and their rationale? If so, where?
+    - Can you identify runtime dependencies? If so, where?
+    - Can you identify what resources are needed to run the system?
     - Within each view, do you understand what its contents are conveying? 
     - For correspondences across views, do you understand how they are represented? If so, where?
     - Are the views sufficiently complete to understand how the system functions and interacts?
@@ -39,7 +42,7 @@ The subject of the review is the entire system, because as according to the purp
     - The focus of this evaluation is the maintainer stakeholders, so other stakeholders would need a separate review proccess.
 
 # 4 Plan the details of the review
-The review will occur on November 28, from 3:45-5:30 pm. Therefore the reviewers will have a maximum of one hour to review the architecture documentation and begin responding to the questions. Another 30 minutes will be used to ensure all questions are answered. The review participants will be a group of peers developing a similar product.
+The review will occur on November 28, from 3:45-5:30 pm. Therefore the reviewers will have a maximum of one hour to review the architecture documentation and begin responding to the questions. Another 30 minutes will be used to ensure all questions are answered. The review participants will be potential maintainers of the project and system.
 
 # 5 Perform the review
 TODO Performing the review involves posing the questions to the stakeholders involved in the review and gathering their answers. Depending on the specific approach chosen, this might involve an individual objective review, where stakeholders also play the role of the reviewer and pose questions to themselves; or an inspection, where a separate review team poses questions to the stakeholders. Inspections could take the form of an all-hands gathering, a number of one-on-one meetings, or something in between; the meetings could be face to face, or distributed and remote, using (for example) online virtual meetings. After the results are gathered, the evaluation considerations and criteria are applied, as defined by the chosen question set(s). Although the reviewers can make some preparations, not all the important issues can be known beforehand. These issues need to be determined in the initial part of the review and will influence the questions and artifacts used as the reviewers dig deeper in these areas.
