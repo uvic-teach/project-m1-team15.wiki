@@ -37,7 +37,7 @@ The system is described [here](https://github.com/uvic-teach/project-m1-team15/w
 - Component Diagram
 - Registration State Model
 - Scheduling State Model
-- Analytics State Model
+- [Analytics State Model](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Document-%E2%80%90-Analytics-State-Model)
 - Registration Activity Model
 - Scheduling Activity Model
 - Analytics Activity Model
