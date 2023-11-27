@@ -34,7 +34,7 @@ The system is described [here](https://github.com/uvic-teach/project-m1-team15/w
 - [Analytics Microservice](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Document-%E2%80%90-Analytics-Module-View)
 
 ### C&C Views
-- Component Diagram
+- [Component Diagram](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Document-%E2%80%90-Component-Diagram)
 - Registration State Model
 - Scheduling State Model
 - [Analytics State Model](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Document-%E2%80%90-Analytics-State-Model)
