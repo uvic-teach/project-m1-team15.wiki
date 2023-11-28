@@ -4,7 +4,7 @@
 
 ## Element Catalogue
 
-### Relvant Sequence Diagrams
+## Relevant Sequence Diagrams
 <h1 id="user-registration">User Registration</h1>
 
 ### UC 1-1. User Registration
