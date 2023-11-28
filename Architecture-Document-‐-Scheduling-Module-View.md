@@ -1,6 +1,26 @@
 Primary Presentation This is the representation of the view, usually a diagram. It shows software elements and relations between them.
 
-Element Catalog This contains information about every element in the view as shown in Primary Presentation section. The additional information about each element includes Elements and their Properties, Relations and their Properties, Element Interfaces, and Element Behaviour. It may also include interface specifications and behaviour diagrams like sequence diagrams.
+Element Catalog
+Scheduling Microservice
+
+This represents the entire Scheduling Microservice application.
+
+app.py
+
+This file contains most of the code for our application. It defines the application setup, database tables, and API endpoints.
+
+utilities.py
+
+This file contains methods that are not API endpoints, and app.py may access these methods to complete requests.
+
+dockerfile
+
+This file when deployed creates the database using app.py.
+
+db_setup.py
+
+This is a short script to create the database tables that were defined in app.py.
+
 
 Context Diagram This section contains a context diagram that shows the scope of the part of the system represented by this view. Typically, this diagram will show the scope of the view as a box surrounded by other boxes representing external entities. Lines are used to show the relations between the view's part of the system and the external entities.
 
