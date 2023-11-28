@@ -5,34 +5,40 @@ This is the representation of the view, usually a diagram. It shows software ele
 
 
 # Element Catalog
-## Scheduling Microservice
+**Scheduling Microservice**
 
 This represents the entire Scheduling Microservice application.
 
-app.py
+**app.py**
 
 This file contains most of the code for our application. It defines the application setup, database tables, and API endpoints.
 
-utilities.py
+**utilities.py**
 
 This file contains methods that are not API endpoints, and app.py may access these methods to complete requests.
 
-dockerfile
+**dockerfile**
 
 This file when deployed creates the database using app.py.
 
-db_setup.py
+**db_setup.py**
 
 This is a short script to create the database tables that were defined in app.py.
 
 
 # Context Diagram 
-This section contains a context diagram that shows the scope of the part of the system represented by this view. Typically, this diagram will show the scope of the view as a box surrounded by other boxes representing external entities. Lines are used to show the relations between the view's part of the system and the external entities.
+See [High Level View](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Document-%E2%80%90-High-Level-Module-View)
 
 # Variability Guide 
 All the configuration occurs in app.py
 
 # Rationale 
-Finally, describe the reasoning behind all significant design decisions within the scope of the view. Additionally, describe any significant alternative decisions that were rejected. Often this reasoning will include assumptions, constraints, results of analyses or experiments, and any requirements that were architecturally significant enough to affect the view.
+In order to ensure the application is as available as possible chose to use the following three tactics in the files in this view.
+- Time stamps will be used via the datetime library and will record the moment in time when an appointment is scheduled/rescheduled. This data will be stored in the appointment database.
+- Exception handling will be used by putting all critical operations in a try/except statement to avoid exceptions being thrown.
+- Sanity checking will be used to verify that all appointments scheduled/rescheduled are valid appointments (with a reasonable upcoming date and location, given the user's information).
+
+Additionally, the code represented in this view will manifest the following design patterns.
+- Observer design pattern allows for a one-to-many relationship between objects, enabling them to be informed of changes and updates. So, the other microservices can be easily notified regarding any updates for the current or future appointment schedules for EcoPower customers.
 
 Return to [Architecture Document](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Package)
