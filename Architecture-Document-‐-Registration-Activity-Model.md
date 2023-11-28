@@ -2,7 +2,7 @@
 
 ![Activity_RegistrationMicroservice drawio](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-3/Activity_RegistrationMicroservice.png)
 
-## Element Catalog
+## Element Catalogue
 
 ### Relvant Sequence Diagrams
 <h1 id="user-registration">User Registration</h1>
