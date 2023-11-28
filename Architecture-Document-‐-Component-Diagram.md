@@ -32,9 +32,7 @@ This subsystem is responsible for the scheduling of technician appointments. It 
 - getting a technician schedule
 
 **Data Analytics**  
-
-
-This contains information about every element in the view as shown in Primary Presentation section. The additional information about each element includes Elements and their Properties, Relations and their Properties, Element Interfaces, and Element Behavior. It may also include interface specifications and behavior diagrams like sequence diagrams.
+This subsystem is responsible for aggregating and displaying data collected from smart devices. It encompasses a [consumption database](https://github.com/uvic-teach/project-m1-team15/wiki/Database-Schema#data-analytics) containing two collections: a raw data table and a calculated data table. The raw data table stores data collected from the user's connected smart devices. The calculated data table stores the results of calculations performed on the raw data. Its interfaces include an analytics dashboard which displays energy consumption data for each smart device over time.
 
 # Context Diagram
 This section contains a context diagram that shows the scope of the part of the system represented by this view. Typically, this diagram will show the scope of the view as a box surrounded by other boxes representing external entities. Lines are used to show the relations between the view's part of the system and the external entities.
