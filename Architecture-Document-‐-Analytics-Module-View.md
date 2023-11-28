@@ -25,7 +25,7 @@ This file when deployed creates the database using app.py.
 This is a short script to create the database tables that were defined in app.py.
 
 # Context Diagram
-See ... add link to overall
+See [High Level View](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Document-%E2%80%90-High-Level-Module-View)
 
 # Variability Guide
 All the configuration occurs in app.py.
