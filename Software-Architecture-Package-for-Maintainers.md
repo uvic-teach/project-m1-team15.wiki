@@ -39,7 +39,7 @@ The system is described [here](https://github.com/uvic-teach/project-m1-team15/w
 
 ## Solution Background
 
-## Mapping Requirements to Architecture
+### Mapping Requirements to Architecture
 TODO: This section describes the requirements (original or derived) addressed by the software architecture, with a short statement about where in the architecture each requirement is addressed.
 
 # Views 
