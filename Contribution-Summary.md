@@ -91,3 +91,5 @@ This page as the contributions for each milestone and team member:
 |Team Member Name|Task|Description|
 |------|------|------|
 |Jenessa|Architecture Documentation Package|Finished Documentation Roadmap and Overview|
+|Leslie|Architecture Documentation Package|Finished scheduler state model page|
+|Leslie|Architecture Documentation Package|Finished mapping requirements to architecture table|
