@@ -1,5 +1,5 @@
 # Primary Presentation
-![State Diagram (Analytics Dashboard)](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-3/State%20Diagram%20(Analytics%20Dashboard).png)
+![State Diagram (Registration)](https://github.com/uvic-teach/project-m1-team15/blob/main/AddUser_StateModel_Diagram.png)
 
 # Element Catalog
 **Initial Pseudostate** 
