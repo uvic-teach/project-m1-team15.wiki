@@ -1,3 +1,5 @@
+[Registration Module View] (https://github.com/uvic-teach/project-m1-team15/blob/main/Registration_ModuleView.png)
+
 **Primary Presentation**
 This is the representation of the view, usually a diagram. It shows software elements and relations between them. 
 
