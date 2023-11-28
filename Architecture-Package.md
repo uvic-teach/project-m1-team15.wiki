@@ -98,17 +98,18 @@ The overarching architectural style chosen for EcoPower is the microservices arc
 * CQRS (Command Query Responsibility Segregation): Separates write and read models for optimized data calculations, enhancing scalability and performance.
 * MVC (Model-View-Controller): Used for displaying the user dashboard, ensuring a clear separation of concerns and improving application maintenance.
 
-Alternatives Considered
+**Alternatives Considered**
 
 Throughout the design process, alternative approaches were evaluated to ensure the selection of the most suitable strategies for each microservice. Noteworthy alternatives and their reasons for rejection include:
 
 * Monolithic Architecture: Considered initially but rejected due to scalability challenges and difficulties in maintaining a monolithic codebase.
 
-Quantitative and Qualitative Analyses
+**Quantitative and Qualitative Analyses**
 
 To validate the fitness of the software architecture, quantitative and qualitative analyses were performed. These analyses, including performance testing and user feedback sessions, demonstrated the microservices architecture's scalability, responsiveness, and alignment with project requirements.
 
-Conclusion
+**Conclusion**
+
 The rationale section comprehensively outlines the major design decisions and considerations underlying the EcoPower software architecture. By strategically applying design patterns, evaluating alternatives, and conducting thorough analyses, the architecture emerges as a well-founded, scalable, and maintainable solution for the EcoPower project. The judicious use of design patterns contributes to the modularity and adaptability of each microservice, enhancing the overall system's cohesion and efficiency.
 
 # Directory
