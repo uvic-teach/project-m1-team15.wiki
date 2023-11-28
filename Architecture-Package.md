@@ -81,26 +81,28 @@ TODO: Each of the views specified in [Views](https://wiki.sei.cmu.edu/confluence
 # Rationale
 The EcoPower software architecture embodies a set of design decisions shaped by careful consideration of architectural styles, design patterns, COTS (Commercial Off-The-Shelf) issues, and trade studies. This section sheds light on the key design choices and their rationale, with a focus on the individual design patterns utilized in each microservice.
 
-## Architectural Styles and Design Patterns
+**Architectural Styles and Design Patterns**
 
 The overarching architectural style chosen for EcoPower is the microservices architecture, fostering modularity and scalability. Each microservice employs specific design patterns aligned with its functional requirements.
 
 **User Registration System:**
-Singleton Pattern: Ensures a single instance of the database and application, promoting consistency and resource efficiency.
-Decorator Pattern: Strategically used in the Flask application for declaring the root and enhancing flexibility.
-Factory Pattern: Facilitates the creation of the app with different configurations, promoting adaptability.
+* Singleton Pattern: Ensures a single instance of the database and application, promoting consistency and resource efficiency.
+* Decorator Pattern: Strategically used in the Flask application for declaring the root and enhancing flexibility.
+* Factory Pattern: Facilitates the creation of the app with different configurations, promoting adaptability.
+
 **Appointment Scheduling:**
-Observer Pattern: Enables a one-to-many relationship between objects, ensuring efficient communication among microservices regarding updates to appointment schedules.
+* Observer Pattern: Enables a one-to-many relationship between objects, ensuring efficient communication among microservices regarding updates to appointment schedules.
+
 **Data Analytics:**
-Event Sourcing: Facilitates data gathering and storage by storing changes as a sequence of events, allowing for easy state reconstruction.
-CQRS (Command Query Responsibility Segregation): Separates write and read models for optimized data calculations, enhancing scalability and performance.
-MVC (Model-View-Controller): Used for displaying the user dashboard, ensuring a clear separation of concerns and improving application maintenance.
+* Event Sourcing: Facilitates data gathering and storage by storing changes as a sequence of events, allowing for easy state reconstruction.
+* CQRS (Command Query Responsibility Segregation): Separates write and read models for optimized data calculations, enhancing scalability and performance.
+* MVC (Model-View-Controller): Used for displaying the user dashboard, ensuring a clear separation of concerns and improving application maintenance.
 
 Alternatives Considered
 
 Throughout the design process, alternative approaches were evaluated to ensure the selection of the most suitable strategies for each microservice. Noteworthy alternatives and their reasons for rejection include:
 
-Monolithic Architecture: Considered initially but rejected due to scalability challenges and difficulties in maintaining a monolithic codebase.
+* Monolithic Architecture: Considered initially but rejected due to scalability challenges and difficulties in maintaining a monolithic codebase.
 
 Quantitative and Qualitative Analyses
 
