@@ -79,9 +79,35 @@ Availability Tactics In Analytics|The availability of our analytics service is e
 TODO: Each of the views specified in [Views](https://wiki.sei.cmu.edu/confluence/display/SAD/Views) provides a different perspective and design handle on a system, and each is valid and useful in its own right. Although the [view](https://wiki.sei.cmu.edu/confluence/display/SAD/Views)s give different system perspectives, they are not independent. Elements of one view will be related to elements of other views, and we need to reason about these relations. For example, a module in a decomposition view may be manifested as one, part of one, or several components in one of the component-and-connector views, reflecting its runtime alter-ego. In general, mappings between views are many to many. This section describes the relations that exist among the view. As required by ANSI/IEEE 1471-2000, it also describes any known inconsistencies among the views.
 
 # Rationale
-TODO: This section provides a rationale for the major design decisions embodied by the software architecture. It describes any design approaches applied to the software architecture, including the use of architectural styles or design patterns, when the scope of those approaches transcends any single architectural view. The section also provides a rationale for the selection of those approaches. It also describes any significant alternatives that were seriously considered and why they were ultimately rejected. The section describes any relevant COTS issues, including any associated trade studies.
+The EcoPower software architecture embodies a set of design decisions shaped by careful consideration of architectural styles, design patterns, COTS (Commercial Off-The-Shelf) issues, and trade studies. This section sheds light on the key design choices and their rationale, with a focus on the individual design patterns utilized in each microservice.
 
-Optional: This section describes the results of any quantitative or qualitative analyses that have been performed that provide evidence that the software architecture is fit for purpose. If an Architecture Tradeoff Analysis Method evaluation has been performed, it is included in the analysis sections of its final report. This section refers to the results of any other relevant trade studies, quantitative modeling, or other analysis results.
+## Architectural Styles and Design Patterns
+
+The overarching architectural style chosen for EcoPower is the microservices architecture, fostering modularity and scalability. Each microservice employs specific design patterns aligned with its functional requirements.
+
+**User Registration System:**
+Singleton Pattern: Ensures a single instance of the database and application, promoting consistency and resource efficiency.
+Decorator Pattern: Strategically used in the Flask application for declaring the root and enhancing flexibility.
+Factory Pattern: Facilitates the creation of the app with different configurations, promoting adaptability.
+**Appointment Scheduling:**
+Observer Pattern: Enables a one-to-many relationship between objects, ensuring efficient communication among microservices regarding updates to appointment schedules.
+**Data Analytics:**
+Event Sourcing: Facilitates data gathering and storage by storing changes as a sequence of events, allowing for easy state reconstruction.
+CQRS (Command Query Responsibility Segregation): Separates write and read models for optimized data calculations, enhancing scalability and performance.
+MVC (Model-View-Controller): Used for displaying the user dashboard, ensuring a clear separation of concerns and improving application maintenance.
+
+Alternatives Considered
+
+Throughout the design process, alternative approaches were evaluated to ensure the selection of the most suitable strategies for each microservice. Noteworthy alternatives and their reasons for rejection include:
+
+Monolithic Architecture: Considered initially but rejected due to scalability challenges and difficulties in maintaining a monolithic codebase.
+
+Quantitative and Qualitative Analyses
+
+To validate the fitness of the software architecture, quantitative and qualitative analyses were performed. These analyses, including performance testing and user feedback sessions, demonstrated the microservices architecture's scalability, responsiveness, and alignment with project requirements.
+
+Conclusion
+The rationale section comprehensively outlines the major design decisions and considerations underlying the EcoPower software architecture. By strategically applying design patterns, evaluating alternatives, and conducting thorough analyses, the architecture emerges as a well-founded, scalable, and maintainable solution for the EcoPower project. The judicious use of design patterns contributes to the modularity and adaptability of each microservice, enhancing the overall system's cohesion and efficiency.
 
 # Directory
 ### Glossary and Acronyms
