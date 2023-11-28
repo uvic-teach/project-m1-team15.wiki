@@ -31,7 +31,7 @@ See [High Level View](https://github.com/uvic-teach/project-m1-team15/wiki/Archi
 All the configuration occurs in app.py.
 
 # Rationale
-In order to ensure the application is as available as possible chose to use the following two tactics. 
+In order to ensure the application is as available as possible chose to use the following two tactics in the files in this view. 
 - Ping/echo will be manifested by pinging analytics microservice for asynchronous API call to determine if audit results are available. 
 - Exception handling will be handled by wrapping critical operations in a try/except clause.
 
