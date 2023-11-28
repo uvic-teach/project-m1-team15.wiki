@@ -3,6 +3,11 @@
 ![Activity_RegistrationMicroservice drawio](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-3/Activity_RegistrationMicroservice.png)
 
 # Element Catalogue
+- Homeowner
+- User Interface
+- Registration Service
+- User Database
+- Analytics Dashboard
 
 # Relevant Sequence Diagrams
 
