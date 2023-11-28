@@ -85,7 +85,7 @@ Optional: This section describes the results of any quantitative or qualitative 
 
 # Directory
 ### Glossary and Acronyms
-TODO: This section provides citations for each reference document. All references should be anchored so they can be be linked or transcluded from other pages.
+No terms or acronyms have been added to the glossary.
 
 ### Referenced Materials
-TODO: This section provides citations for each reference document. All references should be anchored so they can be be linked or transcluded from other pages.
+No material was referenced in this document.
