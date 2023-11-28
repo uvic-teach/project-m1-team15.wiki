@@ -12,7 +12,7 @@ This subsystem is responsible for user registration. It encompasses a [user data
 - removing a user
 - getting a user
 - [adding a device](https://github.com/uvic-teach/project-m1-team15/wiki/Design-%E2%80%90-Component-&-Connector-View#uc-1-2-connecting-electronic-devices)
-- begin tracking a device
+- initiating tracking for a device
 - getting a device
 - getting all devices for a specific user
 - [removing a device](https://github.com/uvic-teach/project-m1-team15/wiki/Design-%E2%80%90-Component-&-Connector-View#uc-1-3-removing-electronic-devices)
