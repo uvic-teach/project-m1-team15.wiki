@@ -27,7 +27,7 @@ This is a short script to create the database tables that were defined in model.
 N/A
 
 # Variability Guide
-All the configurations occur in config.py
+All the configurations occur in model.py
 
 # Rationale
 Finally, describe the reasoning behind all significant design decisions within the scope of the view. Additionally, describe any significant alternative decisions that were rejected. Often this reasoning will include assumptions, constraints, results of analyses or experiments, and any requirements that were architecturally significant enough to affect the view.
