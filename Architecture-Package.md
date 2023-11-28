@@ -1,5 +1,6 @@
 ## Documentation Roadmap
-TODO: Sub-parts of this section provide information that will help readers or users of the Software Architecture Document (SAD) quickly find information that will enable them to do their jobs. Readers of the SAD seeking an overview should begin here, as should readers interested in finding particular information to answer a specific question.
+This section provides information that will help readers of this software architecture document quickly find information that will enable them to do their jobs. Readers seeking an overview should begin here, as should readers interested in answering a specific question.
+
 - How the SAD is organized explains the information that is found in each section of the SAD.
 - How a view is documented explains how architectural views are documented in this SAD.
 
