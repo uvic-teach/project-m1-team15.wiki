@@ -6,7 +6,7 @@
 ## Subsystems
 
 **User Registration**  
-This subsystem is responsible for user registration. It encompasses a user database where each tuple contains a username, password, and list of connected smart home devices. Its interfaces include a user registration form, a user login form, and an interface for connecting a new device.
+This subsystem is responsible for user registration. It encompasses a user database where each tuple contains a username, password, and list of connected smart home devices. Its interfaces include a user registration form, a user login form, and an interface for connecting a new device. It's behaviours include [registering a new user](https://github.com/uvic-teach/project-m1-team15/wiki/Design-%E2%80%90-Component-&-Connector-View#uc-1-1-user-registration), logging in a user, [adding a device](https://github.com/uvic-teach/project-m1-team15/wiki/Design-%E2%80%90-Component-&-Connector-View#uc-1-2-connecting-electronic-devices), [removing a device](https://github.com/uvic-teach/project-m1-team15/wiki/Design-%E2%80%90-Component-&-Connector-View#uc-1-3-removing-electronic-devices), and removing a user.
 
 **Appointment Scheduling**  
 **Data Analytics**  
