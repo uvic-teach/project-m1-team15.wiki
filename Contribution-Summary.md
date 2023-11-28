@@ -88,3 +88,6 @@ This page as the contributions for each milestone and team member:
 |Anmol| Database Schema| Added info about the schemas for Scheduling dbs|
 
 # Milestone 4
+|Team Member Name|Task|Description|
+|------|------|------|
+|Jenessa|Architecture Documentation Package|Finished Documentation Roadmap and Overview|
