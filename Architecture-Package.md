@@ -39,7 +39,7 @@ The system is described [here](https://github.com/uvic-teach/project-m1-team15/w
 - Scheduling State Model
 - [Analytics State Model](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Document-%E2%80%90-Analytics-State-Model)
 - [Registration Activity Model](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Document-%E2%80%90-Registration-Activity-Model)
-- Scheduling Activity Model
+- [Scheduling Activity Model](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Document-%E2%80%90-Scheduling-Activity-Model)
 - [Analytics Activity Model](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Document-%E2%80%90-Analytics-Activity-Model)
 
 ### Allocation Views
