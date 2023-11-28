@@ -35,7 +35,7 @@ The system is described [here](https://github.com/uvic-teach/project-m1-team15/w
 
 ### C&C Views
 - [Component Diagram](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Document-%E2%80%90-Component-Diagram)
-- [Registration State Model](https://github.com/uvic-teach/project-m1-team15/blob/main/AddUser_StateModel_Diagram.drawio)
+- [Registration State Model](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Document-%E2%80%90-Registration-State-Model)
 - Scheduling State Model
 - [Analytics State Model](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Document-%E2%80%90-Analytics-State-Model)
 - [Registration Activity Model](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Document-%E2%80%90-Registration-Activity-Model)
