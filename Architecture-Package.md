@@ -1,9 +1,7 @@
 ## Documentation Roadmap
 This section provides information that will help readers of this software architecture document quickly find information that will enable them to do their jobs. Readers seeking an overview should begin here, as should readers interested in answering a specific question.
 
-### System Overview
-
-### Package Overview
+This document was created in reference to EcoPower: a web application that allows homeowners to connect their smart home devices to their mobile device and manage energy consumption in one place.
 How the SAD is organized explains the information that is found in each section of the SAD.
 
 ### How View is Documented
