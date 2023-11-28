@@ -3,22 +3,28 @@
 
 # Element Catalog
 **Initial Pseudostate** 
-This is the starting state of the dashboard. When a user creates an account, the dashboard enters this state. The list of the user’s smart home devices is retrieved.
+This is the starting state of adding User Information. A User completes entering their information in the application
 
-**Data Polling** 
-After initialization, the dashboard enters this state. It routinely polls data from the smart home devices about their states and energy consumption. If there is no new data or user interactions, the dashboard enters this state.
+**Connecting User Info to EcoPower** 
+After initialization, the application connects the user information to the database for querying. 
 
-**Data Calculation** 
-Once the data is polled, the dashboard enters this state. It performs calculations such as average energy consumption over time.
+**pending** 
+Once the data has been handed over to the database, it will be assigned a pending state
 
-**Data Display** 
-After calculations, the dashboard enters this state upon user interaction. It displays the data to users in the form of easy-to-read graphs in a dashboard format.
+**approved** 
+If the user data is unique, the data will be added to the database and it will receive an approved seal of status.
 
-**Data Deletion** 
-If a user deletes their account, their data is removed from the analytics dashboard database. This is a temporary state and once data is finished being removed the application moves to the final state.
+**rejected** 
+If the user data is duplicated, the data will NOT be added to the database and it will receive a rejected seal of status.
+
+**finalizing** 
+After the user data has an approved or rejected status, it will be assigned a finalizing state. The database will complete its operations. 
+
+**Send message to User about Status** 
+Once the operations have been completed, the user will know if their information has been successfully added or not. 
 
 **Final State** 
-If the user device list and data has been deleted, the state loop is exited.
+This marks the end of the process; where the user information was processed in this procedure.
 
 
 # Context Diagram
