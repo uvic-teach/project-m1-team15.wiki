@@ -32,10 +32,12 @@ Finally, describe the reasoning behind all significant design decisions within t
 
 # Architecture Background
 
-## System Overview
+## Problem Background
+
+### System Overview
 The system is described [here](https://github.com/uvic-teach/project-m1-team15/wiki/System-Description).
 
-## Views 
+# Views 
 ### Module Views 
 - Entire System
 - [Registration Microservice](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Document-%E2%80%90-Registration-Module-View)
