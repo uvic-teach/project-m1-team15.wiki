@@ -29,3 +29,5 @@ TODO: Describe here any variability mechanisms used in the portion of the system
 
 Rationale
 TODO: Describe here the rationale for any significant design decisions whose scope is limited to this view. Also describe any significant rejected alternatives. This section may also indicate assumptions, constraints, results of analysis and experiments, and architecturally significant requirements that affect the view.
+
+Return to [Architecture Document](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Package)
