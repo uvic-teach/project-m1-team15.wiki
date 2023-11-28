@@ -1,8 +1,7 @@
 # Primary Presentation
 ![C C_Diagram V5](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-2/C%26C_Diagram.drawio.png)
-## Key
 
-# Element Catalog
+## Element Catalog
 This contains information about every element in the view as shown in Primary Presentation section. The additional information about each element includes Elements and their Properties, Relations and their Properties, Element Interfaces, and Element Behavior. It may also include interface specifications and behavior diagrams like sequence diagrams.
 
 # Context Diagram
