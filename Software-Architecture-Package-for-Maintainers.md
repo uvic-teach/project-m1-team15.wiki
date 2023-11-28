@@ -1,18 +1,16 @@
-**EcoPower**
-
-## Documentation Roadmap and Overview
+# Documentation Roadmap and Overview
 This section provides information that will help readers of this software architecture document find helpful information quickly. Readers seeking an overview should begin here, as should readers interested in answering a specific question.
 
-### Purpose and Scope of This Document
+## Purpose and Scope of This Document
 This document specifies the software architecture for EcoPower: a web application that allows homeowners to connect their smart home devices to their mobile device and manage energy consumption in one place. All information regarding the software architecture may be found in this document, although much information is incorporated by reference to other documents.
 
-### How This Document is Organized
+## How This Document is Organized
 - This Documentation Roadmap and Overview provides general information about this document as well as quick transitions to detailed information relating to the architecture.
 - The Architecture Background provides information about the software architecture, including the System Overview and Mapping Requirements to Architecture. It explains the constraints and influences that led to the current architecture and the major architectural approaches that have been utilized.
 - Views and Mapping Between Views specify the software architecture.
 - Referenced Materials provides look-up information for documents that are cited elsewhere in this document. Glossary and Acronyms is an index of architectural elements and relations giving their definition, as well as where each is used in this document.
 
-### How a View is Documented
+## How a View is Documented
 The architectural views in this document are all documented using the following five categories:
 
 **Primary Presentation**  
