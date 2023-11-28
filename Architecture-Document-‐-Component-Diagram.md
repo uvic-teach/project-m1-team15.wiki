@@ -3,7 +3,7 @@
 
 # Element Catalog
 ## Subsystems
-**User Registration**
+**User Registration**  
 **Appointment Scheduling**  
 **Data Analytics**  
 ## Databases
