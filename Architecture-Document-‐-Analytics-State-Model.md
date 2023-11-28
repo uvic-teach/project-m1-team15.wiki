@@ -42,7 +42,7 @@ The available data comes from reading a connected smart device's energy usage at
 
 # Rationale
 
-The data analytics microservice chose to use the following two design patterns that are impacted by this view.
+The data analytics microservice chose to use the following two design patterns that are impacting this view.
 
 **Event Sourcing**
 
@@ -51,6 +51,8 @@ This is a behavioral pattern that will be used for data gathering and storage. A
 **Command Query Responsibility Segregation (CQRS)**
 
 This is a behavioral pattern that will be used for data calculations. The write model and read model will be separated. The write model will be responsible for handling commands that change the state of the system. The read model will be responsible for handling queries that retrieve data from the system. Each model can be optimized easily for their distinct purposes, which will improve scalability and performance.
+
+**Other Information**
 
 Additionally, we assume:
 
