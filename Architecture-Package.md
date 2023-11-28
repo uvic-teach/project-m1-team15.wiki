@@ -29,7 +29,7 @@ The system is described [here](https://github.com/uvic-teach/project-m1-team15/w
 ## Views 
 ### Module Views 
 - Entire System
-- Registration Microservice
+- [Registration Microservice](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Document-%E2%80%90-Registration-Module-View)
 - [Scheduling Microservice](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Document-%E2%80%90-Scheduling-Module-View)
 - [Analytics Microservice](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Document-%E2%80%90-Analytics-Module-View)
 
