@@ -6,7 +6,7 @@ This document specifies the software architecture for EcoPower: a web applicatio
 
 ### How This Document is Organized
 - This Documentation Roadmap and Overview provides general information about this document as well as quick transitions to detailed information relating to the architecture.
-- The Architecture Background provides information about the software architecture, including background and rationale. It explains the constraints and influences that led to the current architecture and the major architectural approaches that have been utilized.
+- The Architecture Background provides information about the software architecture, including the System Overview and Mapping Requirements to Architecture. It explains the constraints and influences that led to the current architecture and the major architectural approaches that have been utilized.
 - Views and Mapping Between Views specify the software architecture.
 - Referenced Materials provides look-up information for documents that are cited elsewhere in this document. Glossary and Acronyms is an index of architectural elements and relations giving their definition, as well as where each is used in this document.
 
