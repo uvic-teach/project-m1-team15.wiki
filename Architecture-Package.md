@@ -76,7 +76,15 @@ Availability Tactics In Analytics|The availability of our analytics service is e
 - [Deployment Diagram](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Document-%E2%80%90-Deployment-Diagram)
 
 # Mapping between Views
-TODO: Each of the views specified in [Views](https://wiki.sei.cmu.edu/confluence/display/SAD/Views) provides a different perspective and design handle on a system, and each is valid and useful in its own right. Although the [view](https://wiki.sei.cmu.edu/confluence/display/SAD/Views)s give different system perspectives, they are not independent. Elements of one view will be related to elements of other views, and we need to reason about these relations. For example, a module in a decomposition view may be manifested as one, part of one, or several components in one of the component-and-connector views, reflecting its runtime alter-ego. In general, mappings between views are many to many. This section describes the relations that exist among the view. As required by ANSI/IEEE 1471-2000, it also describes any known inconsistencies among the views.
+| Deployment Diagram  | Component Diagram|
+| ------------- | ------------- |
+| <<Heroku PostgreSQL Server>> Scheduling Database | :Event Database  |
+| <<Heroku PostgreSQL Server>> Device Analytics Database | :Consumption Database  |
+| <<Azure PostgreSQL Server>> User and Device Database | :User Database  |
+| <<executionEnvironment>> User Registration Container App |<<subsystem>> User Registration  |
+| <<executionEnvironment>> Data Analysis Container App |<<subsystem>> Data Analysis  |
+| <<executionEnvironment>> Appointment Scheduling App | <<subsystem>> Appointment Scheduling |
+
 
 # Rationale
 The EcoPower software architecture embodies a set of design decisions shaped by careful consideration of architectural styles, design patterns, COTS (Commercial Off-The-Shelf) issues, and trade studies. This section sheds light on the key design choices and their rationale, with a focus on the individual design patterns utilized in each microservice.
