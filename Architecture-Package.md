@@ -5,7 +5,8 @@ This section provides information that will help readers of this software archit
 This document specifies the software architecture for EcoPower: a web application that allows homeowners to connect their smart home devices to their mobile device and manage energy consumption in one place. All information regarding the software architecture may be found in this document, although much information is incorporated by reference to other documents.
 
 ### How This Document is Organized
-Explain the information that is found in each section of the SAD.
+- This Documentation Roadmap and Overview provides general information about this document as well as quick transitions to detailed information relating to the architecture.
+- The Architecture Background provides information about the software architecture.
 
 ### How View is Documented
 How a view is documented explains how architectural views are documented in this SAD.
