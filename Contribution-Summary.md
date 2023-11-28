@@ -94,3 +94,7 @@ This page as the contributions for each milestone and team member:
 |Leslie|Architecture Documentation Package|Finished scheduler state model page|
 |Leslie|Architecture Documentation Package|Finished mapping requirements to architecture table|
 |Leslie|Architecture Documentation Package|Finished High Level Module page|
+|Amanda|Architecture Documentation Package|Created Package Template with TODO statements/assignment tips/lecture reminders|
+|Amanda|Architecture Documentation Package|Finished System Overview and How to Document Views|
+|Amanda|Architecture Documentation Package|Finished Analytics Module View and Analytics State Model|
+|Amanda|Architecture Docs Review|Finished steps 1-4 of review plan including modifying question set from a template|
