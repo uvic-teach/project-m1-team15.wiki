@@ -1,10 +1,13 @@
 ## Documentation Roadmap
 This section provides information that will help readers of this software architecture document quickly find information that will enable them to do their jobs. Readers seeking an overview should begin here, as should readers interested in answering a specific question.
 
-- How the SAD is organized explains the information that is found in each section of the SAD.
-- How a view is documented explains how architectural views are documented in this SAD.
+### System Overview
+
+### Package Overview
+How the SAD is organized explains the information that is found in each section of the SAD.
 
 ### How View is Documented
+How a view is documented explains how architectural views are documented in this SAD.
 The views are all documented using the following five categories.
 
 **Primary Presentation**
