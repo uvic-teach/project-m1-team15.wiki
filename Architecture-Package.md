@@ -104,6 +104,22 @@ Examples of variability include: optional components (e.g., plug-ins, add-ons); 
 
 TODO: Describe here the rationale for any significant design decisions whose scope is limited to this view. Also describe any significant rejected alternatives. This section may also indicate assumptions, constraints, results of analysis and experiments, and architecturally significant requirements that affect the view.
 
+6. Mapping Requirements to Architecture 
+
+|Requirement|Architecture|
+|------|------|
+|Use Case 1-1|This use case is satisfied in the registration microservice. It can be seen in more detail in the UC 1-1 sequence diagram.|
+|Use Case 1-2|This use case is satisfied in the registration microservice. It can be seen in more detail in the UC 1-2 sequence diagram.|
+|Use Case 1-3|This use case is satisfied in the registration microservice. It can be seen in more detail in the UC 1-3 sequence diagram.|
+|Use Case 2-1|This use case is satisfied in the scheduling microservice. It can be seen in more detail in the UC 2-1 sequence diagram [link] or the scheduling state model|
+|Use Case 2-2|This use case is satisfied in the scheduling microservice. It can be seen in more detail in the UC 2-2 sequence diagram [link] or the scheduling state model|
+|Use Case 2-3|This use case is satisfied in the scheduling microservice. It can be seen in more detail in the UC 2-3 sequence diagram [link] or the scheduling state model|
+|Use Case 3-1|This use case is satisfied in the analytics microservice. It can be seen in more detail in the UC 3-1 sequence diagram|
+|Use Case 3-2|This use case is satisfied in the analytics microservice. It can be seen in more detail in the UC 3-2 sequence diagram|
+|Use Case 3-3|This use case is satisfied in the analytics microservice. It can be seen in more detail in the UC 3-3 sequence diagram|
+|Availability Tactics In Registration|The availability of our registration service is ensured through using time stamps for tracking the order in which data is added to a database. It also uses exceptions handling to handle any critical operations.|
+|Availability Tactics In Scheduling|The availability of our scheduling service is ensured through using time stamps for tracking the order in which data is added to a database. It also uses exceptions handling to handle any critical operations. Finally, it uses sanity checks to verify all appointments scheduled are valid.|
+Availability Tactics In Analytics|The availability of our analytics service is ensured through using ping/echo for checking if audit results are available. It also uses exceptions handling to handle any critical operations.|
 
 ## Reminders - Maintainers 
 Build the documentation package using the GitHub Wiki, [using the Template for a View (discussed in class) and also the Template for Documentation Beyond Views (discussed in class).](https://wiki.sei.cmu.edu/confluence/display/SAD/Software+Architecture+Documentation+Template)
