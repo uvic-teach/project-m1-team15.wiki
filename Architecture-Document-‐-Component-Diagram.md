@@ -19,6 +19,8 @@ This subsystem is responsible for user registration. It encompasses a [user data
 - removing device data, which is stored in the consumption database
 
 **Appointment Scheduling**  
+This subsystem is responsible for the scheduling of technician appointments. It encompasses an event database containing two collections: technician data and appointment information.
+
 **Data Analytics**  
 
 
