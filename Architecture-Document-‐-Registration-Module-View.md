@@ -3,10 +3,28 @@
 ![RegistrationModuleView](https://github.com/uvic-teach/project-m1-team15/blob/main/Registration_ModuleView.png)
 
 # Element Catalog
-This contains information about every element in the view as shown in Primary Presentation section. The additional information about each element includes Elements and their Properties, Relations and their Properties, Element Interfaces, and Element Behaviour. It may also include interface specifications and behaviour diagrams like sequence diagrams.
+**Registration Microservice**
+
+This represents the entire Registration Microservice application.
+
+**model.py**
+
+This file contains the main code for our application. It defines the application setup, database tables, and API endpoints.
+
+**utilities.py**
+
+This file contains methods that are not API endpoints, and model.py may access these methods to complete requests.
+
+**dockerfile**
+
+This file when deployed creates the database using model.py.
+
+**config.py**
+
+This is a short script to create the database tables that were defined in model.py.
 
 # Context Diagram
-This section contains a context diagram that shows the scope of the part of the system represented by this view. Typically, this diagram will show the scope of the view as a box surrounded by other boxes representing external entities. Lines are used to show the relations between the view's part of the system and the external entities.
+N/A
 
 # Variability Guide
 This is used to describe variability mechanisms that the system is using in the portion described in the view. It will also describe how the variability mechanisms may be used, like how and when (build time, deploy time, run time).
