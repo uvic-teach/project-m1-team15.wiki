@@ -1,5 +1,5 @@
 ## Primary Presentation
-This is the representation of the view, usually a diagram. It shows software elements and relations between them.
+
 ![Activity_RegistrationMicroservice drawio](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-3/Activity_RegistrationMicroservice.png)
 
 ## Element Catalog
