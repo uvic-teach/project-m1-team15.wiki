@@ -27,6 +27,6 @@ We have different repositories for each microservice.
 - [Contributions](https://github.com/uvic-teach/project-m1-team15/wiki/Contribution-Summary#milestone-3)
 
 ## Milestone 4
-- [Architecture Package](https://github.com/uvic-teach/project-m1-team15/wiki/Software-Architecture-Package-for-Maintainers)
+- [Architecture Package](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Package)
 - [Review Plan](https://github.com/uvic-teach/project-m1-team15/wiki/Review-Plan)
 - [Contributions](https://github.com/uvic-teach/project-m1-team15/wiki/Contribution-Summary#milestone-4)
