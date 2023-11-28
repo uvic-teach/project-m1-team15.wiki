@@ -78,7 +78,7 @@ Availability Tactics In Analytics|The availability of our analytics service is e
 # Mapping between Views
 | Deployment Diagram  | Component Diagram|
 | ------------- | ------------- |
-| <<Heroku PostgreSQL Server>> Scheduling Database | :Event Database  |
+| \<\<Heroku PostgreSQL Server\>\> Scheduling Database | :Event Database  |
 | <<Heroku PostgreSQL Server>> Device Analytics Database | :Consumption Database  |
 | <<Azure PostgreSQL Server>> User and Device Database | :User Database  |
 | <<executionEnvironment>> User Registration Container App |<<subsystem>> User Registration  |
