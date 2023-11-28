@@ -45,7 +45,7 @@ TODO: This section describes the requirements (original or derived) addressed by
 
 # Views 
 ### Module Views 
-- Entire System
+- [Entire System](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Document-%E2%80%90-High-Level-Module-View)
 - [Registration Microservice](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Document-%E2%80%90-Registration-Module-View)
 - [Scheduling Microservice](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Document-%E2%80%90-Scheduling-Module-View)
 - [Analytics Microservice](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Document-%E2%80%90-Analytics-Module-View)
