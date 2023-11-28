@@ -25,8 +25,8 @@ This subsystem is responsible for the scheduling of technician appointments. It 
 - getting the audit checklist
 - getting the audit results
 - notifying the data analytics subsystem that the audit results are available
-- scheduling an appointment
-- editing an appointment
+- [scheduling an appointment](https://github.com/uvic-teach/project-m1-team15/wiki/Design-%E2%80%90-Component-&-Connector-View#uc-2-1-schedule-appointment)
+- [editing an appointment](https://github.com/uvic-teach/project-m1-team15/wiki/Design-%E2%80%90-Component-&-Connector-View#uc-2-2-modifying-scheduled-appointment)
 - getting an appointment
 - getting a calendar
 - getting a technician schedule
