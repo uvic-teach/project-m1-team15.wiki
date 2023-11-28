@@ -1,15 +1,16 @@
 # Primary Presentation
 ![C C_Diagram V5](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-2/C%26C_Diagram.drawio.png)
 
-# Element Catalog
+# Element Catalogue
+
 ## Subsystems
+
 **User Registration**  
+This subsystem is responsible for user registration. It encompasses a user database where each tuple contains a username, password, and list of connected smart home devices. Its interfaces include a user registration form, a user login form, and an interface for connecting a new device.
+
 **Appointment Scheduling**  
 **Data Analytics**  
-## Databases
-**Consumption Database**  
-**User Database**  
-**Event Database**  
+
 
 This contains information about every element in the view as shown in Primary Presentation section. The additional information about each element includes Elements and their Properties, Relations and their Properties, Element Interfaces, and Element Behavior. It may also include interface specifications and behavior diagrams like sequence diagrams.
 
