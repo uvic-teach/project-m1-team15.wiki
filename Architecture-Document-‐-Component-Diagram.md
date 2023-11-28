@@ -6,7 +6,17 @@
 ## Subsystems
 
 **User Registration**  
-This subsystem is responsible for user registration. It encompasses a [user database](https://github.com/uvic-teach/project-m1-team15/wiki/Database-Schema#registration) containing two collections: A user table and a device table. The user table stores all user information required for login. The device table stores all devices corresponding to a specific user. Its interfaces include a user registration form, a user login form, and an interface for connecting a new device. Its behaviours include [registering a new user](https://github.com/uvic-teach/project-m1-team15/wiki/Design-%E2%80%90-Component-&-Connector-View#uc-1-1-user-registration), logging in a user, [adding a device](https://github.com/uvic-teach/project-m1-team15/wiki/Design-%E2%80%90-Component-&-Connector-View#uc-1-2-connecting-electronic-devices), [removing a device](https://github.com/uvic-teach/project-m1-team15/wiki/Design-%E2%80%90-Component-&-Connector-View#uc-1-3-removing-electronic-devices), and removing a user.
+This subsystem is responsible for user registration. It encompasses a [user database](https://github.com/uvic-teach/project-m1-team15/wiki/Database-Schema#registration) containing two collections: A user table and a device table. The user table stores all user information required for login. The device table stores all devices corresponding to a specific user. Its interfaces include a user registration form, a user login form, and an interface for connecting a new device. Its behaviours include:
+- [registering a new user](https://github.com/uvic-teach/project-m1-team15/wiki/Design-%E2%80%90-Component-&-Connector-View#uc-1-1-user-registration)
+- authenticating a user
+- removing a user
+- getting a user
+- [adding a device](https://github.com/uvic-teach/project-m1-team15/wiki/Design-%E2%80%90-Component-&-Connector-View#uc-1-2-connecting-electronic-devices)
+- begin tracking a device
+- getting a device
+- getting all devices for a specific user
+- [removing a device](https://github.com/uvic-teach/project-m1-team15/wiki/Design-%E2%80%90-Component-&-Connector-View#uc-1-3-removing-electronic-devices)
+- removing device data
 
 **Appointment Scheduling**  
 **Data Analytics**  
