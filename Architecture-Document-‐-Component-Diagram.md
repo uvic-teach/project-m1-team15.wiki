@@ -10,13 +10,13 @@ This subsystem is responsible for user registration. It encompasses a [user data
 - [registering a new user](https://github.com/uvic-teach/project-m1-team15/wiki/Design-%E2%80%90-Component-&-Connector-View#uc-1-1-user-registration)
 - authenticating a user
 - removing a user
-- getting a user
+- getting a user, which is used by the data analytics and appointment scheduling subsystems
 - [adding a device](https://github.com/uvic-teach/project-m1-team15/wiki/Design-%E2%80%90-Component-&-Connector-View#uc-1-2-connecting-electronic-devices)
-- initiating tracking for a device
+- initiating tracking for a device, which sends a call to the data analytics subsystem
 - getting a device
-- getting all devices for a specific user
+- getting all devices for a specific user, which is used by the data analytics and appointment scheduling subsystems
 - [removing a device](https://github.com/uvic-teach/project-m1-team15/wiki/Design-%E2%80%90-Component-&-Connector-View#uc-1-3-removing-electronic-devices)
-- removing device data
+- removing device data, which is stored in the consumption database
 
 **Appointment Scheduling**  
 **Data Analytics**  
