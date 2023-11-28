@@ -32,7 +32,15 @@ This subsystem is responsible for the scheduling of technician appointments. It 
 - getting a technician schedule
 
 **Data Analytics**  
-This subsystem is responsible for aggregating and displaying data collected from smart devices. It encompasses a [consumption database](https://github.com/uvic-teach/project-m1-team15/wiki/Database-Schema#data-analytics) containing two collections: a raw data table and a calculated data table. The raw data table stores data collected from the user's connected smart devices. The calculated data table stores the results of calculations performed on the raw data. Its interfaces include an analytics dashboard which displays energy consumption data for each smart device over time.
+This subsystem is responsible for aggregating and displaying data collected from smart devices. It encompasses a [consumption database](https://github.com/uvic-teach/project-m1-team15/wiki/Database-Schema#data-analytics) containing two collections: a raw data table and a calculated data table. The raw data table stores data collected from the user's connected smart devices. The calculated data table stores the results of calculations performed on the raw data. Its interfaces include an analytics dashboard which displays energy consumption data for each smart device over time. Its behaviours include:
+- getting a user, which sends a request to the user registration subsystem
+- getting all devices for a specific user, which sends a request to the user registration subsystem
+- tracking a device, upon initiation from the user registration subsystem
+- removing device data, upon request from the user registration subsystem
+- getting consumption data
+- getting recommendations
+- getting analytics
+- displaying "Audit Results Available" message, upon notification from the appointment scheduling subsystem
 
 # Context Diagram
 This section contains a context diagram that shows the scope of the part of the system represented by this view. Typically, this diagram will show the scope of the view as a box surrounded by other boxes representing external entities. Lines are used to show the relations between the view's part of the system and the external entities.
