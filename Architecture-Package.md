@@ -41,7 +41,20 @@ The system is described [here](https://github.com/uvic-teach/project-m1-team15/w
 ## Solution Background
 
 ### Mapping Requirements to Architecture
-TODO: This section describes the requirements (original or derived) addressed by the software architecture, with a short statement about where in the architecture each requirement is addressed.
+|Requirement|Architecture|
+|------|------|
+|Use Case 1-1|This use case is satisfied in the registration microservice. It can be seen in more detail in the UC 1-1 sequence diagram.|
+|Use Case 1-2|This use case is satisfied in the registration microservice. It can be seen in more detail in the UC 1-2 sequence diagram.|
+|Use Case 1-3|This use case is satisfied in the registration microservice. It can be seen in more detail in the UC 1-3 sequence diagram.|
+|Use Case 2-1|This use case is satisfied in the scheduling microservice. It can be seen in more detail in the UC 2-1 sequence diagram [link] or the scheduling state model|
+|Use Case 2-2|This use case is satisfied in the scheduling microservice. It can be seen in more detail in the UC 2-2 sequence diagram [link] or the scheduling state model|
+|Use Case 2-3|This use case is satisfied in the scheduling microservice. It can be seen in more detail in the UC 2-3 sequence diagram [link] or the scheduling state model|
+|Use Case 3-1|This use case is satisfied in the analytics microservice. It can be seen in more detail in the UC 3-1 sequence diagram|
+|Use Case 3-2|This use case is satisfied in the analytics microservice. It can be seen in more detail in the UC 3-2 sequence diagram|
+|Use Case 3-3|This use case is satisfied in the analytics microservice. It can be seen in more detail in the UC 3-3 sequence diagram|
+|Availability Tactics In Registration|The availability of our registration service is ensured through using time stamps for tracking the order in which data is added to a database. It also uses exceptions handling to handle any critical operations.|
+|Availability Tactics In Scheduling|The availability of our scheduling service is ensured through using time stamps for tracking the order in which data is added to a database. It also uses exceptions handling to handle any critical operations. Finally, it uses sanity checks to verify all appointments scheduled are valid.|
+Availability Tactics In Analytics|The availability of our analytics service is ensured through using ping/echo for checking if audit results are available. It also uses exceptions handling to handle any critical operations.|
 
 # Views 
 ### Module Views 
@@ -76,59 +89,3 @@ TODO: This section provides citations for each reference document. All reference
 
 ### Referenced Materials
 TODO: This section provides citations for each reference document. All references should be anchored so they can be be linked or transcluded from other pages.
-
-
-## Template for View
-1. Primary Presentation
-
-TODO: Add here the diagram (or non-graphical representation) that shows the elements and relations in this view. Indicate the language or notation being used. If it's not a standard notation such as UML, add a notation key.
-
-2. Element Catalog
-TODO: This section can be organized as a dictionary where each entry is an element of the Primary Presentation. For each element, provide additional information and properties that the readers would need that would not fit in the Primary Presentation. Optionally, you can add interface specifications and behavior diagrams (e.g., UML sequence diagrams, statecharts).
-
-    1. Elements and their Properties
-    2. Relations and their Properties
-    3. Element Interfaces
-    4. Element Behaviour
-3. Context Diagram
-
-TODO: Add here a context diagram that graphically shows the scope of the part of the system represented by this view. A context diagram typically shows the part of the system as a single, distinguished box in the middle surrounded by other boxes that are the external entities. Lines show the relations between the part of the system and the external entities.
-
-4. Variability Guide
-
-TODO: Describe here any variability mechanisms used in the portion of the system shown in this view, along with how and when (build time, deploy time, run time) those mechanisms may be exercised.
-
-Examples of variability include: optional components (e.g., plug-ins, add-ons); configurable replication of components and connectors; selection among different implementations of an element or different vendors; parameterized values set in build flags, .properties files, .ini files, or other config files.
-
-5. Rationale
-
-TODO: Describe here the rationale for any significant design decisions whose scope is limited to this view. Also describe any significant rejected alternatives. This section may also indicate assumptions, constraints, results of analysis and experiments, and architecturally significant requirements that affect the view.
-
-6. Mapping Requirements to Architecture 
-
-|Requirement|Architecture|
-|------|------|
-|Use Case 1-1|This use case is satisfied in the registration microservice. It can be seen in more detail in the UC 1-1 sequence diagram.|
-|Use Case 1-2|This use case is satisfied in the registration microservice. It can be seen in more detail in the UC 1-2 sequence diagram.|
-|Use Case 1-3|This use case is satisfied in the registration microservice. It can be seen in more detail in the UC 1-3 sequence diagram.|
-|Use Case 2-1|This use case is satisfied in the scheduling microservice. It can be seen in more detail in the UC 2-1 sequence diagram [link] or the scheduling state model|
-|Use Case 2-2|This use case is satisfied in the scheduling microservice. It can be seen in more detail in the UC 2-2 sequence diagram [link] or the scheduling state model|
-|Use Case 2-3|This use case is satisfied in the scheduling microservice. It can be seen in more detail in the UC 2-3 sequence diagram [link] or the scheduling state model|
-|Use Case 3-1|This use case is satisfied in the analytics microservice. It can be seen in more detail in the UC 3-1 sequence diagram|
-|Use Case 3-2|This use case is satisfied in the analytics microservice. It can be seen in more detail in the UC 3-2 sequence diagram|
-|Use Case 3-3|This use case is satisfied in the analytics microservice. It can be seen in more detail in the UC 3-3 sequence diagram|
-|Availability Tactics In Registration|The availability of our registration service is ensured through using time stamps for tracking the order in which data is added to a database. It also uses exceptions handling to handle any critical operations.|
-|Availability Tactics In Scheduling|The availability of our scheduling service is ensured through using time stamps for tracking the order in which data is added to a database. It also uses exceptions handling to handle any critical operations. Finally, it uses sanity checks to verify all appointments scheduled are valid.|
-Availability Tactics In Analytics|The availability of our analytics service is ensured through using ping/echo for checking if audit results are available. It also uses exceptions handling to handle any critical operations.|
-
-## Reminders - Maintainers 
-Build the documentation package using the GitHub Wiki, [using the Template for a View (discussed in class) and also the Template for Documentation Beyond Views (discussed in class).](https://wiki.sei.cmu.edu/confluence/display/SAD/Software+Architecture+Documentation+Template)
-
-care about similar things as developers - but also need to do impact analysis
-need to know about:
-- general idea behind system
-- who did what
-- decomposition, interfaces, dependencies
-- rationale and constraints
-
-![image](https://github.com/uvic-teach/project-m1-team15/assets/75967325/9f2e3a69-b237-498d-b718-4f45255591ac)
