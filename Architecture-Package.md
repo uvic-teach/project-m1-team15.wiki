@@ -4,7 +4,8 @@ This section provides information that will help readers of this software archit
 ### Purpose and Scope of This Document
 This document specifies the software architecture for EcoPower: a web application that allows homeowners to connect their smart home devices to their mobile device and manage energy consumption in one place. All information regarding the software architecture may be found in this document, although much information is incorporated by reference to other documents.
 
-How the SAD is organized explains the information that is found in each section of the SAD.
+### How This Document is Organized
+Explain the information that is found in each section of the SAD.
 
 ### How View is Documented
 How a view is documented explains how architectural views are documented in this SAD.
