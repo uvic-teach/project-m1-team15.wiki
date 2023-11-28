@@ -1,5 +1,4 @@
 # Primary Presentation 
-This is the representation of the view, usually a diagram. It shows software elements and relations between them.
 
 ![SchedulingModuleView](https://github.com/uvic-teach/project-m1-team15/blob/main/milestone-4/SchedulingModuleView.drawio.png)
 
