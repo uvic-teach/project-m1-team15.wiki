@@ -6,7 +6,8 @@ This document specifies the software architecture for EcoPower: a web applicatio
 
 ### How This Document is Organized
 - This Documentation Roadmap and Overview provides general information about this document as well as quick transitions to detailed information relating to the architecture.
-- The Architecture Background provides information about the software architecture.
+- The Architecture Background provides information about the software architecture, including background and rationale. It explains the constraints and influences that led to the current architecture and the major architectural approaches that have been utilized.
+- Views and Mapping Between Views specify the software architecture.
 
 ### How View is Documented
 How a view is documented explains how architectural views are documented in this SAD.
