@@ -29,7 +29,6 @@ There is no variation in this model.
 
 # Rationale
 
-The rationale for this design was to create three distinct services that function as independently as possible and maximize their availability. 
-TODO: Write more here?
+The rationale for this design was to create three distinct services that function as independently as possible and maximize their availability. The individual design decisions for each microservice are specified in those views for [Registration](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Document-%E2%80%90-Registration-Module-View), [Scheduling](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Document-%E2%80%90-Scheduling-Module-View), and [Analytics](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Document-%E2%80%90-Analytics-Module-View).
 
 Return to [Architecture Document](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Package)
