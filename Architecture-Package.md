@@ -1,7 +1,9 @@
 ## Documentation Roadmap
-This section provides information that will help readers of this software architecture document quickly find information that will enable them to do their jobs. Readers seeking an overview should begin here, as should readers interested in answering a specific question.
+This section provides information that will help readers of this software architecture document find helpful information quickly. Readers seeking an overview should begin here, as should readers interested in answering a specific question.
 
-This document was created in reference to EcoPower: a web application that allows homeowners to connect their smart home devices to their mobile device and manage energy consumption in one place.
+### Purpose and Scope of This Document
+This document specifies the software architecture for EcoPower: a web application that allows homeowners to connect their smart home devices to their mobile device and manage energy consumption in one place. All information regarding the software architecture may be found in this document, although much information is incorporated by reference to other documents.
+
 How the SAD is organized explains the information that is found in each section of the SAD.
 
 ### How View is Documented
