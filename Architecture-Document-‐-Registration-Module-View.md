@@ -30,6 +30,14 @@ N/A
 All the configurations occur in model.py
 
 # Rationale
-Finally, describe the reasoning behind all significant design decisions within the scope of the view. Additionally, describe any significant alternative decisions that were rejected. Often this reasoning will include assumptions, constraints, results of analyses or experiments, and any requirements that were architecturally significant enough to affect the view.
+In order to ensure the application is as available as possible chose to use the following two tactics in the files in this view.
+- Time stamps will be manifested by leveraging the python datetime library, and recording when any writing is done to the databases; this will be contained in a creation_date column. 
+- Exception handling will be manifested by wrapping critical operations in a try/except clause.
+
+Additionally, the code represented in this view will manifest the following design patterns.
+- Singleton pattern lets us make a single instance of the database and application that is used throughout the project. 
+- Decorator pattern is repeatedly use throughout our Flask application and in particular, it helps in declaring the root. 
+- Factory pattern is useful to create the app with different configs.
+
 
 Return to [Architecture Document](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Package)
