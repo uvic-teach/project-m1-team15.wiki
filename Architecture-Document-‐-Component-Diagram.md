@@ -19,7 +19,17 @@ This subsystem is responsible for user registration. It encompasses a [user data
 - removing device data, which is stored in the consumption database
 
 **Appointment Scheduling**  
-This subsystem is responsible for the scheduling of technician appointments. It encompasses an [event database](https://github.com/uvic-teach/project-m1-team15/wiki/Database-Schema#scheduling ) containing two collections: a technician table and an appointments table. The technician table stores information about the technician. The appointments table stores the necessary calendar information for each time slot.
+This subsystem is responsible for the scheduling of technician appointments. It encompasses an [event database](https://github.com/uvic-teach/project-m1-team15/wiki/Database-Schema#scheduling ) containing two collections: a technician table and an appointments table. The technician table stores information about the technician. The appointments table stores the necessary calendar information for each time slot. Its interfaces include a calendar for scheduling appointments and an audit checklist for each technician to reference during their appointment. Its behaviours include:
+- getting a user, which sends a request to the user registration subsystem
+- getting all devices for a specific user, which sends a request to the user registration subsystem
+- getting the audit checklist
+- getting the audit results
+- notifying the data analytics subsystem that the audit results are available
+- scheduling an appointment
+- editing an appointment
+- getting an appointment
+- getting a calendar
+- getting a technician schedule
 
 **Data Analytics**  
 
