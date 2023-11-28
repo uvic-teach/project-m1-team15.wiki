@@ -42,8 +42,8 @@ The system is described [here](https://github.com/uvic-teach/project-m1-team15/w
 - Scheduling Activity Model
 - [Analytics Activity Model](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Document-%E2%80%90-Analytics-Activity-Model)
 
-### Allocation Views(https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Document-%E2%80%90-Deployment-Diagram)
-- [Deployment Diagram]
+### Allocation Views
+- [Deployment Diagram](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Document-%E2%80%90-Deployment-Diagram)
 ## Mapping between Views
 TODO: Each of the views specified in [Views](https://wiki.sei.cmu.edu/confluence/display/SAD/Views) provides a different perspective and design handle on a system, and each is valid and useful in its own right. Although the [view](https://wiki.sei.cmu.edu/confluence/display/SAD/Views)s give different system perspectives, they are not independent. Elements of one view will be related to elements of other views, and we need to reason about these relations. For example, a module in a decomposition view may be manifested as one, part of one, or several components in one of the component-and-connector views, reflecting its runtime alter-ego. In general, mappings between views are many to many. This section describes the relations that exist among the view. As required by ANSI/IEEE 1471-2000, it also describes any known inconsistencies among the views.
 
