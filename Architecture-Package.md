@@ -10,15 +10,14 @@ This document specifies the software architecture for EcoPower: a web applicatio
 - Views and Mapping Between Views specify the software architecture.
 - Referenced Materials provides look-up information for documents that are cited elsewhere in this document. Glossary and Acronyms is an index of architectural elements and relations giving their definition, as well as where each is used in this document.
 
-### How View is Documented
-How a view is documented explains how architectural views are documented in this SAD.
-The views are all documented using the following five categories.
+### How a View is Documented
+The architectural views in this document are all documented using the following five categories:
 
 **Primary Presentation**
 This is the representation of the view, usually a diagram. It shows software elements and relations between them. 
 
 **Element Catalog**
-This contains information about every element in the view as shown in Primary Presentation section. The additional information about each element includes Elements and their Properties, Relations and their Properties, Element Interfaces, and Element Behaviour. It may also include interface specifications and behaviour diagrams like sequence diagrams.
+This contains information about every element in the view as shown in Primary Presentation section. The additional information about each element includes Elements and their Properties, Relations and their Properties, Element Interfaces, and Element Behavior. It may also include interface specifications and behavior diagrams like sequence diagrams.
 
 **Context Diagram**
 This section contains a context diagram that shows the scope of the part of the system represented by this view. Typically, this diagram will show the scope of the view as a box surrounded by other boxes representing external entities. Lines are used to show the relations between the view's part of the system and the external entities.
