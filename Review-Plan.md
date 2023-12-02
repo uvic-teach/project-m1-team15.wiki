@@ -55,3 +55,19 @@ Our team reviewed Team #9 and we were reviewed by Team #10. In addition, our res
 
 # 6 Analyze and summarize results
 TODO The intent of this step is to aggregate the answers to the questions and then make a qualitative determination of the overall impact of the AD against the stakeholders and concerns. Results are not likely to be a simple pass/fail but rather a more nuanced conclusion concerning specific problems in specific parts of the AD.
+
+|Question |Answer |
+|------|------|
+|Q1 Is the context of the system and its subsystems clearly defined? |Yes, refer to M3 Wiki and review package CnC diagrams|
+|Q2 Have the requirements, constraints, standards, and quality assurance policies been clearly defined? |Not QAs, defined availability for each milestone |
+|Q3 Are the architecturally significant requirements (ASRs) which the system must satisfy clearly articulated, unambiguous, and testable? |Specific requirements for notifications; all users should eventually get to the ED. For user management, it is scalable because of microservice architecture. Ensure endpoints are only reachable by authenticated queries. For maps, needed to support 4 pre-defined locations by the end of M4. Defined what else would be supported i.e. dynamic ED load values. |
+|Q4  Is it clear which techniques the architect used to achieve the ASRs? Have alternatives that were considered but not chosen documented?| Sure. At this part, just satisfying the use cases.|
+|Q5 Is it clear how the architecture fulfills requirements other than the ASRs? |Yes|
+|Q6 Can you navigate from implementation units to its associated requirements?| Yes. They will actually all get bridged together by milestone 4 in a user interface. From this, that's where users can access all of these microservices. Services out of scope were authentication.|
+|Q7 Has the architectural document (AD) identified key decisions and their rationale? If so, where?| Yes. We have lots of rationale all over the place. We’ve included rationale for every primary presentation. |
+|Q8 Can you identify runtime dependencies? If so, where? |Included in READMEs. Maps and notifications run on the same framework. Notifications is just two Python files, use gmail to send emails. See allocation views for deployment diagrams|
+|Q9 Can you identify what resources are needed to run the system?|See the allocations views of deployment diagrams. Need a separate container 4 containers. Deployed on google cloud.|
+|Q10 Within each view, do you understand what its contents are conveying?||
+|Q11 For correspondences across views, do you understand how they are represented? If so, where|In at least one of the instances, we did a diagram that have interfaces between microservices and diagrams of each microservice. (C&C views). We also have stuff listed across|
+| Q12 Are the views sufficiently complete to understand how the system functions and interacts?| |
+| Q13 Are the concepts and notations underlying the AD clearly explained?| |
