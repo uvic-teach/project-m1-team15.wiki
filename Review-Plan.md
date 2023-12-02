@@ -56,7 +56,7 @@ Our team reviewed Team #9 and we were reviewed by Team #10. In addition, our res
 # 6 Analyze and summarize results
 TODO The intent of this step is to aggregate the answers to the questions and then make a qualitative determination of the overall impact of the AD against the stakeholders and concerns. Results are not likely to be a simple pass/fail but rather a more nuanced conclusion concerning specific problems in specific parts of the AD.
 
-|Question | Review by Team #10| Review to Team #9|
+|Question | Review by Team #9| Review of our SAD|
 |------|------|------|
 |Q1 Is the context of the system and its subsystems clearly defined? |Yes, refer to M3 Wiki and review package CnC diagrams| |
 |Q2 Have the requirements, constraints, standards, and quality assurance policies been clearly defined? |Not QAs, defined availability for each milestone | |
