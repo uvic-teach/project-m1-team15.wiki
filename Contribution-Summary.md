@@ -100,3 +100,6 @@ This page as the contributions for each milestone and team member:
 |Amanda|Architecture Documentation Package|Finished System Overview and How to Document Views|
 |Amanda|Architecture Documentation Package|Finished Analytics Module View and Analytics State Model|
 |Amanda|Architecture Docs Review|Finished steps 1-4 of review plan including modifying question set from a template|
+|Anmol|Architecture Documentation Package| Finished Scheduling Module View|
+|Anmol|Architecture Documentation Package|Finished C&C Views: Scheduling Activity Model|
+|Anmol|Architecture Documentation Package|Finished Rational section|
