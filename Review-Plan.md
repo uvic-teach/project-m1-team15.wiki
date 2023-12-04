@@ -58,8 +58,8 @@ TODO The intent of this step is to aggregate the answers to the questions and th
 
 |Question | Review by Team #9| Review of our SAD|
 |------|------|------|
-|Q1 Is the context of the system and its subsystems clearly defined? |Yes, refer to M3 Wiki and review package CnC diagrams| |
-|Q2 Have the requirements, constraints, standards, and quality assurance policies been clearly defined? |Not QAs, defined availability for each milestone | |
+|Q1 Is the context of the system and its subsystems clearly defined? |Yes, the context of the system is clearly defined in the Milestone 3 Wiki and the subsystems are clearly defined in the review package via Component & Connector diagrams.| |
+|Q2 Have the requirements, constraints, standards, and quality assurance policies been clearly defined? |Availability was defined for each milestone. The quality assurance policies have not been clearly defined.| |
 |Q3 Are the architecturally significant requirements (ASRs) which the system must satisfy clearly articulated, unambiguous, and testable? |Specific requirements for notifications; all users should eventually get to the ED. For user management, it is scalable because of microservice architecture. Ensure endpoints are only reachable by authenticated queries. For maps, needed to support 4 pre-defined locations by the end of M4. Defined what else would be supported i.e. dynamic ED load values. | |
 |Q4  Is it clear which techniques the architect used to achieve the ASRs? Have alternatives that were considered but not chosen documented?| Sure. At this part, just satisfying the use cases.| |
 |Q5 Is it clear how the architecture fulfills requirements other than the ASRs? |Yes| |
