@@ -69,5 +69,5 @@ TODO The intent of this step is to aggregate the answers to the questions and th
 |Q9 Can you identify what resources are needed to run the system?|See the allocations views of deployment diagrams. Need a separate container 4 containers. Deployed on google cloud.| |
 |Q10 Within each view, do you understand what its contents are conveying?|Yes; the Component & Connector view includes a diagram for each microservice: User Management, Maps, and Notifications. In addition, this view includes activity and state models for each microservice. The Allocation view includes deployment diagrams for each microservice. The Module view includes a use case diagram for the entire system.| |
 |Q11 For correspondences across views, do you understand how they are represented? If so, where|In at least one of the instances, we did a diagram that have interfaces between microservices and diagrams of each microservice. (C&C views). We also have stuff listed across| |
-| Q12 Are the views sufficiently complete to understand how the system functions and interacts?| | |
+| Q12 Are the views sufficiently complete to understand how the system functions and interacts?|Yes; each diagram includes a detailed elements catalogue and appropriate rationale.| |
 | Q13 Are the concepts and notations underlying the AD clearly explained?| | |
