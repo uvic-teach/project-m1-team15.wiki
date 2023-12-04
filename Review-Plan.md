@@ -67,7 +67,7 @@ TODO The intent of this step is to aggregate the answers to the questions and th
 |Q7 Has the architectural document (AD) identified key decisions and their rationale? If so, where?| Yes. We have lots of rationale all over the place. We’ve included rationale for every primary presentation. | |
 |Q8 Can you identify runtime dependencies? If so, where? |Included in READMEs. Maps and notifications run on the same framework. Notifications is just two Python files, use gmail to send emails. See allocation views for deployment diagrams| |
 |Q9 Can you identify what resources are needed to run the system?|See the allocations views of deployment diagrams. Need a separate container 4 containers. Deployed on google cloud.| |
-|Q10 Within each view, do you understand what its contents are conveying?|| |
+|Q10 Within each view, do you understand what its contents are conveying?||Yes; the Component & Connector view includes a diagram for each microservice: User Management, Maps, and Notifications. |
 |Q11 For correspondences across views, do you understand how they are represented? If so, where|In at least one of the instances, we did a diagram that have interfaces between microservices and diagrams of each microservice. (C&C views). We also have stuff listed across| |
 | Q12 Are the views sufficiently complete to understand how the system functions and interacts?| | |
 | Q13 Are the concepts and notations underlying the AD clearly explained?| | |
