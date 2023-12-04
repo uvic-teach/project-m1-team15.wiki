@@ -91,9 +91,10 @@ This page as the contributions for each milestone and team member:
 |Team Member Name|Task|Description|
 |------|------|------|
 |Jenessa|Architecture Documentation Package|Finished Documentation Roadmap and Overview|
-|Leslie|Architecture Documentation Package|Finished scheduler state model page|
-|Leslie|Architecture Documentation Package|Finished mapping requirements to architecture table|
-|Leslie|Architecture Documentation Package|Finished High Level Module page|
+|Jenessa|Architecture Documentation Package|Finished C&C Views: Component Diagram, Registration Activity Model, Analytics Activity Model|
+|Leslie|Architecture Documentation Package|Finished C&C Views: Scheduler State Model|
+|Leslie|Architecture Documentation Package|Finished Mapping Requirements to Architecture Table|
+|Leslie|Architecture Documentation Package|Finished High Level Module Page|
 |Amanda|Architecture Documentation Package|Created Package Template with TODO statements/assignment tips/lecture reminders|
 |Amanda|Architecture Documentation Package|Finished System Overview and How to Document Views|
 |Amanda|Architecture Documentation Package|Finished Analytics Module View and Analytics State Model|
