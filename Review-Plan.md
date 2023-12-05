@@ -130,7 +130,7 @@ Included in READMEs. Maps and notifications run on the same framework. Notificat
 
 **Review of Our SAD** 
 
-Jenessa
+Runtime dependencies are not outlined in the architecture document except in the Deployment diagram, which mentions Heroku and Microsoft Azure. These cloud services were used with PostgreSQLto build and deploy individual microservices. This information is also listed in the Mapping Between Views section. The runtime dependencies not mentioned in the architectural document include Python with Flask.
 
 
 ## Q9 Can you identify what resources are needed to run the system?
@@ -176,9 +176,9 @@ Fawzanh
 ## Q13 Are the concepts and notations underlying the AD clearly explained?
 **Team #9 Review Response** 
 
-No, the architecture document is presented without much commentary on the underlying concepts and notation. It was assumed that the maintainers would be familiar with the concepts and notation as they were introduced in class. Therefore, this information was deemed out of scope.
+No, the architecture document is presented without much commentary on the underlying concepts and notation. It was assumed that the maintainers would be familiar with the concepts and notation as they were introduced during lecture.
 
 **Review of Our SAD** 
 
-Jenessa
+Yes; the document includes sections that explain how it is organized and how a view is documented. Meta-descriptions for each diagram were deemed out of scope as they were covered in class.
 
