@@ -29,4 +29,5 @@ We have different repositories for each microservice.
 ## Milestone 4
 - [Architecture Package](https://github.com/uvic-teach/project-m1-team15/wiki/Architecture-Package)
 - [Review Plan](https://github.com/uvic-teach/project-m1-team15/wiki/Review-Plan)
+- [Construct Incrementally](https://github.com/uvic-teach/project-m1-team15/wiki/Incremental-Construction)
 - [Contributions](https://github.com/uvic-teach/project-m1-team15/wiki/Contribution-Summary#milestone-4)
