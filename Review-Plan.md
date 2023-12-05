@@ -46,28 +46,113 @@ The subject of the review is the entire system, because as according to the purp
     - The focus of this evaluation is the maintainer stakeholders, so other stakeholders would need a separate review proccess.
 
 # 4 Plan the details of the review
-The review will occur on November 28, from 3:45-5:30 pm. Therefore the reviewers will have a maximum of one hour to review the architecture documentation and begin responding to the questions. Another 30 minutes will be used to ensure all questions are answered. The review participants will be potential maintainers of the project and system.
+The review will occur on November 29, from 3:00-4:00 pm. Therefore the reviewers will have a maximum of one hour to review the architecture documentation and respond to the questions. The review participants will be potential maintainers of the project and system.
 
 # 5 Perform the review
-Performing the review involves posing the questions to the stakeholders involved in the review and gathering their answers. Depending on the specific approach chosen, this might involve an individual objective review, where stakeholders also play the role of the reviewer and pose questions to themselves; or an inspection, where a separate review team poses questions to the stakeholders. Inspections could take the form of an all-hands gathering, a number of one-on-one meetings, or something in between; the meetings could be face to face, or distributed and remote, using (for example) online virtual meetings. After the results are gathered, the evaluation considerations and criteria are applied, as defined by the chosen question set(s). Although the reviewers can make some preparations, not all the important issues can be known beforehand. These issues need to be determined in the initial part of the review and will influence the questions and artifacts used as the reviewers dig deeper in these areas.
-
 Our team reviewed Team #9 and we were reviewed by Team #10. In addition, our results can be found in Step #6.
 
 # 6 Analyze and summarize results
-TODO The intent of this step is to aggregate the answers to the questions and then make a qualitative determination of the overall impact of the AD against the stakeholders and concerns. Results are not likely to be a simple pass/fail but rather a more nuanced conclusion concerning specific problems in specific parts of the AD.
 
-|Question | Review by Team #9| Review of our SAD|
-|------|------|------|
-|Q1 Is the context of the system and its subsystems clearly defined? |Yes, the context of the system is clearly defined in the Milestone 3 Wiki and the subsystems are clearly defined in the review package via Component & Connector diagrams.| |
-|Q2 Have the requirements, constraints, standards, and quality assurance policies been clearly defined? |Availability was defined for each milestone. The quality assurance policies have not been clearly defined.| |
-|Q3 Are the architecturally significant requirements (ASRs) which the system must satisfy clearly articulated, unambiguous, and testable? |Specific requirements for notifications; all users should eventually get to the ED. For user management, it is scalable because of microservice architecture. Ensure endpoints are only reachable by authenticated queries. For maps, needed to support 4 pre-defined locations by the end of M4. Defined what else would be supported i.e. dynamic ED load values. | |
-|Q4  Is it clear which techniques the architect used to achieve the ASRs? Have alternatives that were considered but not chosen documented?| Sure. At this part, just satisfying the use cases.| |
-|Q5 Is it clear how the architecture fulfills requirements other than the ASRs? |Yes| |
-|Q6 Can you navigate from implementation units to its associated requirements?| Yes. They will actually all get bridged together by milestone 4 in a user interface. From this, that's where users can access all of these microservices. Services out of scope were authentication.| |
-|Q7 Has the architectural document (AD) identified key decisions and their rationale? If so, where?| Yes. We have lots of rationale all over the place. We’ve included rationale for every primary presentation. | |
-|Q8 Can you identify runtime dependencies? If so, where? |Included in READMEs. Maps and notifications run on the same framework. Notifications is just two Python files, use gmail to send emails. See allocation views for deployment diagrams| **Jenessa** |
-|Q9 Can you identify what resources are needed to run the system?|See the allocations views of deployment diagrams. Need a separate container 4 containers. Deployed on google cloud.| |
-|Q10 Within each view, do you understand what its contents are conveying?|Yes, the Component & Connector view includes a diagram for each microservice: User Management, Maps, and Notifications. In addition, this view includes activity and state models for each microservice. The Allocation view includes deployment diagrams for each microservice. The Module view includes a use case diagram for the entire system.| |
-|Q11 For correspondences across views, do you understand how they are represented? If so, where|In at least one of the instances, we did a diagram that have interfaces between microservices and diagrams of each microservice. (C&C views). We also have stuff listed across| |
-| Q12 Are the views sufficiently complete to understand how the system functions and interacts?|Yes, each diagram includes a detailed elements catalogue and appropriate rationale.| |
-| Q13 Are the concepts and notations underlying the AD clearly explained?|No, the architecture document is presented without much commentary on the underlying concepts and notation. It was assumed that the maintainers would be familiar with the concepts and notation as they were introduced in class. Therefore, this information was deemed out of scope.| **Jenessa** |
+## Q1 Is the context of the system and its subsystems clearly defined?
+**Team #9 Review Response** 
+Yes, the context of the system is clearly defined in the Milestone 3 Wiki and the subsystems are clearly defined in the review package via Component & Connector diagrams.
+
+**Review of Our SAD** 
+Brent
+
+
+## Q2 Have the requirements, constraints, standards, and quality assurance policies been clearly defined?
+**Team #9 Review Response** 
+Availability was defined for each milestone. The quality assurance policies have not been clearly defined.
+
+**Review of Our SAD**
+Brent
+
+
+## Q3 Are the architecturally significant requirements (ASRs) which the system must satisfy clearly articulated, unambiguous, and testable?
+**Team #9 Review Response** 
+Specific requirements for notifications; all users should eventually get to the ED. For user management, it is scalable because of microservice architecture. Ensure endpoints are only reachable by authenticated queries. For maps, needed to support 4 pre-defined locations by the end of M4. Defined what else would be supported i.e. dynamic ED load values.
+
+**Review of Our SAD** 
+Amanda
+
+
+## Q4  Is it clear which techniques the architect used to achieve the ASRs? Have alternatives that were considered but not chosen documented?
+**Team #9 Review Response** 
+Sure. At this part, just satisfying the use cases.
+
+**Review of Our SAD** 
+Amanda
+
+
+## Q5 Is it clear how the architecture fulfills requirements other than the ASRs?
+**Team #9 Review Response** 
+Yes.
+
+**Review of Our SAD** 
+Amanda
+
+
+## Q6 Can you navigate from implementation units to its associated requirements?
+**Team #9 Review Response** 
+Yes. They will actually all get bridged together by milestone 4 in a user interface. From this, that's where users can access all of these microservices. Services out of scope were authentication.
+
+**Review of Our SAD** 
+Leslie
+
+
+## Q7 Has the architectural document (AD) identified key decisions and their rationale? If so, where?
+**Team #9 Review Response** 
+Yes. We have lots of rationale all over the place. We’ve included rationale for every primary presentation.
+
+**Review of Our SAD** 
+Leslie
+
+
+## Q8 Can you identify runtime dependencies? If so, where?
+**Team #9 Review Response** 
+Included in READMEs. Maps and notifications run on the same framework. Notifications is just two Python files, use gmail to send emails. See allocation views for deployment diagrams
+
+**Review of Our SAD** 
+Jenessa
+
+
+## Q9 Can you identify what resources are needed to run the system?
+**Team #9 Review Response** 
+See the allocations views of deployment diagrams. Need a separate container 4 containers. Deployed on google cloud.
+
+**Review of Our SAD** 
+Fawzanh
+
+
+## Q10 Within each view, do you understand what its contents are conveying?
+**Team #9 Review Response** 
+Yes, the Component & Connector view includes a diagram for each microservice: User Management, Maps, and Notifications. In addition, this view includes activity and state models for each microservice. The Allocation view includes deployment diagrams for each microservice. The Module view includes a use case diagram for the entire system.
+
+**Review of Our SAD** 
+Anmol
+
+
+## Q11 For correspondences across views, do you understand how they are represented? If so, where?
+**Team #9 Review Response** 
+In at least one of the instances, we did a diagram that have interfaces between microservices and diagrams of each microservice. (C&C views). We also have stuff listed across
+
+**Review of Our SAD** 
+Anmol
+
+
+## Q12 Are the views sufficiently complete to understand how the system functions and interacts?
+**Team #9 Review Response** 
+Yes, each diagram includes a detailed elements catalogue and appropriate rationale.
+
+**Review of Our SAD** 
+Fawzanh
+
+
+## Q13 Are the concepts and notations underlying the AD clearly explained?
+**Team #9 Review Response** 
+No, the architecture document is presented without much commentary on the underlying concepts and notation. It was assumed that the maintainers would be familiar with the concepts and notation as they were introduced in class. Therefore, this information was deemed out of scope.
+
+**Review of Our SAD** 
+Jenessa
+
