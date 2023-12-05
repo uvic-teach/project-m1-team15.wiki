@@ -140,7 +140,7 @@ See the allocations views of deployment diagrams. Need a separate container 4 co
 
 **Review of Our SAD** 
 
-Fawzanh
+Yes, the resources are found and are documented comprehensibly to run the system.
 
 
 ## Q10 Within each view, do you understand what its contents are conveying?
@@ -170,7 +170,7 @@ Yes, each diagram includes a detailed elements catalogue and appropriate rationa
 
 **Review of Our SAD** 
 
-Fawzanh
+Yes, all the views are completely and sufficiently documented and describes how they interact with one another and within each microservice. 
 
 
 ## Q13 Are the concepts and notations underlying the AD clearly explained?
