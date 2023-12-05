@@ -80,7 +80,7 @@ Specific requirements for notifications; all users should eventually get to the 
 
 **Review of Our SAD** 
 
-Amanda
+Partially. The functional requirements are implied by the System Overview and Mapping Requirements to Architecture sections, but never explicitly stated. The quality requirements are only mentioned as justification for design choices in the individual views and Rationale sections.
 
 
 ## Q4  Is it clear which techniques the architect used to achieve the ASRs? Have alternatives that were considered but not chosen documented?
@@ -90,7 +90,7 @@ Sure. At this part, just satisfying the use cases.
 
 **Review of Our SAD** 
 
-Amanda
+Yes, assuming the reader could find the ASRs. It is possible to find the techniques used being explained in the Rationale section the views that help to meet those requirements. Alternatives that were considered were not mentioned in the AD, but there there is section in the Rationale for each view that could have them if they were relevant.
 
 
 ## Q5 Is it clear how the architecture fulfills requirements other than the ASRs?
@@ -100,7 +100,7 @@ Yes.
 
 **Review of Our SAD** 
 
-Amanda
+Not really, there aren't any requirements mentioned other than the ASRs.
 
 
 ## Q6 Can you navigate from implementation units to its associated requirements?
