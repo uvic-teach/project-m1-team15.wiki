@@ -60,7 +60,9 @@ Yes, the context of the system is clearly defined in the Milestone 3 Wiki and th
 
 **Review of Our SAD** 
 
-Brent
+Regarding the entire system, meaningful context is given in the system overview section of the document. This section explains a fundamental understanding of the high-level system as well as the warrant for creating such a system. It also identifies and introduces the corresponding subsystems and gives a clear representation of how they communicate.
+
+While we mentioned the use of context diagrams, there is no usage of such diagrams throughout all of the views. The majority of context is given in the element catalog section of each view, which provides details of each component of the diagrams.
 
 
 ## Q2 Have the requirements, constraints, standards, and quality assurance policies been clearly defined?
@@ -70,8 +72,7 @@ Availability was defined for each milestone. The quality assurance policies have
 
 **Review of Our SAD**
 
-Brent
-
+The requirements are defined as completing use cases, as seen in the Solution Background section. The constraints of the system are not defined. The standards are defined in the module view per microservice, and the quality assurance police is defined in the Rationale section of the document as design patterns.
 
 ## Q3 Are the architecturally significant requirements (ASRs) which the system must satisfy clearly articulated, unambiguous, and testable?
 **Team #9 Review Response** 
