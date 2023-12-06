@@ -72,7 +72,7 @@ Availability was defined for each milestone. The quality assurance policies have
 
 **Review of Our SAD**
 
-The requirements are defined as completing use cases, as seen in the Solution Background section. The constraints of the system are not defined. The standards are defined in the module view per microservice, and the quality assurance police is defined in the Rationale section of the document as design patterns.
+The requirements are defined as completing use cases, as seen in the Solution Background section. The constraints of the system are not defined. The standards are defined in the module view per microservice, and the quality assurance policies are defined in the Rationale section of the document as design patterns.
 
 ## Q3 Are the architecturally significant requirements (ASRs) which the system must satisfy clearly articulated, unambiguous, and testable?
 **Team #9 Review Response** 
