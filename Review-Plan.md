@@ -151,7 +151,7 @@ Yes, the Component & Connector view includes a diagram for each microservice: Us
 
 **Review of Our SAD** 
 
-Anmol
+Yes, the C&C diagram conveys an elaborate image for all three microservices working together: Registration, Analytics and Scheduling. Also, the overall high-level module view, and the individual activity, state models help covey the contents of each microservice.
 
 
 ## Q11 For correspondences across views, do you understand how they are represented? If so, where?
