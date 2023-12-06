@@ -105,3 +105,9 @@ This page as the contributions for each milestone and team member:
 |Anmol|Architecture Documentation Package| Finished Scheduling Module View|
 |Anmol|Architecture Documentation Package|Finished C&C Views: Scheduling Activity Model|
 |Anmol|Architecture Documentation Package|Finished Rational section|
+
+|Fawzan|Architecture Documentation Package|Worked on the Mapping Between Views table|
+|Fawzan|Architecture Documentation Package|Worked on the Registration Module View page|
+|Fawzan|Architecture Docs Review | Completed the Review process with Team #10 |
+|Fawzan|Review Plan|Typed up the #5 Perform the Review section|
+|Fawzan|Review Plan|Worked on responding to Q9 and 12 of the #6 Analyze & Summarize Results section|
