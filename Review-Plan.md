@@ -161,7 +161,7 @@ In at least one of the instances, we did a diagram that have interfaces between 
 
 **Review of Our SAD** 
 
-Anmol
+Yes, the correspondence across view can be identified primarily via the Component and Connector diagram, and also the deployment diagram. Then the high-level module view outlines the dependencies between each microservice.
 
 
 ## Q12 Are the views sufficiently complete to understand how the system functions and interacts?
