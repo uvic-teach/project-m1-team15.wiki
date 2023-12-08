@@ -4,6 +4,7 @@ We have different repositories for each microservice.
 - [Registration Microservice](https://github.com/fawzanhussain/ecopower-registration)
 - [Scheduling Microservice](https://github.com/anmol-bhalla/EcoPower-Scheduling)
 - [Analytics Microservice](https://github.com/jenessahiggs/ecopower-analytics)
+- [Front End Microservice](https://github.com/bmachado18/ecopower-frontend)
 
 ## Milestone 1
 - [System Description](https://github.com/uvic-teach/project-m1-team15/wiki/System-Description)
@@ -31,3 +32,4 @@ We have different repositories for each microservice.
 - [Review Plan](https://github.com/uvic-teach/project-m1-team15/wiki/Review-Plan)
 - [Construct Incrementally](https://github.com/uvic-teach/project-m1-team15/wiki/Incremental-Construction)
 - [Contributions](https://github.com/uvic-teach/project-m1-team15/wiki/Contribution-Summary#milestone-4)
+- [Demo](https://github.com/uvic-teach/project-m1-team15/wiki/Demo-of-Final-Project)
