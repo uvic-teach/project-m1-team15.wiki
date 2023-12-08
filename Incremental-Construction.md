@@ -54,4 +54,4 @@ Note: Focus on device-related tasks for Milestone 4
 | UI for UC 3-2 | Milestone 3 was testing with Postman | Yes | Uses cli app in ecopower-frontend microservice |
 | Code for UC 3-2 | Missing functionality for recommendations | Yes | Implemented get_recommendations and related checks other methods |
 | Code for UC 3-1 and 3-2 | Missing functionality for audit available check | No | Scheduling microservice not complete |
-| Code for UC 3-3 | See use case for details | No | Out of scope for this microservice, required major refactor to multiple microservices, not implementing |
+| Code for UC 3-3 | See use case for details | No | Out of scope for this microservice, required major refactor to multiple microservices. Will not implement. |
