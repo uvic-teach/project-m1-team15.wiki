@@ -100,8 +100,10 @@ This page as the contributions for each milestone and team member:
 |Amanda|Architecture Documentation Package|Created Package Template with TODO statements/assignment tips/lecture reminders|
 |Amanda|Architecture Documentation Package|Finished System Overview and How to Document Views|
 |Amanda|Architecture Documentation Package|Finished Analytics Module View and Analytics State Model|
-|Amanda|Architecture Docs Review|Finished steps 1-4 of review plan including modifying question set from a template|
-|Amanda|Architecture Docs Review|Reviewed AD for 3 questions in review plan|
+|Amanda|Review Plan|Finished steps 1-4 of review plan including modifying question set from a template|
+|Amanda|Review Plan|Reviewed AD for 3 questions in review plan|
+|Amanda|Code|Updated and tested API calls for analytics microservice|
+|Amanda|Code|Impledmented cli app component for analytics functionality use cases 3-1 and 3-2|
 |Anmol|Architecture Documentation Package| Finished Scheduling Module View|
 |Anmol|Architecture Documentation Package|Finished C&C Views: Scheduling Activity Model|
 |Anmol|Architecture Documentation Package|Finished Rational section|
@@ -110,3 +112,8 @@ This page as the contributions for each milestone and team member:
 |Fawzan|Architecture Docs Review | Completed the Review process with Team #10 |
 |Fawzan|Review Plan|Typed up the #5 Perform the Review section|
 |Fawzan|Review Plan|Worked on responding to Q9 and 12 of the #6 Analyze & Summarize Results section|
+|Brent|Architecture Documentation Package|Finished Deployment Diagram View|
+|Brent|Review Plan|Reviewed AD for 2 questions in review plan|
+|Brent|Code|Researched and created cli app for a front end to demo code|
+|Brent|Code|Implemented registration components of front end|
+|Brent|Code|Handled all deployments for each microservice|
