@@ -25,7 +25,7 @@
 | Design database | Database is planned, and script was created for desired tables/columns | Yes| Plan in Database Schema wiki page |
 | Deploy database |  Database Deployed on PostgreSQL Heroku Database   | Yes  | Cheapest plan was 5$ a month at ec2-3-212-70-5.compute-1.amazonaws.com   |
 | Code for UC 3-1 | See use case for details | Yes         | Implemented add_raw_data, get_analytics, get_analytics_device  |
-| Code for UC 3-2 | See use case for details  | Yes         | Implemented add_raw_data, get_analytics, get_analytics_device       |
+| Code for UC 3-2 | See use case for details  | Yes        | Implemented add_raw_data, get_analytics, get_analytics_device  |
 
 # Construction Goals for Milestone 4
 
@@ -50,4 +50,8 @@ Note: Focus on device-related tasks for Milestone 4
 
 | Task            | Details                           | Completed? | Notes                                                                  |
 |-----------------|-----------------------------------|------------|------------------------------------------------------------------------|
-| Code for UC 3-3 |                                   | No         |                                                                        |
+| UI for UC 3-1 | Milestone 3 was testing with Postman | Yes | Uses cli app in ecopower-frontend microservice |
+| UI for UC 3-2 | Milestone 3 was testing with Postman | Yes | Uses cli app in ecopower-frontend microservice |
+| Code for UC 3-2 | Missing functionality for recommendations | Yes | Implemented get_recommendations and related checks other methods |
+| Code for UC 3-1 and 3-2 | Missing functionality for audit available check | No | Scheduling microservice not complete |
+| Code for UC 3-3 | See use case for details | No | Out of scope for this microservice, required major refactor to multiple microservices, not implementing |
