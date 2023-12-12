@@ -101,7 +101,7 @@ This page as the contributions for each milestone and team member:
 |Amanda|Architecture Documentation Package|Finished System Overview and How to Document Views|
 |Amanda|Architecture Documentation Package|Finished Analytics Module View and Analytics State Model|
 |Amanda|Review Plan|Finished steps 1-4 of review plan including modifying question set from a template|
-|Amanda|Review Plan|Reviewed AD for 3 questions in review plan|
+|Amanda|Review Plan|Reviewed AD for 5 questions in review plan (Questions 3, 4, 5, 6, and 7)|
 |Amanda|Code|Updated and tested API calls for analytics microservice|
 |Amanda|Code|Impledmented cli app component for analytics functionality use cases 3-1 and 3-2|
 |Anmol|Architecture Documentation Package| Finished Scheduling Module View|
