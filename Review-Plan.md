@@ -91,7 +91,7 @@ Sure. At this part, just satisfying the use cases.
 
 **Review of Our SAD** 
 
-Yes, assuming the reader could find the ASRs. It is possible to find the techniques used being explained in the Rationale section the views that help to meet those requirements. Alternatives that were considered were not mentioned in the AD, but there there is section in the Rationale for each view that could have them if they were relevant.
+Yes, assuming the reader could find the ASRs. The ASRs are described in use cases that are not included in the AD, but the sequence diagrams associated with the use cases are included. It is possible to find the techniques used being explained in the Rationale section the views that help to meet those requirements. Alternatives that were considered were not mentioned in the AD, but there there is section in the Rationale for each view that could have them if they were relevant.
 
 
 ## Q5 Is it clear how the architecture fulfills requirements other than the ASRs?
@@ -101,7 +101,7 @@ Yes.
 
 **Review of Our SAD** 
 
-Not really, there aren't any requirements mentioned other than the ASRs.
+There aren't any requirements mentioned other than the ASRs, so it cannot be clear if the architecture is fulfilling requirements other than the ASRs.
 
 
 ## Q6 Can you navigate from implementation units to its associated requirements?
@@ -111,7 +111,7 @@ Yes. They will actually all get bridged together by milestone 4 in a user interf
 
 **Review of Our SAD** 
 
-Leslie
+Not explicitly, but the implementation units are described in the Module Views and Deployment Diagram. The requirements are described in sequence diagrams included in the explanation for Activity Models. The mapping between sequence diagrams and which microservice addresses them is included in the Mapping Requirements to Architecture section. So a reader could navigate between implementation units and related requirements if they reviewed the whole document in detail. 
 
 
 ## Q7 Has the architectural document (AD) identified key decisions and their rationale? If so, where?
@@ -121,7 +121,7 @@ Yes. We have lots of rationale all over the place. We’ve included rationale fo
 
 **Review of Our SAD** 
 
-Leslie
+Yes, each view as an explanation regarding key decisions and their rationale. Additionally, there is an overall Rationale section for the entire document that explanations decisions that affected more than one view.
 
 
 ## Q8 Can you identify runtime dependencies? If so, where?
