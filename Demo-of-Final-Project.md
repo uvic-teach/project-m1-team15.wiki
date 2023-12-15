@@ -1,6 +1,7 @@
 # User Registration Demo
 
-Place video here?
+[![Registration Microservice](https://img.youtube.com/vi/RcTizv9QBNo/0.jpg)](https://www.youtube.com/watch?v=RcTizv9QBNo)
+
 
 # Scheduling Demo
 
