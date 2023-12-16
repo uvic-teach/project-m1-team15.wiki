@@ -106,7 +106,9 @@ This page as the contributions for each milestone and team member:
 |Amanda|Code|Impledmented cli app component for analytics functionality use cases 3-1 and 3-2|
 |Anmol|Architecture Documentation Package| Finished Scheduling Module View|
 |Anmol|Architecture Documentation Package|Finished C&C Views: Scheduling Activity Model|
-|Anmol|Architecture Documentation Package|Finished Rational section|
+|Anmol|Architecture Documentation Package|Finished Rationale section|
+|Anmol|Code|Impledmented cli app component for scheduling functionality|
+|Anmol|Review Plan|Finished questions 10 and 11 for our review of our own architectural document|
 |Fawzan|Architecture Documentation Package|Worked on the Mapping Between Views table|
 |Fawzan|Architecture Documentation Package|Worked on the Registration Module View page|
 |Fawzan|Architecture Docs Review | Completed the Review process with Team #10 |
