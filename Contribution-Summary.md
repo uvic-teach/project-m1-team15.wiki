@@ -107,8 +107,9 @@ This page as the contributions for each milestone and team member:
 |Anmol|Architecture Documentation Package| Finished Scheduling Module View|
 |Anmol|Architecture Documentation Package|Finished C&C Views: Scheduling Activity Model|
 |Anmol|Architecture Documentation Package|Finished Rationale section|
-|Anmol|Code|Impledmented cli app component for scheduling functionality|
 |Anmol|Review Plan|Finished questions 10 and 11 for our review of our own architectural document|
+|Anmol|Code|Implemented cli app component for scheduling functionality|
+|Anmol|Code|Updated and tested API calls for scheduling using Postman|
 |Fawzan|Architecture Documentation Package|Worked on the Mapping Between Views table|
 |Fawzan|Architecture Documentation Package|Worked on the Registration Module View page|
 |Fawzan|Architecture Docs Review | Completed the Review process with Team #10 |
