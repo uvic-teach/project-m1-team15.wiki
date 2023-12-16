@@ -5,7 +5,7 @@
 
 # Scheduling Demo
 
-Place video here?
+[![Registration Microservice](https://www.youtube.com/watch?v=Arg8HqGDPGo)
 
 # Data Analytics Demo
 [Data Analytics Microservice](https://www.canva.com/design/DAF3GddLmJg/U9Jzx2Wt0RdBuzvKfxwThg/watch?utm_content=DAF3GddLmJg&utm_campaign=designshare&utm_medium=link&utm_source=editor)
