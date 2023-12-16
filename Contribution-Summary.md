@@ -97,6 +97,9 @@ This page as the contributions for each milestone and team member:
 |Leslie|Architecture Documentation Package|Finished C&C Views: Scheduler State Model|
 |Leslie|Architecture Documentation Package|Finished Mapping Requirements to Architecture Table|
 |Leslie|Architecture Documentation Package|Finished High Level Module Page|
+|Leslie|Code|Implemented UC 2-3 for scheduling microservice|
+|Leslie|Troubleshooting/testing|helped troubleshoot/test code for scheduling UCs|
+|Leslie|Demo vid|Created demo video for scheduling service|
 |Amanda|Architecture Documentation Package|Created Package Template with TODO statements/assignment tips/lecture reminders|
 |Amanda|Architecture Documentation Package|Finished System Overview and How to Document Views|
 |Amanda|Architecture Documentation Package|Finished Analytics Module View and Analytics State Model|
