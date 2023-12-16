@@ -45,7 +45,7 @@ Note: Focus on device-related tasks for Milestone 4
 |-----------------|-----------------------------------|------------|------------------------------------------------------------------------|
 | UI for UC 2-1 | Milestone 3 tested API with Postman  | Yes | Uses cli app in ecopower-frontend microservice (see demo)                                            |
 | UI for UC 2-2 | Milestone 3 tested API with Postman  | Yes | Uses cli app in ecopower-frontend microservice (see demo)                                                                       |
-| Code/UI for UC 2-3 |                              | No         |                                                                        |
+| Code/UI for UC 2-3 | Completed without issue. | Uses cli app in ecopower-frontend microservice (see demo) |
 
 ## Data Analytics
 
